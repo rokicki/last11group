@@ -1,0 +1,115 @@
+aa aaaaaa
+aaa aaaaa
+aaaaaaaa
+aa bb aaab
+aa bb aabb
+aa bb abab
+aa bb abaB
+aa bb abAB
+aa aaa abb
+aa aab aaB
+aa aab abb
+aa aab aBB
+aa aab bbb
+aa abb aBB
+aa abb bbb
+aa aaaabb
+aa aaabab
+aa aaabaB
+aa aaabAb
+aa aaabAB
+aa aaabbb
+aa aabaab
+aa aabaaB
+aa aababb
+aa aabaBB
+aa aabAAb
+aa aabAAB
+aa aabAbb
+aa aabABB
+aa aabbbb
+aa ababab
+aa ababaB
+aa ababAb
+aa ababAB
+aa ababbb
+aa abaBAB
+aa abaBBB
+aa abAbbb
+aa abABBB
+aa abbabb
+aa abbaBB
+aa abbAbb
+aa abbABB
+aa abbbbb
+aaa aaabb
+aaa aabab
+aaa aabaB
+aaa aabAb
+aaa aabAB
+aaa aabbb
+aaa ababb
+aaa abaBB
+aaa abAbb
+aaa abABB
+aaa abbbb
+aab aaaab
+aab aaaaB
+aab aaabb
+aab aaaBB
+aab aabab
+aab aabaB
+aab aabAb
+aab aabAB
+aab aabbb
+aab aaBaB
+aab aaBAB
+aab aaBBB
+aab ababb
+aab abaBB
+aab abAbb
+aab abABB
+aab abbaB
+aab abbbb
+aab aBaBB
+aab aBBBB
+aab bbbbb
+aaaa aabb
+aaaa abab
+aaaa abaB
+aaaa abAb
+aaaa abAB
+aaaa abbb
+aaab aaaB
+aaab aabb
+aaab aaBB
+aaab abab
+aaab abaB
+aaab abAb
+aaab abAB
+aaab abbb
+aaab aBaB
+aaab aBBB
+aabb aaBB
+aabb abab
+aabb abaB
+aabb abAB
+aabb aBaB
+abab abaB
+abab abAB
+abab aBaB
+abaB abAb
+abaB abAB
+aa bb abcc
+aa bb acbc
+aa bb acbC
+aa aab bcc
+aa abb acc
+aa abb bcc
+aa abc abC
+aa abc aBC
+aa abc acb
+aa abc acB
+aa abc aCB
+aa abc bbc
+aa abc bbC

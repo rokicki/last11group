@@ -1,0 +1,9579 @@
+aa aaa aaaaaa
+aa aaaa aaaaa
+aa aaaaaaaaa
+aaa aaaaaaaa
+aaaa aaaaaaa
+aaaaa aaaaaa
+aaaaaaaaaaa
+aa bb aaa aaab
+aa bb aaa aabb
+aa bb aaa abab
+aa bb aaa abaB
+aa bb aaa abAb
+aa bb aaa abAB
+aa bb aaa abbb
+aa bb aab aaaa
+aa bb aab aaab
+aa bb aab aaaB
+aa bb aab aabb
+aa bb aab aaBB
+aa bb aab abab
+aa bb aab abaB
+aa bb aab abAb
+aa bb aab abAB
+aa bb aab abbb
+aa bb aab aBaB
+aa bb aab aBBB
+aa bb aab bbbb
+aa bb aaaaaab
+aa bb aaaaabb
+aa bb aaaabab
+aa bb aaaabaB
+aa bb aaaabAb
+aa bb aaaabAB
+aa bb aaaabbb
+aa bb aaabaab
+aa bb aaabaaB
+aa bb aaababb
+aa bb aaabaBB
+aa bb aaabAAb
+aa bb aaabAAB
+aa bb aaabAbb
+aa bb aaabABB
+aa bb aabaabb
+aa bb aabaaBB
+aa bb aababab
+aa bb aababaB
+aa bb aababAb
+aa bb aababAB
+aa bb aabaBab
+aa bb aabaBAb
+aa bb aabaBAB
+aa bb aabAAbb
+aa bb aabAABB
+aa bb aabAbAb
+aa bb aabAbAB
+aa bb aabABAb
+aa aaa aab aaB
+aa aaa aab abb
+aa aaa aab aBB
+aa aaa aab bbb
+aa aaa abb aBB
+aa aaa abb bbb
+aa aab aaB abb
+aa aab aaB bbb
+aa aab abb aBB
+aa aab abb bbb
+aa aab aBB bbb
+aa abb aBB bbb
+aa aaa aaaabb
+aa aaa aaabab
+aa aaa aaabaB
+aa aaa aaabAb
+aa aaa aaabAB
+aa aaa aaabbb
+aa aaa aabaab
+aa aaa aabaaB
+aa aaa aababb
+aa aaa aabaBB
+aa aaa aabAAb
+aa aaa aabAAB
+aa aaa aabAbb
+aa aaa aabABB
+aa aaa aabbbb
+aa aaa ababab
+aa aaa ababaB
+aa aaa ababAb
+aa aaa ababAB
+aa aaa ababbb
+aa aaa abaBAB
+aa aaa abaBBB
+aa aaa abAbbb
+aa aaa abABBB
+aa aaa abbabb
+aa aaa abbaBB
+aa aaa abbAbb
+aa aaa abbABB
+aa aaa abbbbb
+aa aab aaaaab
+aa aab aaaaaB
+aa aab aaaabb
+aa aab aaaaBB
+aa aab aaabab
+aa aab aaabaB
+aa aab aaabAb
+aa aab aaabAB
+aa aab aaabbb
+aa aab aaaBaB
+aa aab aaaBAB
+aa aab aaaBBB
+aa aab aabaab
+aa aab aabaaB
+aa aab aababb
+aa aab aabaBB
+aa aab aabAAb
+aa aab aabAAB
+aa aab aabAbb
+aa aab aabABB
+aa aab aabbaB
+aa aab aabbAB
+aa aab aabbbb
+aa aab aaBaaB
+aa aab aaBaBB
+aa aab aaBABB
+aa aab aaBBBB
+aa aab ababab
+aa aab ababaB
+aa aab ababAb
+aa aab ababAB
+aa aab ababbb
+aa aab abaBaB
+aa aab abaBAB
+aa aab abaBBB
+aa aab abAbaB
+aa aab abAbAb
+aa aab abAbAB
+aa aab abAbbb
+aa aab abABBB
+aa aab abbabb
+aa aab abbaBB
+aa aab abbAbb
+aa aab abbABB
+aa aab abbbaB
+aa aab abbbbb
+aa aab aBaBaB
+aa aab aBaBBB
+aa aab aBBaBB
+aa aab aBBBBB
+aa aab bbbbbb
+aa abb aaaaaa
+aa abb aaaaab
+aa abb aaaaaB
+aa abb aaaabb
+aa abb aaaaBB
+aa abb aaabab
+aa abb aaabaB
+aa abb aaabAb
+aa abb aaabAB
+aa abb aaabbb
+aa abb aaaBaB
+aa abb aaaBAB
+aa abb aaaBBB
+aa abb aabaab
+aa abb aabaaB
+aa abb aababb
+aa abb aabaBB
+aa abb aabAAb
+aa abb aabAAB
+aa abb aabAbb
+aa abb aabABB
+aa abb aabbaB
+aa abb aabbAB
+aa abb aabbbb
+aa abb aaBaaB
+aa abb aaBaBB
+aa abb aaBABB
+aa abb aaBBBB
+aa abb ababab
+aa abb ababaB
+aa abb ababAb
+aa abb ababAB
+aa abb ababbb
+aa abb abaBaB
+aa abb abaBAB
+aa abb abaBBB
+aa abb abAbaB
+aa abb abAbAb
+aa abb abAbAB
+aa abb abAbbb
+aa abb abABBB
+aa abb abbabb
+aa abb abbaBB
+aa abb abbAbb
+aa abb abbABB
+aa abb abbbaB
+aa abb abbbbb
+aa abb aBaBaB
+aa abb aBaBBB
+aa abb aBBaBB
+aa abb aBBBBB
+aa abb bbbbbb
+aa bbb aaaaab
+aa bbb aaaabb
+aa bbb aaabab
+aa bbb aaabaB
+aa bbb aaabAb
+aa bbb aaabAB
+aa bbb aaabbb
+aa bbb aabaab
+aa bbb aabaaB
+aa bbb aababb
+aa bbb aabaBB
+aa bbb aabAAb
+aa bbb aabAAB
+aa bbb aabAbb
+aa bbb aabABB
+aa bbb aabbbb
+aa bbb ababab
+aa bbb ababaB
+aa bbb ababAb
+aa bbb ababAB
+aa bbb ababbb
+aa bbb abaBAB
+aa bbb abaBBB
+aa bbb abAbbb
+aa bbb abABBB
+aa bbb abbabb
+aa bbb abbaBB
+aa bbb abbAbb
+aa bbb abbABB
+aa bbb abbbbb
+aa aaaa aaabb
+aa aaaa aabab
+aa aaaa aabaB
+aa aaaa aabAb
+aa aaaa aabAB
+aa aaaa aabbb
+aa aaaa ababb
+aa aaaa abaBB
+aa aaaa abAbb
+aa aaaa abABB
+aa aaaa abbbb
+aa aaab aaaab
+aa aaab aaaaB
+aa aaab aaabb
+aa aaab aaaBB
+aa aaab aabab
+aa aaab aabaB
+aa aaab aabAb
+aa aaab aabAB
+aa aaab aabbb
+aa aaab aaBaB
+aa aaab aaBAB
+aa aaab aaBBB
+aa aaab ababb
+aa aaab abaBB
+aa aaab abAbb
+aa aaab abABB
+aa aaab abbaB
+aa aaab abbbb
+aa aaab aBaBB
+aa aaab aBBBB
+aa aaab bbbbb
+aa aabb aaaaa
+aa aabb aaaab
+aa aabb aaaaB
+aa aabb aaabb
+aa aabb aaaBB
+aa aabb aabab
+aa aabb aabaB
+aa aabb aabAb
+aa aabb aabAB
+aa aabb aabbb
+aa aabb aaBaB
+aa aabb aaBAB
+aa aabb aaBBB
+aa aabb ababb
+aa aabb abaBB
+aa aabb abAbb
+aa aabb abABB
+aa aabb abbaB
+aa aabb abbbb
+aa aabb aBaBB
+aa aabb aBBBB
+aa aabb bbbbb
+aa abab aaaaa
+aa abab aaaab
+aa abab aaaaB
+aa abab aaabb
+aa abab aaaBB
+aa abab aabab
+aa abab aabaB
+aa abab aabAb
+aa abab aabAB
+aa abab aabbb
+aa abab aaBaB
+aa abab aaBAB
+aa abab aaBBB
+aa abab ababb
+aa abab abaBB
+aa abab abAbb
+aa abab abABB
+aa abab abbaB
+aa abab abbbb
+aa abab aBaBB
+aa abab aBBBB
+aa abab bbbbb
+aa abaB aaaaa
+aa abaB aaaab
+aa abaB aaabb
+aa abaB aabab
+aa abaB aabaB
+aa abaB aabAb
+aa abaB aabAB
+aa abaB aabbb
+aa abaB ababb
+aa abaB abaBB
+aa abaB abAbb
+aa abaB abABB
+aa abaB abbbb
+aa abaB bbbbb
+aa abAb aaaaa
+aa abAb aaaab
+aa abAb aaabb
+aa abAb aabab
+aa abAb aabaB
+aa abAb aabAb
+aa abAb aabAB
+aa abAb aabbb
+aa abAb ababb
+aa abAb abaBB
+aa abAb abAbb
+aa abAb abABB
+aa abAb abbbb
+aa abAb bbbbb
+aa abAB aaaaa
+aa abAB aaaab
+aa abAB aaabb
+aa abAB aabab
+aa abAB aabaB
+aa abAB aabAb
+aa abAB aabAB
+aa abAB aabbb
+aa abAB ababb
+aa abAB abaBB
+aa abAB abAbb
+aa abAB abABB
+aa abAB abbbb
+aa abAB bbbbb
+aa abbb aaaaa
+aa abbb aaaab
+aa abbb aaaaB
+aa abbb aaabb
+aa abbb aaaBB
+aa abbb aabab
+aa abbb aabaB
+aa abbb aabAb
+aa abbb aabAB
+aa abbb aabbb
+aa abbb aaBaB
+aa abbb aaBAB
+aa abbb aaBBB
+aa abbb ababb
+aa abbb abaBB
+aa abbb abAbb
+aa abbb abABB
+aa abbb abbaB
+aa abbb abbbb
+aa abbb aBaBB
+aa abbb aBBBB
+aa abbb bbbbb
+aa bbbb aaaab
+aa bbbb aaabb
+aa bbbb aabab
+aa bbbb aabaB
+aa bbbb aabAb
+aa bbbb aabAB
+aa bbbb aabbb
+aa bbbb ababb
+aa bbbb abaBB
+aa bbbb abAbb
+aa bbbb abABB
+aa bbbb abbbb
+aa aaaaaaabb
+aa aaaaaabab
+aa aaaaaabaB
+aa aaaaaabAb
+aa aaaaaabAB
+aa aaaaaabbb
+aa aaaaabaab
+aa aaaaabaaB
+aa aaaaababb
+aa aaaaabaBB
+aa aaaaabAAb
+aa aaaaabAAB
+aa aaaaabAbb
+aa aaaaabABB
+aa aaaaabbbb
+aa aaaabaaab
+aa aaaabaaaB
+aa aaaabaabb
+aa aaaabaaBB
+aa aaaababab
+aa aaaababaB
+aa aaaababAb
+aa aaaababAB
+aa aaaababbb
+aa aaaabaBab
+aa aaaabaBAb
+aa aaaabaBAB
+aa aaaabaBBB
+aa aaaabAAAb
+aa aaaabAAAB
+aa aaaabAAbb
+aa aaaabAABB
+aa aaaabAbAb
+aa aaaabAbAB
+aa aaaabAbbb
+aa aaaabABAb
+aa aaaabABBB
+aa aaaabbabb
+aa aaaabbaBB
+aa aaaabbAbb
+aa aaaabbABB
+aa aaaabbbbb
+aa aaabaaabb
+aa aaabaaaBB
+aa aaabaabab
+aa aaabaabaB
+aa aaabaabAb
+aa aaabaabAB
+aa aaabaabbb
+aa aaabaaBab
+aa aaabaaBaB
+aa aaabaaBAb
+aa aaabaaBAB
+aa aaabaaBBB
+aa aaabababb
+aa aaababaBB
+aa aaababAAb
+aa aaababAAB
+aa aaababAbb
+aa aaababABB
+aa aaababbab
+aa aaababbaB
+aa aaababbAb
+aa aaababbAB
+aa aaababbbb
+aa aaabaBabb
+aa aaabaBaBB
+aa aaabaBAAb
+aa aaabaBAAB
+aa aaabaBAbb
+aa aaabaBABB
+aa aaabaBBab
+aa aaabaBBAb
+aa aaabaBBAB
+aa aaabaBBBB
+aa aaabAAAbb
+aa aaabAAABB
+aa aaabAAbAb
+aa aaabAAbAB
+aa aaabAAbbb
+aa aaabAABAb
+aa aaabAABAB
+aa aaabAABBB
+aa aaabAbabb
+aa aaabAbaBB
+aa aaabAbAbb
+aa aaabAbABB
+aa aaabAbbAb
+aa aaabAbbAB
+aa aaabAbbbb
+aa aaabABabb
+aa aaabABaBB
+aa aaabABAbb
+aa aaabABABB
+aa aaabABBAb
+aa aaabABBBB
+aa aaabbaabb
+aa aaabbaaBB
+aa aaabbabbb
+aa aaabbaBBB
+aa aaabbAAbb
+aa aaabbAABB
+aa aaabbAbbb
+aa aaabbABBB
+aa aaabbbbbb
+aa aabaabaab
+aa aabaabaaB
+aa aabaababb
+aa aabaabaBB
+aa aabaabAAb
+aa aabaabAAB
+aa aabaabAbb
+aa aabaabABB
+aa aabaabbaB
+aa aabaabbAB
+aa aabaabbbb
+aa aabaaBaBB
+aa aabaaBAAB
+aa aabaaBABB
+aa aabaaBBBB
+aa aababaabb
+aa aababaaBB
+aa aabababab
+aa aabababaB
+aa aabababAb
+aa aabababAB
+aa aabababbb
+aa aababaBab
+aa aababaBaB
+aa aababaBAb
+aa aababaBAB
+aa aababaBBB
+aa aababAAbb
+aa aababAABB
+aa aababAbab
+aa aababAbaB
+aa aababAbAb
+aa aababAbAB
+aa aababAbbb
+aa aababABab
+aa aababABaB
+aa aababABAb
+aa aababABAB
+aa aababABBB
+aa aababbabb
+aa aababbaBB
+aa aababbAAb
+aa aababbAAB
+aa aababbAbb
+aa aababbABB
+aa aababbbab
+aa aababbbaB
+aa aababbbAb
+aa aababbbAB
+aa aababbbbb
+aa aabaBaabb
+aa aabaBabaB
+aa aabaBabAb
+aa aabaBabAB
+aa aabaBabbb
+aa aabaBaBab
+aa aabaBaBAb
+aa aabaBaBAB
+aa aabaBaBBB
+aa aabaBAAbb
+aa aabaBAABB
+aa aabaBAbaB
+aa aabaBAbAb
+aa aabaBAbAB
+aa aabaBAbbb
+aa aabaBABab
+aa aabaBABAb
+aa aabaBABAB
+aa aabaBABBB
+aa aabaBBabb
+aa aabaBBaBB
+aa aabaBBAAb
+aa aabaBBAAB
+aa aabaBBAbb
+aa aabaBBABB
+aa aabaBBBab
+aa aabaBBBAb
+aa aabaBBBAB
+aa aabaBBBBB
+aa aabAAbabb
+aa aabAAbaBB
+aa aabAAbbAB
+aa aabAAbbbb
+aa aabAABaBB
+aa aabAABBBB
+aa aabAbaabb
+aa aabAbaaBB
+aa aabAbabAb
+aa aabAbabAB
+aa aabAbabbb
+aa aabAbaBAb
+aa aabAbaBAB
+aa aabAbaBBB
+aa aabAbAbAb
+aa aabAbAbAB
+aa aabAbAbbb
+aa aabAbABAb
+aa aabAbABAB
+aa aabAbABBB
+aa aabAbbabb
+aa aabAbbaBB
+aa aabAbbAbb
+aa aabAbbABB
+aa aabAbbbAb
+aa aabAbbbAB
+aa aabAbbbbb
+aa aabABaabb
+aa aabABabAB
+aa aabABabbb
+aa aabABaBAb
+aa aabABaBBB
+aa aabABAbAB
+aa aabABAbbb
+aa aabABABAb
+aa aabABABBB
+aa aabABBabb
+aa aabABBaBB
+aa aabABBAbb
+aa aabABBABB
+aa aabABBBAb
+aa aabABBBBB
+aa aabbaabbb
+aa aabbaaBBB
+aa aabbababb
+aa aabbabaBB
+aa aabbabAbb
+aa aabbabABB
+aa aabbabbbb
+aa aabbaBabb
+aa aabbaBAbb
+aa aabbaBABB
+aa aabbaBBBB
+aa aabbAAbbb
+aa aabbAABBB
+aa aabbAbAbb
+aa aabbAbABB
+aa aabbAbbbb
+aa aabbABAbb
+aa aabbABBBB
+aa aabbbabbb
+aa aabbbaBBB
+aa aabbbAbbb
+aa aabbbABBB
+aa aabbbbbbb
+aa ababababb
+aa abababaBB
+aa abababAbb
+aa abababABB
+aa abababbaB
+aa abababbAB
+aa abababbbb
+aa ababaBaBB
+aa ababaBABB
+aa ababaBBBB
+aa ababAbabb
+aa ababAbaBB
+aa ababAbAbb
+aa ababAbABB
+aa ababAbbaB
+aa ababAbbAb
+aa ababAbbAB
+aa ababAbbbb
+aa ababABabb
+aa ababABaBB
+aa ababABAbb
+aa ababABABB
+aa ababABBaB
+aa ababABBAb
+aa ababABBAB
+aa ababABBBB
+aa ababbabaB
+aa ababbabAB
+aa ababbabbb
+aa ababbaBAB
+aa ababbaBBB
+aa ababbAbaB
+aa ababbAbAB
+aa ababbAbbb
+aa ababbABBB
+aa ababbbaBB
+aa ababbbABB
+aa ababbbbaB
+aa ababbbbAB
+aa ababbbbbb
+aa abaBabaBB
+aa abaBabABB
+aa abaBAbaBB
+aa abaBAbABB
+aa abaBAbbAB
+aa abaBABaBB
+aa abaBABBAB
+aa abaBABBBB
+aa abaBBaBBB
+aa abaBBABBB
+aa abaBBBBBB
+aa abAbabAbb
+aa abAbabABB
+aa abAbabbAB
+aa abAbabbbb
+aa abAbaBABB
+aa abAbaBBBB
+aa abAbbabAB
+aa abAbbabbb
+aa abAbbaBBB
+aa abAbbAbbb
+aa abAbbABBB
+aa abAbbbaBB
+aa abAbbbABB
+aa abAbbbbAB
+aa abAbbbbbb
+aa abABabABB
+aa abABBaBBB
+aa abABBABBB
+aa abABBBBBB
+aa abbabbabb
+aa abbabbaBB
+aa abbabbAbb
+aa abbabbABB
+aa abbabbbbb
+aa abbaBBABB
+aa abbaBBBBB
+aa abbAbbbbb
+aa abbABBBBB
+aa abbbabbbb
+aa abbbaBBBB
+aa abbbAbbbb
+aa abbbABBBB
+aa abbbbbbbb
+aaa aab aaaab
+aaa aab aaaaB
+aaa aab aaabb
+aaa aab aaaBB
+aaa aab aabab
+aaa aab aabaB
+aaa aab aabAb
+aaa aab aabAB
+aaa aab aabbb
+aaa aab aaBaB
+aaa aab aaBAB
+aaa aab aaBBB
+aaa aab ababb
+aaa aab abaBB
+aaa aab abAbb
+aaa aab abABB
+aaa aab abbaB
+aaa aab abbbb
+aaa aab aBaBB
+aaa aab aBBBB
+aaa aab bbbbb
+aaa abb aaaaa
+aaa abb aaaab
+aaa abb aaaaB
+aaa abb aaabb
+aaa abb aaaBB
+aaa abb aabab
+aaa abb aabaB
+aaa abb aabAb
+aaa abb aabAB
+aaa abb aabbb
+aaa abb aaBaB
+aaa abb aaBAB
+aaa abb aaBBB
+aaa abb ababb
+aaa abb abaBB
+aaa abb abAbb
+aaa abb abABB
+aaa abb abbaB
+aaa abb abbbb
+aaa abb aBaBB
+aaa abb aBBBB
+aaa abb bbbbb
+aaa bbb aaaab
+aaa bbb aaabb
+aaa bbb aabab
+aaa bbb aabaB
+aaa bbb aabAb
+aaa bbb aabAB
+aab aaB aaaaa
+aab aaB aaaab
+aab aaB aaabb
+aab aaB aabab
+aab aaB aabaB
+aab aaB aabAb
+aab aaB aabAB
+aab aaB aabbb
+aab aaB ababb
+aab aaB abaBB
+aab aaB abAbb
+aab aaB abABB
+aab aaB abbbb
+aab aaB bbbbb
+aab abb aaaaa
+aab abb aaaab
+aab abb aaaaB
+aab abb aaabb
+aab abb aaaBB
+aab abb aabab
+aab abb aabaB
+aab abb aabAb
+aab abb aabAB
+aab abb aaBaB
+aab abb aaBAB
+aab aBB aaaaa
+aab aBB aaaab
+aab aBB aaaaB
+aab aBB aaabb
+aab aBB aaaBB
+aab aBB aabab
+aab aBB aabaB
+aab aBB aabAb
+aab aBB aabAB
+aab aBB aaBaB
+aab aBB aaBAB
+aaa aaaa aabb
+aaa aaaa abab
+aaa aaaa abaB
+aaa aaaa abAb
+aaa aaaa abAB
+aaa aaaa abbb
+aaa aaab aaaB
+aaa aaab aabb
+aaa aaab aaBB
+aaa aaab abab
+aaa aaab abaB
+aaa aaab abAb
+aaa aaab abAB
+aaa aaab abbb
+aaa aaab aBaB
+aaa aaab aBBB
+aaa aaab bbbb
+aaa aabb aaBB
+aaa aabb abab
+aaa aabb abaB
+aaa aabb abAb
+aaa aabb abAB
+aaa aabb abbb
+aaa aabb aBaB
+aaa aabb aBBB
+aaa aabb bbbb
+aaa abab abaB
+aaa abab abAb
+aaa abab abAB
+aaa abab abbb
+aaa abab aBaB
+aaa abab aBBB
+aaa abab bbbb
+aaa abaB abAb
+aaa abaB abAB
+aaa abaB abbb
+aaa abaB bbbb
+aaa abAb abAB
+aaa abAb abbb
+aaa abAb bbbb
+aaa abAB abbb
+aaa abAB bbbb
+aaa abbb aBBB
+aaa abbb bbbb
+aab aaaa aaab
+aab aaaa aaaB
+aab aaaa aabb
+aab aaaa aaBB
+aab aaaa abab
+aab aaaa abaB
+aab aaaa abAb
+aab aaaa abAB
+aab aaaa abbb
+aab aaaa aBaB
+aab aaaa aBBB
+aab aaaa bbbb
+aab aaab aaaB
+aab aaab aabb
+aab aaab aaBB
+aab aaab abab
+aab aaab abaB
+aab aaab abAb
+aab aaab abAB
+aab aaab abbb
+aab aaab aBaB
+aab aaab aBBB
+aab aaab bbbb
+aab aaaB aabb
+aab aaaB aaBB
+aab aaaB abab
+aab aaaB abaB
+aab aaaB abAb
+aab aaaB abAB
+aab aaaB abbb
+aab aaaB aBaB
+aab aaaB aBBB
+aab aaaB bbbb
+aab aabb aaBB
+aab aabb abab
+aab aabb abaB
+aab aabb abAb
+aab aabb abAB
+aab aabb abbb
+aab aabb aBaB
+aab aabb aBBB
+aab aabb bbbb
+aab aaBB abab
+aab aaBB abaB
+aab aaBB abAb
+aab aaBB abAB
+aab aaBB abbb
+aab aaBB aBaB
+aab aaBB aBBB
+aab aaBB bbbb
+aab abab abaB
+aab abab abAb
+aab abab abAB
+aab abab abbb
+aab abab aBaB
+aab abab aBBB
+aab abab bbbb
+aab abaB abAb
+aab abaB abAB
+aab abaB abbb
+aab abaB aBaB
+aab abaB aBBB
+aab abaB bbbb
+aab abAb abAB
+aab abAb abbb
+aab abAb aBaB
+aab abAb aBBB
+aab abAb bbbb
+aab abAB abbb
+aab abAB aBaB
+aab abAB aBBB
+aab abAB bbbb
+aab abbb aBaB
+aab abbb aBBB
+aab abbb bbbb
+aab aBaB aBBB
+aab aBaB bbbb
+aab aBBB bbbb
+aaa aaaaaabb
+aaa aaaaabab
+aaa aaaaabaB
+aaa aaaaabAb
+aaa aaaaabAB
+aaa aaaaabbb
+aaa aaaabaab
+aaa aaaabaaB
+aaa aaaababb
+aaa aaaabaBB
+aaa aaaabAAb
+aaa aaaabAAB
+aaa aaaabAbb
+aaa aaaabABB
+aaa aaaabbbb
+aaa aaabaaab
+aaa aaabaaaB
+aaa aaabaabb
+aaa aaabaaBB
+aaa aaababab
+aaa aaababaB
+aaa aaababAb
+aaa aaababAB
+aaa aaababbb
+aaa aaabaBab
+aaa aaabaBAb
+aaa aaabaBAB
+aaa aaabaBBB
+aaa aaabAAAb
+aaa aaabAAAB
+aaa aaabAAbb
+aaa aaabAABB
+aaa aaabAbAb
+aaa aaabAbAB
+aaa aaabAbbb
+aaa aaabABAb
+aaa aaabABBB
+aaa aaabbabb
+aaa aaabbaBB
+aaa aaabbAbb
+aaa aaabbABB
+aaa aaabbbbb
+aaa aabaabab
+aaa aabaabaB
+aaa aabaabAb
+aaa aabaabAB
+aaa aabaabbb
+aaa aabaaBaB
+aaa aabaaBAB
+aaa aabaaBBB
+aaa aabababb
+aaa aababaBB
+aaa aababAAb
+aaa aababAAB
+aaa aababAbb
+aaa aababABB
+aaa aababbab
+aaa aababbaB
+aaa aababbAb
+aaa aababbAB
+aaa aababbbb
+aaa aabaBabb
+aaa aabaBaBB
+aaa aabaBAAb
+aaa aabaBAAB
+aaa aabaBAbb
+aaa aabaBABB
+aaa aabaBBab
+aaa aabaBBAb
+aaa aabaBBAB
+aaa aabaBBBB
+aaa aabAAbbb
+aaa aabAABBB
+aaa aabAbabb
+aaa aabAbaBB
+aaa aabAbAbb
+aaa aabAbABB
+aaa aabAbbAb
+aaa aabAbbAB
+aaa aabAbbbb
+aaa aabABabb
+aaa aabABaBB
+aaa aabABAbb
+aaa aabABABB
+aaa aabABBAb
+aaa aabABBBB
+aaa aabbaabb
+aaa aabbaaBB
+aaa aabbabbb
+aaa aabbaBBB
+aaa aabbAAbb
+aaa aabbAABB
+aaa aabbAbbb
+aaa aabbABBB
+aaa aabbbbbb
+aaa abababab
+aaa abababaB
+aaa abababAb
+aaa abababAB
+aaa abababbb
+aaa ababaBaB
+aaa ababaBAB
+aaa ababaBBB
+aaa ababAbaB
+aaa ababAbAb
+aaa ababAbAB
+aaa ababAbbb
+aaa ababABaB
+aaa ababABAb
+aaa ababABAB
+aaa ababABBB
+aaa ababbabb
+aaa ababbaBB
+aaa ababbAbb
+aaa ababbABB
+aaa ababbbaB
+aaa ababbbAB
+aaa ababbbbb
+aaa abaBabaB
+aaa abaBabAB
+aaa abaBAbAB
+aaa abaBABBB
+aaa abaBBaBB
+aaa abaBBABB
+aaa abaBBBBB
+aaa abAbabAb
+aaa abAbabAB
+aaa abAbabbb
+aaa abAbaBAB
+aaa abAbaBBB
+aaa abAbbabb
+aaa abAbbaBB
+aaa abAbbABB
+aaa abAbbbAB
+aaa abAbbbbb
+aaa abABabAB
+aaa abABBaBB
+aaa abABBBBB
+aaa abbabbbb
+aaa abbaBBBB
+aaa abbAbbbb
+aaa abbABBBB
+aaa abbbabbb
+aaa abbbaBBB
+aaa abbbAbbb
+aaa abbbABBB
+aaa abbbbbbb
+aab aaaaaaab
+aab aaaaaaaB
+aab aaaaaabb
+aab aaaaaaBB
+aab aaaaabab
+aab aaaaabaB
+aab aaaaabAb
+aab aaaaabAB
+aab aaaaabbb
+aab aaaaaBaB
+aab aaaaaBAB
+aab aaaaaBBB
+aab aaaabaab
+aab aaaabaaB
+aab aaaababb
+aab aaaabaBB
+aab aaaabAAb
+aab aaaabAAB
+aab aaaabAbb
+aab aaaabABB
+aab aaaabbaB
+aab aaaabbAB
+aab aaaabbbb
+aab aaaaBaaB
+aab aaaaBaBB
+aab aaaaBAAB
+aab aaaaBABB
+aab aaaaBBBB
+aab aaabaaab
+aab aaabaaaB
+aab aaabaabb
+aab aaabaaBB
+aab aaababab
+aab aaababaB
+aab aaababAb
+aab aaababAB
+aab aaababbb
+aab aaabaBab
+aab aaabaBaB
+aab aaabaBAb
+aab aaabaBAB
+aab aaabaBBB
+aab aaabAAAb
+aab aaabAAAB
+aab aaabAAbb
+aab aaabAABB
+aab aaabAbaB
+aab aaabAbAb
+aab aaabAbAB
+aab aaabAbbb
+aab aaabABaB
+aab aaabABAb
+aab aaabABAB
+aab aaabABBB
+aab aaabbaaB
+aab aaabbabb
+aab aaabbaBB
+aab aaabbAAB
+aab aaabbAbb
+aab aaabbABB
+aab aaabbbaB
+aab aaabbbAB
+aab aaabbbbb
+aab aaaBaaaB
+aab aaaBaaBB
+aab aaaBabaB
+aab aaaBabAB
+aab aaaBaBaB
+aab aaaBaBAB
+aab aaaBaBBB
+aab aaaBAABB
+aab aaaBAbAB
+aab aaaBABAB
+aab aaaBABBB
+aab aaaBBaBB
+aab aaaBBABB
+aab aaaBBBBB
+aab aabaabab
+aab aabaabaB
+aab aabaabAb
+aab aabaabAB
+aab aabaabbb
+aab aabaaBaB
+aab aabaaBAB
+aab aabaaBBB
+aab aababaaB
+aab aabababb
+aab aababaBB
+aab aababAAb
+aab aababAAB
+aab aababAbb
+aab aababABB
+aab aababbab
+aab aababbaB
+aab aababbAb
+aab aababbAB
+aab aababbbb
+aab aabaBaaB
+aab aabaBabb
+aab aabaBaBB
+aab aabaBAAb
+aab aabaBAAB
+aab aabaBAbb
+aab aabaBABB
+aab aabaBBab
+aab aabaBBaB
+aab aabaBBAb
+aab aabaBBAB
+aab aabaBBBB
+aab aabAAbaB
+aab aabAAbAb
+aab aabAAbAB
+aab aabAAbbb
+aab aabAABaB
+aab aabAABBB
+aab aabAbaaB
+aab aabAbabb
+aab aabAbaBB
+aab aabAbAbb
+aab aabAbABB
+aab aabAbbaB
+aab aabAbbAb
+aab aabAbbAB
+aab aabAbbbb
+aab aabABaaB
+aab aabABabb
+aab aabABaBB
+aab aabABAbb
+aab aabABABB
+aab aabABBaB
+aab aabABBAb
+aab aabABBAB
+aab aabABBBB
+aab aabbaabb
+aab aabbaaBB
+aab aabbabaB
+aab aabbabAB
+aab aabbabbb
+aab aabbaBaB
+aab aabbaBAB
+aab aabbaBBB
+aab aabbAAbb
+aab aabbAABB
+aab aabbAbaB
+aab aabbAbAB
+aab aabbAbbb
+aab aabbABaB
+aab aabbABAB
+aab aabbABBB
+aab aabbbaaB
+aab aabbbaBB
+aab aabbbABB
+aab aabbbbaB
+aab aabbbbAB
+aab aabbbbbb
+aab aaBaaBaB
+aab aaBaaBAB
+aab aaBaaBBB
+aab aaBabaBB
+aab aaBabABB
+aab aaBabbaB
+aab aaBabbAB
+aab aaBaBaBB
+aab aaBaBABB
+aab aaBaBBaB
+aab aaBaBBAB
+aab aaBaBBBB
+aab aaBAbaBB
+aab aaBAbABB
+aab aaBAbbAB
+aab aaBABaBB
+aab aaBABABB
+aab aaBABBAB
+aab aaBABBBB
+aab aaBBaaBB
+aab aaBBaBBB
+aab aaBBABBB
+aab aaBBBBBB
+aab abababab
+aab abababaB
+aab abababAb
+aab abababAB
+aab abababbb
+aab ababaBaB
+aab ababaBAB
+aab ababaBBB
+aab ababAbaB
+aab ababAbAb
+aab ababAbAB
+aab ababAbbb
+aab ababABaB
+aab ababABAb
+aab ababABAB
+aab ababABBB
+aab ababbabb
+aab ababbaBB
+aab ababbAbb
+aab ababbABB
+aab ababbbaB
+aab ababbbAB
+aab ababbbbb
+aab abaBabaB
+aab abaBabAB
+aab abaBaBaB
+aab abaBaBAB
+aab abaBaBBB
+aab abaBAbAB
+aab abaBABBB
+aab abaBBaBB
+aab abaBBABB
+aab abaBBBBB
+aab abAbabAb
+aab abAbabAB
+aab abAbabbb
+aab abAbaBaB
+aab abAbaBAB
+aab abAbaBBB
+aab abAbAbaB
+aab abAbAbAb
+aab abAbAbAB
+aab abAbAbbb
+aab abAbABaB
+aab abAbABBB
+aab abAbbabb
+aab abAbbaBB
+aab abAbbAbb
+aab abAbbABB
+aab abAbbbaB
+aab abAbbbAb
+aab abAbbbAB
+aab abAbbbbb
+aab abABabAB
+aab abABabbb
+aab abABBabb
+aab abABBaBB
+aab abABBAbb
+aab abABBABB
+aab abABBBaB
+aab abABBBAb
+aab abABBBBB
+aab abbabbaB
+aab abbabbbb
+aab abbaBaBB
+aab abbaBBBB
+aab abbAbAbb
+aab abbAbABB
+aab abbAbbaB
+aab abbAbbbb
+aab abbABBBB
+aab abbbabbb
+aab abbbaBaB
+aab abbbaBBB
+aab abbbAbbb
+aab abbbABBB
+aab abbbbaBB
+aab abbbbbaB
+aab abbbbbbb
+aab aBaBaBaB
+aab aBaBaBBB
+aab aBaBBaBB
+aab aBaBBBBB
+aab aBBaBBBB
+aab aBBBaBBB
+aab aBBBBBBB
+aab bbbbbbbb
+aaaa aaaaabb
+aaaa aaaabab
+aaaa aaaabaB
+aaaa aaaabAb
+aaaa aaaabAB
+aaaa aaaabbb
+aaaa aaabaab
+aaaa aaabaaB
+aaaa aaababb
+aaaa aaabaBB
+aaaa aaabAAb
+aaaa aaabAAB
+aaaa aaabAbb
+aaaa aaabABB
+aaaa aaabbbb
+aaaa aabaabb
+aaaa aabaaBB
+aaaa aababab
+aaaa aababaB
+aaaa aababAb
+aaaa aababAB
+aaaa aababbb
+aaaa aabaBab
+aaaa aabaBAb
+aaaa aabaBAB
+aaaa aabaBBB
+aaaa aabAAbb
+aaaa aabAABB
+aaaa aabAbAb
+aaaa aabAbAB
+aaaa aabAbbb
+aaaa aabABAb
+aaaa aabABBB
+aaaa aabbabb
+aaaa aabbaBB
+aaaa aabbAbb
+aaaa aabbABB
+aaaa aabbbbb
+aaaa abababb
+aaaa ababaBB
+aaaa ababAbb
+aaaa ababABB
+aaaa ababbaB
+aaaa ababbAB
+aaaa ababbbb
+aaaa abaBABB
+aaaa abaBBBB
+aaaa abAbabb
+aaaa abAbaBB
+aaaa abAbbAB
+aaaa abAbbbb
+aaaa abABBBB
+aaaa abbabbb
+aaaa abbaBBB
+aaaa abbAbbb
+aaaa abbABBB
+aaaa abbbbbb
+aaab aaaaaab
+aaab aaaaaaB
+aaab aaaaabb
+aaab aaaaaBB
+aaab aaaabab
+aaab aaaabaB
+aaab aaaabAb
+aaab aaaabAB
+aaab aaaabbb
+aaab aaaaBaB
+aaab aaaaBAB
+aaab aaaaBBB
+aaab aaabaab
+aaab aaabaaB
+aaab aaababb
+aaab aaabaBB
+aaab aaabAAb
+aaab aaabAAB
+aaab aaabAbb
+aaab aaabABB
+aaab aaabbaB
+aaab aaabbAB
+aaab aaabbbb
+aaab aaaBaaB
+aaab aaaBaBB
+aaab aaaBAAB
+aaab aaaBABB
+aaab aaaBBBB
+aaab aabaabb
+aaab aabaaBB
+aaab aababab
+aaab aababaB
+aaab aababAb
+aaab aababAB
+aaab aababbb
+aaab aabaBab
+aaab aabaBaB
+aaab aabaBAb
+aaab aabaBAB
+aaab aabaBBB
+aaab aabAAbb
+aaab aabAABB
+aaab aabAbaB
+aaab aabAbAb
+aaab aabAbAB
+aaab aabAbbb
+aaab aabABaB
+aaab aabABAb
+aaab aabABAB
+aaab aabABBB
+aaab aabbaaB
+aaab aabbabb
+aaab aabbaBB
+aaab aabbAbb
+aaab aabbABB
+aaab aabbbaB
+aaab aabbbAB
+aaab aabbbbb
+aaab aaBaaBB
+aaab aaBabaB
+aaab aaBabAB
+aaab aaBaBaB
+aaab aaBaBAB
+aaab aaBaBBB
+aaab aaBAbAB
+aaab aaBABAB
+aaab aaBABBB
+aaab aaBBaBB
+aaab aaBBABB
+aaab aaBBBBB
+aaab abababb
+aaab ababaBB
+aaab ababAbb
+aaab ababABB
+aaab ababbaB
+aaab ababbAB
+aaab ababbbb
+aaab abaBaBB
+aaab abaBABB
+aaab abaBBBB
+aaab abAbabb
+aaab abAbaBB
+aaab abAbAbb
+aaab abAbABB
+aaab abAbbaB
+aaab abAbbAb
+aaab abAbbAB
+aaab abAbbbb
+aaab abABabb
+aaab abABBaB
+aaab abABBAb
+aaab abABBBB
+aaab abbabbb
+aaab abbaBaB
+aaab abbaBBB
+aaab abbAbbb
+aaab abbABBB
+aaab abbbaBB
+aaab abbbbaB
+aaab abbbbbb
+aaab aBaBaBB
+aaab aBaBBBB
+aaab aBBaBBB
+aaab aBBBBBB
+aaab bbbbbbb
+aabb aaaaaaa
+aabb aaaaaab
+aabb aaaaaaB
+aabb aaaaabb
+aabb aaaaaBB
+aabb aaaabab
+aabb aaaabaB
+aabb aaaabAb
+aabb aaaabAB
+aabb aaaabbb
+aabb aaaaBaB
+aabb aaaaBAB
+aabb aaaaBBB
+aabb aaabaab
+aabb aaabaaB
+aabb aaababb
+aabb aaabaBB
+aabb aaabAAb
+aabb aaabAAB
+aabb aaabAbb
+aabb aaabABB
+aabb aaabbaB
+aabb aaabbAB
+aabb aaaBaaB
+aabb aaaBaBB
+aabb aaaBAAB
+aabb aaaBABB
+aabb aabaabb
+aabb aabaaBB
+aabb aababab
+aabb aababaB
+aabb aababAb
+aabb aababAB
+aabb aabaBab
+aabb aabaBaB
+aabb aabaBAb
+aabb aabaBAB
+aabb aabAAbb
+aabb aabAABB
+aabb aabAbaB
+aabb aabAbAb
+aabb aabAbAB
+aabb aabABaB
+aabb aabABAb
+aabb aabABAB
+aabb aabbaaB
+aabb aaBaaBB
+aabb aaBabaB
+aabb aaBabAB
+aabb aaBaBaB
+aabb aaBaBAB
+aabb aaBAbAB
+aabb aaBABAB
+abab aaaaaaa
+abab aaaaaab
+abab aaaaaaB
+abab aaaaabb
+abab aaaaaBB
+abab aaaabab
+abab aaaabaB
+abab aaaabAb
+abab aaaabAB
+abab aaaabbb
+abab aaaaBaB
+abab aaaaBAB
+abab aaaaBBB
+abab aaabaab
+abab aaabaaB
+abab aaababb
+abab aaabaBB
+abab aaabAAb
+abab aaabAAB
+abab aaabAbb
+abab aaabABB
+abab aaabbaB
+abab aaabbAB
+abab aaaBaaB
+abab aaaBaBB
+abab aaaBAAB
+abab aaaBABB
+abab aabaabb
+abab aabaaBB
+abab aababab
+abab aababaB
+abab aababAb
+abab aababAB
+abab aabaBab
+abab aabaBaB
+abab aabaBAb
+abab aabaBAB
+abab aabAAbb
+abab aabAABB
+abab aabAbaB
+abab aabAbAb
+abab aabAbAB
+abab aabABaB
+abab aabABAb
+abab aabABAB
+abab aabbaaB
+abab aaBaaBB
+abab aaBabaB
+abab aaBabAB
+abab aaBaBaB
+abab aaBaBAB
+abab aaBAbAB
+abab aaBABAB
+abaB aaaaaaa
+abaB aaaaaab
+abaB aaaaabb
+abaB aaaabab
+abaB aaaabaB
+abaB aaaabAb
+abaB aaaabAB
+abaB aaaabbb
+abaB aaabaab
+abaB aaabaaB
+abaB aaababb
+abaB aaabaBB
+abaB aaabAAb
+abaB aaabAAB
+abaB aaabAbb
+abaB aaabABB
+abaB aaabbbb
+abaB aabaabb
+abaB aabaaBB
+abaB aababab
+abaB aababaB
+abaB aababAb
+abaB aababAB
+abaB aababbb
+abaB aabaBab
+abaB aabaBAb
+abaB aabaBAB
+abaB aabaBBB
+abaB aabAAbb
+abaB aabAABB
+abaB aabAbAb
+abaB aabAbAB
+abaB aabAbbb
+abaB aabABAb
+abaB aabABBB
+abaB aabbabb
+abaB aabbaBB
+abaB aabbAbb
+abaB aabbABB
+abaB aabbbbb
+abaB abababb
+abaB ababaBB
+abaB ababAbb
+abaB ababABB
+abaB ababbaB
+abaB ababbAB
+abaB ababbbb
+abaB abaBABB
+abaB abaBBBB
+abaB abAbabb
+abaB abAbaBB
+abaB abAbbAB
+abaB abAbbbb
+abaB abABBBB
+abaB abbabbb
+abaB abbaBBB
+abaB abbAbbb
+abaB abbABBB
+abaB abbbbbb
+abaB bbbbbbb
+abAB aaaaaaa
+abAB aaaaaab
+abAB aaaaabb
+abAB aaaabab
+abAB aaaabaB
+abAB aaaabAb
+abAB aaaabAB
+abAB aaaabbb
+abAB aaabaab
+abAB aaabaaB
+abAB aaababb
+abAB aaabaBB
+abAB aaabAAb
+abAB aaabAAB
+abAB aaabAbb
+abAB aaabABB
+abAB aabaabb
+abAB aabaaBB
+abAB aababab
+abAB aababaB
+abAB aababAb
+abAB aababAB
+abAB aabaBab
+abAB aabaBAb
+abAB aabaBAB
+abAB aabAAbb
+abAB aabAABB
+abAB aabAbAb
+abAB aabAbAB
+abAB aabABAb
+aaaaa aaaabb
+aaaaa aaabab
+aaaaa aaabaB
+aaaaa aaabAb
+aaaaa aaabAB
+aaaaa aaabbb
+aaaaa aabaab
+aaaaa aabaaB
+aaaaa aababb
+aaaaa aabaBB
+aaaaa aabAAb
+aaaaa aabAAB
+aaaaa aabAbb
+aaaaa aabABB
+aaaaa aabbbb
+aaaaa ababab
+aaaaa ababaB
+aaaaa ababAb
+aaaaa ababAB
+aaaaa ababbb
+aaaaa abaBAB
+aaaaa abaBBB
+aaaaa abAbbb
+aaaaa abABBB
+aaaaa abbabb
+aaaaa abbaBB
+aaaaa abbAbb
+aaaaa abbABB
+aaaaa abbbbb
+aaaab aaaaab
+aaaab aaaaaB
+aaaab aaaabb
+aaaab aaaaBB
+aaaab aaabab
+aaaab aaabaB
+aaaab aaabAb
+aaaab aaabAB
+aaaab aaabbb
+aaaab aaaBaB
+aaaab aaaBAB
+aaaab aaaBBB
+aaaab aabaab
+aaaab aabaaB
+aaaab aababb
+aaaab aabaBB
+aaaab aabAAb
+aaaab aabAAB
+aaaab aabAbb
+aaaab aabABB
+aaaab aabbaB
+aaaab aabbAB
+aaaab aabbbb
+aaaab aaBaaB
+aaaab aaBaBB
+aaaab aaBABB
+aaaab aaBBBB
+aaaab ababab
+aaaab ababaB
+aaaab ababAb
+aaaab ababAB
+aaaab ababbb
+aaaab abaBaB
+aaaab abaBAB
+aaaab abaBBB
+aaaab abAbaB
+aaaab abAbAb
+aaaab abAbAB
+aaaab abAbbb
+aaaab abABBB
+aaaab abbabb
+aaaab abbaBB
+aaaab abbAbb
+aaaab abbABB
+aaaab abbbaB
+aaaab abbbbb
+aaaab aBaBaB
+aaaab aBaBBB
+aaaab aBBaBB
+aaaab aBBBBB
+aaaab bbbbbb
+aaabb aaaaaa
+aaabb aaaaab
+aaabb aaaaaB
+aaabb aaaabb
+aaabb aaaaBB
+aaabb aaabab
+aaabb aaabaB
+aaabb aaabAb
+aaabb aaabAB
+aaabb aaabbb
+aaabb aaaBaB
+aaabb aaaBAB
+aaabb aaaBBB
+aaabb aabaab
+aaabb aabaaB
+aaabb aababb
+aaabb aabaBB
+aaabb aabAAb
+aaabb aabAAB
+aaabb aabAbb
+aaabb aabABB
+aaabb aabbaB
+aaabb aabbAB
+aaabb aabbbb
+aaabb aaBaaB
+aaabb aaBaBB
+aaabb aaBABB
+aaabb aaBBBB
+aaabb ababab
+aaabb ababaB
+aaabb ababAb
+aaabb ababAB
+aaabb ababbb
+aaabb abaBaB
+aaabb abaBAB
+aaabb abaBBB
+aaabb abAbaB
+aaabb abAbAb
+aaabb abAbAB
+aaabb abAbbb
+aaabb abABBB
+aaabb abbabb
+aaabb abbaBB
+aaabb abbAbb
+aaabb abbABB
+aaabb abbbaB
+aaabb abbbbb
+aaabb aBaBaB
+aaabb aBaBBB
+aaabb aBBaBB
+aaabb aBBBBB
+aaabb bbbbbb
+aabab aaaaaa
+aabab aaaaab
+aabab aaaaaB
+aabab aaaabb
+aabab aaaaBB
+aabab aaabab
+aabab aaabaB
+aabab aaabAb
+aabab aaabAB
+aabab aaabbb
+aabab aaaBaB
+aabab aaaBAB
+aabab aaaBBB
+aabab aabaab
+aabab aabaaB
+aabab aababb
+aabab aabaBB
+aabab aabAAb
+aabab aabAAB
+aabab aabAbb
+aabab aabABB
+aabab aabbaB
+aabab aabbAB
+aabab aabbbb
+aabab aaBaaB
+aabab aaBaBB
+aabab aaBABB
+aabab aaBBBB
+aabab ababab
+aabab ababaB
+aabab ababAb
+aabab ababAB
+aabab ababbb
+aabab abaBaB
+aabab abaBAB
+aabab abaBBB
+aabab abAbaB
+aabab abAbAb
+aabab abAbAB
+aabab abAbbb
+aabab abABBB
+aabab abbabb
+aabab abbaBB
+aabab abbAbb
+aabab abbABB
+aabab abbbaB
+aabab abbbbb
+aabab aBaBaB
+aabab aBaBBB
+aabab aBBaBB
+aabab aBBBBB
+aabab bbbbbb
+aabaB aaaaaa
+aabaB aaaaab
+aabaB aaaabb
+aabaB aaabab
+aabaB aaabaB
+aabaB aaabAb
+aabaB aaabAB
+aabaB aaabbb
+aabaB aaaBab
+aabaB aaaBAb
+aabaB aabaab
+aabaB aabaaB
+aabaB aababb
+aabaB aabaBB
+aabaB aabAAb
+aabaB aabAAB
+aabaB aabAbb
+aabaB aabABB
+aabaB aabbab
+aabaB aabbAb
+aabaB aabbbb
+aabaB aaBabb
+aabaB aaBAbb
+aabaB ababab
+aabaB ababaB
+aabaB ababAb
+aabaB ababAB
+aabaB ababbb
+aabaB abaBAb
+aabaB abaBAB
+aabaB abaBBB
+aabaB abAbbb
+aabaB abABBB
+aabaB abbabb
+aabaB abbaBB
+aabaB abbAbb
+aabaB abbABB
+aabaB abbbbb
+aabaB bbbbbb
+aabAb aaaaaa
+aabAb aaaaab
+aabAb aaaaaB
+aabAb aaaabb
+aabAb aaaaBB
+aabAb aaabab
+aabAb aaabaB
+aabAb aaabAb
+aabAb aaabAB
+aabAb aaabbb
+aabAb aaaBaB
+aabAb aaaBAB
+aabAb aaaBBB
+aabAb aabaab
+aabAb aabaaB
+aabAb aababb
+aabAb aabaBB
+aabAb aabAAb
+aabAb aabAAB
+aabAb aabAbb
+aabAb aabABB
+aabAb aabbaB
+aabAb aabbAB
+aabAb aabbbb
+aabAb aaBaaB
+aabAb aaBaBB
+aabAb aaBABB
+aabAb aaBBBB
+aabAb ababab
+aabAb ababaB
+aabAb ababAb
+aabAb ababAB
+aabAb ababbb
+aabAb abaBaB
+aabAb abaBAB
+aabAb abaBBB
+aabAb abAbaB
+aabAb abAbAb
+aabAb abAbAB
+aabAb abAbbb
+aabAb abABBB
+aabAb abbabb
+aabAb abbaBB
+aabAb abbAbb
+aabAb abbABB
+aabAb abbbaB
+aabAb abbbbb
+aabAb aBaBaB
+aabAb aBaBBB
+aabAb aBBaBB
+aabAb aBBBBB
+aabAb bbbbbb
+aabAB aaaaaa
+aabAB aaaaab
+aabAB aaaabb
+aabAB aaabab
+aabAB aaabaB
+aabAB aaabAb
+aabAB aaabAB
+aabAB aaabbb
+aabAB aaaBab
+aabAB aaaBAb
+aabAB aabaab
+aabAB aabaaB
+aabAB aababb
+aabAB aabaBB
+aabAB aabAAb
+aabAB aabAAB
+aabAB aabAbb
+aabAB aabABB
+aabAB aabbab
+aabAB aabbAb
+aabAB aabbbb
+aabAB aaBabb
+aabAB aaBAbb
+aabAB ababab
+aabAB ababaB
+aabAB ababAb
+aabAB ababAB
+aabAB ababbb
+aabAB abaBAb
+aabAB abaBAB
+aabAB abaBBB
+aabAB abAbbb
+aabAB abABBB
+aabAB abbabb
+aabAB abbaBB
+aabAB abbAbb
+aabAB abbABB
+aabAB abbbbb
+aabAB bbbbbb
+aa bb cc aaabc
+aa bb cc aabac
+aa bb cc aabAc
+aa bb cc aabbc
+aa bb cc aabcb
+aa bb cc aabcB
+aa bb cc ababc
+aa bb cc abaBc
+aa bb cc abABc
+aa bb aaa abcc
+aa bb aaa acbc
+aa bb aaa acbC
+aa bb aab aacc
+aa bb aab abcc
+aa bb aab aBcc
+aa bb aab acac
+aa bb aab acaC
+aa bb aab acAc
+aa bb aab acAC
+aa bb aab acbc
+aa bb aab acbC
+aa bb aab acBc
+aa bb aab acBC
+aa bb aab accc
+aa bb aab bbcc
+aa bb aab bcbc
+aa bb aab bcbC
+aa bb aab bcBc
+aa bb aab bcBC
+aa bb aab bccc
+aa bb aac aabc
+aa bb aac aabC
+aa bb aac abac
+aa bb aac abaC
+aa bb aac abAc
+aa bb aac abbc
+aa bb aac abbC
+aa bb aac abcb
+aa bb aac abcB
+aa bb aac abcc
+aa bb aac abCb
+aa bb aac abCB
+aa bb aac abCC
+aa bb aac acbc
+aa bb aac acbC
+aa bb aac aCbC
+aa bb aac bbbc
+aa bb aac bbcc
+aa bb aac bcbc
+aa bb aac bcbC
+aa bb aac bcBc
+aa bb aac bcBC
+aa bb aac bccc
+aa bb abc aaac
+aa bb abc aaaC
+aa bb abc aabc
+aa bb abc aabC
+aa bb abc aaBc
+aa bb abc aaBC
+aa bb abc aacb
+aa bb abc aacB
+aa bb abc aacc
+aa bb abc aaCb
+aa bb abc aaCB
+aa bb abc aaCC
+aa bb abc abac
+aa bb abc abaC
+aa bb abc abAc
+aa bb abc abAC
+aa bb abc abcc
+aa bb abc abCC
+aa bb abc aBac
+aa bb abc aBaC
+aa bb abc aBcb
+aa bb abc aBcc
+aa bb abc aBCb
+aa bb abc aBCC
+aa bb abc acac
+aa bb abc acaC
+aa bb abc acAc
+aa bb abc acAC
+aa bb abc acbc
+aa bb abc acbC
+aa bb abc acBc
+aa bb abc acBC
+aa bb abc accb
+aa bb abc accc
+aa bb abc aCaC
+aa bb abc aCbc
+aa bb abc aCbC
+aa bb abc aCBc
+aa bb abc aCCb
+aa bb abc aCCC
+aa bb abc cccc
+aa bb acc aaab
+aa bb acc aabb
+aa bb acc aabc
+aa bb acc aabC
+aa bb acc abab
+aa bb acc abaB
+aa bb acc abac
+aa bb acc abaC
+aa bb acc abAb
+aa bb acc abAB
+aa bb acc abAc
+aa bb acc abbb
+aa bb acc abbc
+aa bb acc abbC
+aa bb acc abcb
+aa bb acc abcB
+aa bb acc abcc
+aa bb acc abCb
+aa bb acc abCB
+aa bb acc abCC
+aa bb acc acbc
+aa bb acc acbC
+aa bb acc aCbC
+aa bb acc bbbc
+aa bb acc bbcc
+aa bb acc bcbc
+aa bb acc bcbC
+aa bb acc bcBc
+aa bb acc bcBC
+aa bb acc bccc
+aa bb ccc aabc
+aa bb ccc abac
+aa bb ccc abAc
+aa bb ccc abcc
+aa bb ccc acbc
+aa bb ccc acbC
+aa bb aaaabcc
+aa bb aaaacbc
+aa bb aaaacbC
+aa bb aaabacc
+aa bb aaabAcc
+aa bb aaabbcc
+aa bb aaabcac
+aa bb aaabcaC
+aa bb aaabcAc
+aa bb aaabcAC
+aa bb aaabcbc
+aa bb aaabcbC
+aa bb aaabcBc
+aa bb aaabcBC
+aa bb aaabccb
+aa bb aaabccB
+aa bb aaabccc
+aa bb aaacabc
+aa bb aaacabC
+aa bb aaacAbc
+aa bb aaacAbC
+aa bb aaacbbc
+aa bb aaacbbC
+aa bb aaacbcc
+aa bb aaacbCC
+aa bb aabaacc
+aa bb aababcc
+aa bb aabaBcc
+aa bb aabacac
+aa bb aabacaC
+aa bb aabacAc
+aa bb aabacAC
+aa bb aabacbc
+aa bb aabacbC
+aa bb aabacBc
+aa bb aabacBC
+aa bb aabaccb
+aa bb aabaccB
+aa bb aabaccc
+aa bb aabAAcc
+aa bb aabAbcc
+aa bb aabABcc
+aa bb aabAcac
+aa bb aabAcaC
+aa bb aabAcAc
+aa bb aabAcAC
+aa bb aabAcbc
+aa bb aabAcbC
+aa bb aabAcBc
+aa bb aabAcBC
+aa bb aabAccb
+aa bb aabAccB
+aa bb aabAccc
+aa bb aabbacc
+aa bb aabbAcc
+aa bb aabbcac
+aa bb aabbcaC
+aa bb aabbcAc
+aa bb aabbcAC
+aa bb aabbccc
+aa bb aabcaac
+aa bb aabcaaC
+aa bb aabcabc
+aa bb aabcabC
+aa bb aabcaBc
+aa bb aabcaBC
+aa bb aabcacb
+aa bb aabcacB
+aa bb aabcacc
+aa bb aabcaCb
+aa bb aabcaCB
+aa bb aabcaCC
+aa bb aabcAAc
+aa bb aabcAAC
+aa bb aabcAbc
+aa bb aabcAbC
+aa bb aabcABc
+aa bb aabcABC
+aa bb aabcAcb
+aa bb aabcAcB
+aa bb aabcAcc
+aa bb aabcACb
+aa bb aabcACB
+aa bb aabcACC
+aa bb aabcbac
+aa bb aabcbaC
+aa bb aabcbAc
+aa bb aabcbAC
+aa bb aabcbbc
+aa bb aabcbbC
+aa bb aabcbcb
+aa bb aabcbcB
+aa bb aabcbcc
+aa bb aabcbCb
+aa bb aabcbCB
+aa bb aabcbCC
+aa bb aabcBac
+aa bb aabcBaC
+aa bb aabcBAc
+aa bb aabcBAC
+aa bb aabcBBc
+aa bb aabcBBC
+aa bb aabcBcb
+aa bb aabcBcc
+aa bb aabcBCb
+aa bb aabcBCC
+aa bb aabccac
+aa bb aabccaC
+aa bb aabccAc
+aa bb aabccAC
+aa bb aabccbc
+aa bb aabccbC
+aa bb aabccBc
+aa bb aabccBC
+aa bb aabcccb
+aa bb aabcccB
+aa bb aabcccc
+aa bb aacabac
+aa bb aacabaC
+aa bb aacabAc
+aa bb aacabAC
+aa bb aacabcc
+aa bb aacabCC
+aa bb aacacbc
+aa bb aacacbC
+aa bb aacaCbc
+aa bb aacaCbC
+aa bb aacAbAc
+aa bb aacAbAC
+aa bb aacAbcc
+aa bb aacAbCC
+aa bb aacAcbc
+aa bb aacAcbC
+aa bb aacACbc
+aa bb aacACbC
+aa bb aacbabc
+aa bb aacbabC
+aa bb aacbaBc
+aa bb aacbaBC
+aa bb aacbacc
+aa bb aacbaCC
+aa bb aacbAbc
+aa bb aacbAbC
+aa bb aacbABc
+aa bb aacbABC
+aa bb aacbAcc
+aa bb aacbACC
+aa bb aacbbcc
+aa bb aacbbCC
+aa bb aacbcbc
+aa bb aacbcbC
+aa bb aacbcBc
+aa bb aacbcBC
+aa bb aacbccc
+aa bb aacbCbc
+aa bb aacbCBc
+aa bb aacbCCC
+aa bb aaccbcc
+aa bb aaccbCC
+aa bb ababacc
+aa bb ababAcc
+aa bb ababcac
+aa bb ababcaC
+aa bb ababcAc
+aa bb ababcAC
+aa bb ababccc
+aa bb abaBacc
+aa bb abaBAcc
+aa bb abaBcac
+aa bb abaBcaC
+aa bb abaBcAc
+aa bb abaBcAC
+aa bb abaBcbc
+aa bb abaBcbC
+aa bb abaBcBc
+aa bb abaBcBC
+aa bb abaBccB
+aa bb abaBccc
+aa bb abacabc
+aa bb abacabC
+aa bb abacaBc
+aa bb abacaBC
+aa bb abacacc
+aa bb abacaCC
+aa bb abacAbc
+aa bb abacAbC
+aa bb abacABc
+aa bb abacABC
+aa bb abacAcc
+aa bb abacACC
+aa bb abacbcc
+aa bb abacbCC
+aa bb abacBcc
+aa bb abacBCC
+aa bb abacccc
+aa bb abABacc
+aa bb abABcac
+aa bb abABcaC
+aa bb abABcAc
+aa bb abABcAC
+aa bb abABccc
+aa bb abAcabc
+aa bb abAcabC
+aa bb abAcaBc
+aa bb abAcaBC
+aa bb abAcacc
+aa bb abAcaCC
+aa bb abAcAbc
+aa bb abAcAbC
+aa bb abAcABc
+aa bb abAcABC
+aa bb abAcAcc
+aa bb abAcACC
+aa bb abAcbcc
+aa bb abAcbCC
+aa bb abAcBcc
+aa bb abAcBCC
+aa bb abAcccc
+aa bb abcabcc
+aa bb abcabCC
+aa bb abcaBcc
+aa bb abcaBCC
+aa bb abcacac
+aa bb abcacaC
+aa bb abcacAc
+aa bb abcacAC
+aa bb abcacbc
+aa bb abcacbC
+aa bb abcacBc
+aa bb abcacBC
+aa bb abcaccc
+aa bb abcaCac
+aa bb abcaCaC
+aa bb abcaCAc
+aa bb abcaCAC
+aa bb abcaCbc
+aa bb abcaCBc
+aa bb abcaCBC
+aa bb abcaCCC
+aa bb abcABcc
+aa bb abcABCC
+aa bb abcAcac
+aa bb abcAcaC
+aa bb abcAcAc
+aa bb abcAcAC
+aa bb abcAcBc
+aa bb abcAcBC
+aa bb abcAccc
+aa bb abcACac
+aa bb abcACaC
+aa bb abcACAc
+aa bb abcACAC
+aa bb abcACBc
+aa bb abcACCC
+aa bb abcbacc
+aa bb abcbaCC
+aa bb abcbAcc
+aa bb abcbACC
+aa bb abcbcac
+aa bb abcbcaC
+aa bb abcbcAc
+aa bb abcbcAC
+aa bb abcbccc
+aa bb abcbCac
+aa bb abcbCAc
+aa bb abcbCAC
+aa bb abcbCCC
+aa bb abcBacc
+aa bb abcBaCC
+aa bb abcBAcc
+aa bb abcBACC
+aa bb abcBcAc
+aa bb abcBcAC
+aa bb abcBccc
+aa bb abcBCAc
+aa bb abcBCCC
+aa bb abccacc
+aa bb abccaCC
+aa bb abccAcc
+aa bb abccACC
+aa bb abccccc
+aa bb acacbcc
+aa bb acacbCC
+aa bb acaccbC
+aa bb acaCbCC
+aa bb acAcbcc
+aa bb acAcbCC
+aa bb acAccbC
+aa bb acACbCC
+aa bb acbcacc
+aa bb acbcaCC
+aa bb acbcAcc
+aa bb acbcACC
+aa bb acbccbC
+aa bb acbccBC
+aa bb acbcccc
+aa bb acbCCCC
+aa bb accbccc
+aa bb accbCCC
+aa aaa aab bcc
+aa aaa abb acc
+aa aaa abb bcc
+aa aaa abc abC
+aa aaa abc aBC
+aa aaa abc acb
+aa aaa abc acB
+aa aaa abc aCB
+aa aaa abc bbc
+aa aaa abc bbC
+aa aab aaB acc
+aa aab aaB bcc
+aa aab aac abc
+aa aab aac abC
+aa aab aac aBC
+aa aab aac bbc
+aa aab aac bbC
+aa aab abb acc
+aa aab abb bcc
+aa aab abc abC
+aa aab abc aBc
+aa aab abc aBC
+aa aab abc acb
+aa aab abc acB
+aa aab abc acc
+aa aab abc aCb
+aa aab abc aCB
+aa aab abc aCC
+aa aab abc bbc
+aa aab abc bbC
+aa aab abc bcc
+aa aab abc bCC
+aa aab abc ccc
+aa aab aBB acc
+aa aab aBB bcc
+aa aab aBc aBC
+aa aab aBc acB
+aa aab aBc acc
+aa aab aBc aCB
+aa aab aBc aCC
+aa aab aBc bbc
+aa aab aBc bbC
+aa aab aBc bcc
+aa aab aBc bCC
+aa aab aBc ccc
+aa aab acc bbb
+aa aab acc bbc
+aa aab acc bbC
+aa aab acc bcc
+aa aab acc bCC
+aa aab bbb bcc
+aa aab bbc bbC
+aa aab bbc bcc
+aa aab bbc bCC
+aa aab bbc ccc
+aa aab bcc bCC
+aa aab bcc ccc
+aa abb abc abC
+aa abb abc aBc
+aa abb abc aBC
+aa abb abc acb
+aa abb abc acB
+aa abb abc acc
+aa abb abc aCb
+aa abb abc aCB
+aa abb abc aCC
+aa abb abc bbc
+aa abb abc bbC
+aa abb abc bcc
+aa abb abc bCC
+aa abb abc ccc
+aa abb aBB acc
+aa abb aBB bcc
+aa abb aBc aBC
+aa abb aBc acB
+aa abb aBc aCB
+aa abb aBc aCC
+aa abb aBc bbc
+aa abb aBc bbC
+aa abb aBc bcc
+aa abb aBc bCC
+aa abb aBc ccc
+aa abb acc bbb
+aa abb acc bbc
+aa abb acc bbC
+aa abb bbb bcc
+aa abb bbc bbC
+aa abb bbc bcc
+aa abb bbc bCC
+aa abb bbc ccc
+aa abb bcc bCC
+aa abb bcc ccc
+aa abc abC aBc
+aa abc abC acb
+aa abc abC acB
+aa abc abC bbb
+aa abc abC bbc
+aa abc abC bcc
+aa abc abC ccc
+aa abc aBC acb
+aa abc aBC acB
+aa abc aBC bbb
+aa abc aBC bbc
+aa abc aBC bbC
+aa abc acb bbb
+aa abc acb bbc
+aa abc acb bbC
+aa abc acB bbb
+aa abc acB bbc
+aa abc acB bcc
+aa abc acB ccc
+aa abc aCB bbb
+aa abc aCB bbc
+aa abc aCB bbC
+aa abc bbb bbc
+aa abc bbb bbC
+aa abc bbb bcc
+aa abc bbb bCC
+aa abc bbb ccc
+aa abc bbc bbC
+aa abc bbc bcc
+aa abc bbc bCC
+aa abc bbC bCC
+aa aaa aabbcc
+aa aaa aabcbc
+aa aaa aabcbC
+aa aaa aabcBC
+aa aaa aabccb
+aa aaa aabccB
+aa aaa ababcc
+aa aaa abaBcc
+aa aaa abacbc
+aa aaa abacbC
+aa aaa abacBc
+aa aaa abacBC
+aa aaa abAbcc
+aa aaa abABcc
+aa aaa abAcbc
+aa aaa abAcbC
+aa aaa abAcBc
+aa aaa abAcBC
+aa aaa abbacc
+aa aaa abbAcc
+aa aaa abbbcc
+aa aaa abbcbc
+aa aaa abbcbC
+aa aaa abbcBc
+aa aaa abbcBC
+aa aaa abbccb
+aa aaa abbccB
+aa aaa abcabc
+aa aaa abcabC
+aa aaa abcaBC
+aa aaa abcacb
+aa aaa abcacB
+aa aaa abcaCB
+aa aaa abcAbc
+aa aaa abcAbC
+aa aaa abcABC
+aa aaa abcAcb
+aa aaa abcAcB
+aa aaa abcACB
+aa aaa abcbbc
+aa aaa abcbbC
+aa aaa abcbcb
+aa aaa abcbcB
+aa aaa abcbCb
+aa aaa abcbCB
+aa aaa abcBBc
+aa aaa abcBBC
+aa aaa abcBcb
+aa aaa abcBCb
+aa aaa abcccb
+aa aaa abcccB
+aa aab aaabcc
+aa aab aaaBcc
+aa aab aaacbc
+aa aab aaacbC
+aa aab aaacBc
+aa aab aaacBC
+aa aab aabacc
+aa aab aabAcc
+aa aab aabbcc
+aa aab aabcac
+aa aab aabcaC
+aa aab aabcAc
+aa aab aabcAC
+aa aab aabcbc
+aa aab aabcbC
+aa aab aabcBc
+aa aab aabcBC
+aa aab aabccb
+aa aab aabccB
+aa aab aabccc
+aa aab aaBacc
+aa aab aaBAcc
+aa aab aaBBcc
+aa aab aaBcac
+aa aab aaBcaC
+aa aab aaBcAc
+aa aab aaBcAC
+aa aab aaBcbc
+aa aab aaBcbC
+aa aab aaBcBc
+aa aab aaBcBC
+aa aab aaBccB
+aa aab aaBccc
+aa aab aacabc
+aa aab aacabC
+aa aab aacaBc
+aa aab aacaBC
+aa aab aacAbc
+aa aab aacAbC
+aa aab aacABc
+aa aab aacABC
+aa aab aacbbc
+aa aab aacbbC
+aa aab aacbcc
+aa aab aacbCC
+aa aab aacBBc
+aa aab aacBBC
+aa aab aacBcc
+aa aab aacBCC
+aa aab ababcc
+aa aab abaBcc
+aa aab abacac
+aa aab abacaC
+aa aab abacAc
+aa aab abacAC
+aa aab abacbc
+aa aab abacbC
+aa aab abacBc
+aa aab abacBC
+aa aab abaccc
+aa aab abAbcc
+aa aab abABcc
+aa aab abAcac
+aa aab abAcaC
+aa aab abAcAc
+aa aab abAcAC
+aa aab abAcbc
+aa aab abAcbC
+aa aab abAcBc
+aa aab abAcBC
+aa aab abAccb
+aa aab abAccB
+aa aab abAccc
+aa aab abbacc
+aa aab abbAcc
+aa aab abbbcc
+aa aab abbcac
+aa aab abbcaC
+aa aab abbcAc
+aa aab abbcAC
+aa aab abbcbc
+aa aab abbcbC
+aa aab abbcBc
+aa aab abbcBC
+aa aab abbccb
+aa aab abbccB
+aa aab abbccc
+aa aab abcabc
+aa aab abcabC
+aa aab abcaBc
+aa aab abcaBC
+aa aab abcacb
+aa aab abcacB
+aa aab abcacc
+aa aab abcaCb
+aa aab abcaCB
+aa aab abcaCC
+aa aab abcAbc
+aa aab abcAbC
+aa aab abcABc
+aa aab abcABC
+aa aab abcAcb
+aa aab abcAcB
+aa aab abcAcc
+aa aab abcACb
+aa aab abcACB
+aa aab abcACC
+aa aab abcbac
+aa aab abcbaC
+aa aab abcbAc
+aa aab abcbAC
+aa aab abcbbc
+aa aab abcbbC
+aa aab abcbcb
+aa aab abcbcB
+aa aab abcbcc
+aa aab abcbCb
+aa aab abcbCB
+aa aab abcbCC
+aa aab abcBac
+aa aab abcBaC
+aa aab abcBAc
+aa aab abcBAC
+aa aab abcBBc
+aa aab abcBBC
+aa aab abcBcb
+aa aab abcBcB
+aa aab abcBcc
+aa aab abcBCb
+aa aab abcBCB
+aa aab abcBCC
+aa aab abccaB
+aa aab abccac
+aa aab abccaC
+aa aab abccAc
+aa aab abccAC
+aa aab abccbc
+aa aab abccbC
+aa aab abccBB
+aa aab abccBc
+aa aab abccBC
+aa aab abcccb
+aa aab abcccB
+aa aab abcccc
+aa aab aBaBcc
+aa aab aBacac
+aa aab aBacaC
+aa aab aBacAc
+aa aab aBacAC
+aa aab aBacbc
+aa aab aBacbC
+aa aab aBacBc
+aa aab aBacBC
+aa aab aBaccc
+aa aab aBBacc
+aa aab aBBBcc
+aa aab aBBcac
+aa aab aBBcaC
+aa aab aBBcAc
+aa aab aBBcAC
+aa aab aBBcbc
+aa aab aBBcbC
+aa aab aBBcBc
+aa aab aBBcBC
+aa aab aBBccB
+aa aab aBBccc
+aa aab aBcaBc
+aa aab aBcaBC
+aa aab aBcacB
+aa aab aBcacc
+aa aab aBcaCB
+aa aab aBcaCC
+aa aab aBcAbc
+aa aab aBcAbC
+aa aab aBcAcB
+aa aab aBcAcc
+aa aab aBcACB
+aa aab aBcACC
+aa aab aBcbAc
+aa aab aBcbAC
+aa aab aBcbbc
+aa aab aBcbbC
+aa aab aBcbcB
+aa aab aBcbcc
+aa aab aBcbCB
+aa aab aBcbCC
+aa aab aBcBac
+aa aab aBcBaC
+aa aab aBcBBc
+aa aab aBcBBC
+aa aab aBcBcB
+aa aab aBcBcc
+aa aab aBcBCB
+aa aab aBcBCC
+aa aab aBccac
+aa aab aBccaC
+aa aab aBccAc
+aa aab aBccAC
+aa aab aBccbc
+aa aab aBccbC
+aa aab aBccBc
+aa aab aBccBC
+aa aab aBcccB
+aa aab aBcccc
+aa aab acacbc
+aa aab acacbC
+aa aab acacBc
+aa aab acacBC
+aa aab acaCbC
+aa aab acaCBC
+aa aab acAcbc
+aa aab acAcbC
+aa aab acAcBC
+aa aab acACbC
+aa aab acbbbc
+aa aab acbbbC
+aa aab acbbcc
+aa aab acbbCC
+aa aab acbcbc
+aa aab acbcbC
+aa aab acbcBc
+aa aab acbcBC
+aa aab acbccc
+aa aab acbCbc
+aa aab acbCBc
+aa aab acbCBC
+aa aab acbCCC
+aa aab acBBBc
+aa aab acBBBC
+aa aab acBBcc
+aa aab acBBCC
+aa aab acBcBc
+aa aab acBcBC
+aa aab acBccc
+aa aab acBCBc
+aa aab acBCCC
+aa aab accbcc
+aa aab accbCC
+aa aab accBcc
+aa aab accBCC
+aa aab bbbbcc
+aa aab bbbcbc
+aa aab bbbcbC
+aa aab bbbcBc
+aa aab bbbcBC
+aa aab bbbccc
+aa aab bbcbbc
+aa aab bbcbbC
+aa aab bbcbcc
+aa aab bbcbCC
+aa aab bbcBBc
+aa aab bbcBBC
+aa aab bbcBcc
+aa aab bbcBCC
+aa aab bbcccc
+aa aab bcbcbc
+aa aab bcbcbC
+aa aab bcbcBc
+aa aab bcbcBC
+aa aab bcbccc
+aa aab bcbCBC
+aa aab bcbCCC
+aa aab bcBccc
+aa aab bcBCCC
+aa aab bccbcc
+aa aab bccbCC
+aa aab bccBcc
+aa aab bccBCC
+aa aab bccccc
+aa abb aaaacc
+aa abb aaabcc
+aa abb aaaBcc
+aa abb aaacac
+aa abb aaacaC
+aa abb aaacAc
+aa abb aaacAC
+aa abb aaacbc
+aa abb aaacbC
+aa abb aaacBc
+aa abb aaacBC
+aa abb aaaccc
+aa abb aabacc
+aa abb aabAcc
+aa abb aabbcc
+aa abb aabcac
+aa abb aabcaC
+aa abb aabcAc
+aa abb aabcAC
+aa abb aabcbc
+aa abb aabcbC
+aa abb aabcBc
+aa abb aabcBC
+aa abb aabccb
+aa abb aabccB
+aa abb aabccc
+aa abb aaBacc
+aa abb aaBAcc
+aa abb aaBBcc
+aa abb aaBcac
+aa abb aaBcaC
+aa abb aaBcAc
+aa abb aaBcAC
+aa abb aaBcbc
+aa abb aaBcbC
+aa abb aaBcBc
+aa abb aaBcBC
+aa abb aaBccB
+aa abb aaBccc
+aa abb aacaac
+aa abb aacaaC
+aa abb aacabc
+aa abb aacabC
+aa abb aacaBc
+aa abb aacaBC
+aa abb aacacc
+aa abb aacaCC
+aa abb aacAAc
+aa abb aacAAC
+aa abb aacAbc
+aa abb aacAbC
+aa abb aacABc
+aa abb aacABC
+aa abb aacAcc
+aa abb aacACC
+aa abb aacbbc
+aa abb aacbbC
+aa abb aacbcc
+aa abb aacbCC
+aa abb aacBBc
+aa abb aacBBC
+aa abb aacBcc
+aa abb aacBCC
+aa abb aacccc
+aa abb ababcc
+aa abb abaBcc
+aa abb abacac
+aa abb abacaC
+aa abb abacAc
+aa abb abacAC
+aa abb abacbc
+aa abb abacbC
+aa abb abacBc
+aa abb abacBC
+aa abb abaccc
+aa abb abAbcc
+aa abb abABcc
+aa abb abAcac
+aa abb abAcaC
+aa abb abAcAc
+aa abb abAcAC
+aa abb abAcbc
+aa abb abAcbC
+aa abb abAcBc
+aa abb abAcBC
+aa abb abAccb
+aa abb abAccB
+aa abb abAccc
+aa abb abbacc
+aa abb abbAcc
+aa abb abbbcc
+aa abb abbcac
+aa abb abbcaC
+aa abb abbcAc
+aa abb abbcAC
+aa abb abbcbc
+aa abb abbcbC
+aa abb abbcBc
+aa abb abbcBC
+aa abb abbccb
+aa abb abbccB
+aa abb abbccc
+aa abb abcabc
+aa abb abcabC
+aa abb abcaBc
+aa abb abcaBC
+aa abb abcacb
+aa abb abcacB
+aa abb abcacc
+aa abb abcaCb
+aa abb abcaCB
+aa abb abcaCC
+aa abb abcAbc
+aa abb abcAbC
+aa abb abcABc
+aa abb abcABC
+aa abb abcAcb
+aa abb abcAcB
+aa abb abcAcc
+aa abb abcACb
+aa abb abcACB
+aa abb abcACC
+aa abb abcbac
+aa abb abcbaC
+aa abb abcbAc
+aa abb abcbAC
+aa abb abcbbc
+aa abb abcbbC
+aa abb abcbcb
+aa abb abcbcB
+aa abb abcbcc
+aa abb abcbCb
+aa abb abcbCB
+aa abb abcbCC
+aa abb abcBac
+aa abb abcBaC
+aa abb abcBAc
+aa abb abcBAC
+aa abb abcBBc
+aa abb abcBBC
+aa abb abcBcb
+aa abb abcBcB
+aa abb abcBcc
+aa abb abcBCb
+aa abb abcBCB
+aa abb abcBCC
+aa abb abccaB
+aa abb abccac
+aa abb abccaC
+aa abb abccAc
+aa abb abccAC
+aa abb abccbc
+aa abb abccbC
+aa abb abccBB
+aa abb abccBc
+aa abb abccBC
+aa abb abcccb
+aa abb abcccB
+aa abb abcccc
+aa abb aBaBcc
+aa abb aBacac
+aa abb aBacaC
+aa abb aBacAc
+aa abb aBacAC
+aa abb aBacbc
+aa abb aBacbC
+aa abb aBacBc
+aa abb aBacBC
+aa abb aBaccc
+aa abb aBBacc
+aa abb aBBBcc
+aa abb aBBcac
+aa abb aBBcaC
+aa abb aBBcAc
+aa abb aBBcAC
+aa abb aBBcbc
+aa abb aBBcbC
+aa abb aBBcBc
+aa abb aBBcBC
+aa abb aBBccB
+aa abb aBBccc
+aa abb aBcaBc
+aa abb aBcaBC
+aa abb aBcacB
+aa abb aBcacc
+aa abb aBcaCB
+aa abb aBcaCC
+aa abb aBcAbc
+aa abb aBcAbC
+aa abb aBcAcB
+aa abb aBcAcc
+aa abb aBcACB
+aa abb aBcACC
+aa abb aBcbAc
+aa abb aBcbAC
+aa abb aBcbbc
+aa abb aBcbbC
+aa abb aBcbcB
+aa abb aBcbcc
+aa abb aBcbCB
+aa abb aBcbCC
+aa abb aBcBac
+aa abb aBcBaC
+aa abb aBcBBc
+aa abb aBcBBC
+aa abb aBcBcB
+aa abb aBcBcc
+aa abb aBcBCB
+aa abb aBcBCC
+aa abb aBccac
+aa abb aBccaC
+aa abb aBccAc
+aa abb aBccAC
+aa abb aBccbc
+aa abb aBccbC
+aa abb aBccBc
+aa abb aBccBC
+aa abb aBcccB
+aa abb aBcccc
+aa abb acacac
+aa abb acacaC
+aa abb acacAc
+aa abb acacAC
+aa abb acacbc
+aa abb acacbC
+aa abb acacBc
+aa abb acacBC
+aa abb acaccc
+aa abb acaCAC
+aa abb acaCbC
+aa abb acaCBC
+aa abb acaCCC
+aa abb acAcbc
+aa abb acAcbC
+aa abb acAcBC
+aa abb acAccc
+aa abb acACbC
+aa abb acACCC
+aa abb acbbbc
+aa abb acbbbC
+aa abb acbbcc
+aa abb acbbCC
+aa abb acbcbc
+aa abb acbcbC
+aa abb acbcBc
+aa abb acbcBC
+aa abb acbccc
+aa abb acbCbc
+aa abb acbCBc
+aa abb acbCBC
+aa abb acbCCC
+aa abb acBBBc
+aa abb acBBBC
+aa abb acBBcc
+aa abb acBBCC
+aa abb acBcBc
+aa abb acBcBC
+aa abb acBccc
+aa abb acBCBc
+aa abb acBCCC
+aa abb accacc
+aa abb accaCC
+aa abb accAcc
+aa abb accACC
+aa abb accbcc
+aa abb accbCC
+aa abb accBcc
+aa abb accBCC
+aa abb accccc
+aa abb bbbbcc
+aa abb bbbcbc
+aa abb bbbcbC
+aa abb bbbcBc
+aa abb bbbcBC
+aa abb bbbccc
+aa abb bbcbbc
+aa abb bbcbbC
+aa abb bbcbcc
+aa abb bbcbCC
+aa abb bbcBBc
+aa abb bbcBBC
+aa abb bbcBcc
+aa abb bbcBCC
+aa abb bbcccc
+aa abb bcbcbc
+aa abb bcbcbC
+aa abb bcbcBc
+aa abb bcbcBC
+aa abb bcbccc
+aa abb bcbCBC
+aa abb bcbCCC
+aa abb bcBccc
+aa abb bcBCCC
+aa abb bccbcc
+aa abb bccbCC
+aa abb bccBcc
+aa abb bccBCC
+aa abb bccccc
+aa abc aaaabc
+aa abc aaaabC
+aa abc aaaaBC
+aa abc aaaacb
+aa abc aaaacB
+aa abc aaaaCB
+aa abc aaabac
+aa abc aaabaC
+aa abc aaabAc
+aa abc aaabAC
+aa abc aaabbc
+aa abc aaabbC
+aa abc aaabcb
+aa abc aaabcB
+aa abc aaabCb
+aa abc aaabCB
+aa abc aaabCC
+aa abc aaaBaC
+aa abc aaaBAC
+aa abc aaaBBC
+aa abc aaaBcb
+aa abc aaaBcB
+aa abc aaaBCb
+aa abc aaaBCB
+aa abc aaacab
+aa abc aaacaB
+aa abc aaacAb
+aa abc aaacAB
+aa abc aaacbb
+aa abc aaacBB
+aa abc aaaccB
+aa abc aaaCaB
+aa abc aaaCAB
+aa abc aaaCBB
+aa abc aabaac
+aa abc aabaaC
+aa abc aababc
+aa abc aababC
+aa abc aabaBc
+aa abc aabaBC
+aa abc aabacb
+aa abc aabacB
+aa abc aabacc
+aa abc aabaCb
+aa abc aabaCB
+aa abc aabaCC
+aa abc aabAAc
+aa abc aabAAC
+aa abc aabAbc
+aa abc aabAbC
+aa abc aabABc
+aa abc aabABC
+aa abc aabAcb
+aa abc aabAcB
+aa abc aabAcc
+aa abc aabACb
+aa abc aabACB
+aa abc aabACC
+aa abc aabbaC
+aa abc aabbAC
+aa abc aabbbc
+aa abc aabbbC
+aa abc aabbcb
+aa abc aabbcB
+aa abc aabbcc
+aa abc aabbCb
+aa abc aabbCB
+aa abc aabbCC
+aa abc aabcab
+aa abc aabcaB
+aa abc aabcaC
+aa abc aabcAb
+aa abc aabcAB
+aa abc aabcAC
+aa abc aabcbb
+aa abc aabcbc
+aa abc aabcbC
+aa abc aabcBB
+aa abc aabcBc
+aa abc aabcBC
+aa abc aabccb
+aa abc aabccB
+aa abc aabCab
+aa abc aabCaB
+aa abc aabCaC
+aa abc aabCAb
+aa abc aabCAB
+aa abc aabCAC
+aa abc aabCbb
+aa abc aabCbC
+aa abc aabCBB
+aa abc aabCBc
+aa abc aabCBC
+aa abc aabCCb
+aa abc aabCCB
+aa abc aabCCC
+aa abc aaBaaC
+aa abc aaBabC
+aa abc aaBaBC
+aa abc aaBacb
+aa abc aaBacB
+aa abc aaBaCb
+aa abc aaBaCB
+aa abc aaBaCC
+aa abc aaBAbC
+aa abc aaBABC
+aa abc aaBAcb
+aa abc aaBAcB
+aa abc aaBACb
+aa abc aaBACB
+aa abc aaBACC
+aa abc aaBBBC
+aa abc aaBBcb
+aa abc aaBBcB
+aa abc aaBBCb
+aa abc aaBBCB
+aa abc aaBBCC
+aa abc aaBcab
+aa abc aaBcaB
+aa abc aaBcAb
+aa abc aaBcAB
+aa abc aaBcbb
+aa abc aaBcbC
+aa abc aaBcBB
+aa abc aaBcBC
+aa abc aaBccb
+aa abc aaBccB
+aa abc aaBCab
+aa abc aaBCaB
+aa abc aaBCAb
+aa abc aaBCAB
+aa abc aaBCbb
+aa abc aaBCBB
+aa abc aaBCBC
+aa abc aaBCCb
+aa abc aaBCCB
+aa abc aacabb
+aa abc aacaBB
+aa abc aacacb
+aa abc aacacB
+aa abc aacaCb
+aa abc aacaCB
+aa abc aacAAb
+aa abc aacAAB
+aa abc aacAbb
+aa abc aacABB
+aa abc aacAcb
+aa abc aacAcB
+aa abc aacACb
+aa abc aacACB
+aa abc aacbaB
+aa abc aacbAB
+aa abc aacbbb
+aa abc aacbcb
+aa abc aacbcB
+aa abc aacbCb
+aa abc aacbCB
+aa abc aacBaB
+aa abc aacBAB
+aa abc aacBBB
+aa abc aacBcB
+aa abc aacBCb
+aa abc aacBCB
+aa abc aaccaB
+aa abc aaccAB
+aa abc aaccbb
+aa abc aaccBB
+aa abc aacccB
+aa abc aaCaBB
+aa abc aaCacB
+aa abc aaCaCB
+aa abc aaCABB
+aa abc aaCAcB
+aa abc aaCACB
+aa abc aaCbcB
+aa abc aaCbCB
+aa abc aaCBBB
+aa abc aaCBCB
+aa abc aaCCBB
+aa abc ababac
+aa abc ababaC
+aa abc ababAc
+aa abc ababAC
+aa abc ababbc
+aa abc ababbC
+aa abc ababcb
+aa abc ababcB
+aa abc ababcc
+aa abc ababCb
+aa abc ababCB
+aa abc ababCC
+aa abc abaBac
+aa abc abaBaC
+aa abc abaBAc
+aa abc abaBAC
+aa abc abaBBc
+aa abc abaBBC
+aa abc abaBcb
+aa abc abaBcB
+aa abc abaBcc
+aa abc abaBCb
+aa abc abaBCB
+aa abc abaBCC
+aa abc abacaB
+aa abc abacAb
+aa abc abacAB
+aa abc abacAc
+aa abc abacAC
+aa abc abacbb
+aa abc abacbc
+aa abc abacbC
+aa abc abacBB
+aa abc abacBc
+aa abc abacBC
+aa abc abaccb
+aa abc abaccB
+aa abc abaccc
+aa abc abaCaB
+aa abc abaCaC
+aa abc abaCAb
+aa abc abaCAB
+aa abc abaCAc
+aa abc abaCAC
+aa abc abaCbb
+aa abc abaCbc
+aa abc abaCbC
+aa abc abaCBB
+aa abc abaCBc
+aa abc abaCBC
+aa abc abaCCb
+aa abc abaCCB
+aa abc abaCCC
+aa abc abAbaC
+aa abc abAbAc
+aa abc abAbAC
+aa abc abAbbc
+aa abc abAbbC
+aa abc abAbcb
+aa abc abAbcB
+aa abc abAbcc
+aa abc abAbCb
+aa abc abAbCB
+aa abc abAbCC
+aa abc abABaC
+aa abc abABBc
+aa abc abABBC
+aa abc abABcb
+aa abc abABcB
+aa abc abABcc
+aa abc abABCb
+aa abc abABCB
+aa abc abABCC
+aa abc abAcaB
+aa abc abAcAb
+aa abc abAcAB
+aa abc abAcAC
+aa abc abAcbb
+aa abc abAcbc
+aa abc abAcbC
+aa abc abAcBB
+aa abc abAcBc
+aa abc abAcBC
+aa abc abAccb
+aa abc abAccB
+aa abc abAccc
+aa abc abACbb
+aa abc abACbc
+aa abc abACbC
+aa abc abACBB
+aa abc abACBc
+aa abc abACBC
+aa abc abACCb
+aa abc abACCB
+aa abc abACCC
+aa abc abbabc
+aa abc abbabC
+aa abc abbaBc
+aa abc abbaBC
+aa abc abbacb
+aa abc abbacB
+aa abc abbacc
+aa abc abbaCb
+aa abc abbaCB
+aa abc abbaCC
+aa abc abbAbc
+aa abc abbAbC
+aa abc abbABc
+aa abc abbABC
+aa abc abbAcb
+aa abc abbAcB
+aa abc abbAcc
+aa abc abbACb
+aa abc abbACB
+aa abc abbACC
+aa abc abbbaC
+aa abc abbbbc
+aa abc abbbbC
+aa abc abbbcb
+aa abc abbbcB
+aa abc abbbcc
+aa abc abbbCb
+aa abc abbbCB
+aa abc abbbCC
+aa abc abbcaB
+aa abc abbcaC
+aa abc abbcAb
+aa abc abbcAB
+aa abc abbcbb
+aa abc abbcbc
+aa abc abbcbC
+aa abc abbcBB
+aa abc abbcBc
+aa abc abbcBC
+aa abc abbccb
+aa abc abbccB
+aa abc abbCaB
+aa abc abbCaC
+aa abc abbCAb
+aa abc abbCAB
+aa abc abbCbb
+aa abc abbCbc
+aa abc abbCbC
+aa abc abbCBB
+aa abc abbCBc
+aa abc abbCBC
+aa abc abbCCb
+aa abc abbCCB
+aa abc abbCCC
+aa abc abcabc
+aa abc abcabC
+aa abc abcaBB
+aa abc abcaBC
+aa abc abcacb
+aa abc abcacB
+aa abc abcaCB
+aa abc abcAbb
+aa abc abcAbc
+aa abc abcAbC
+aa abc abcABB
+aa abc abcABc
+aa abc abcABC
+aa abc abcAcb
+aa abc abcAcB
+aa abc abcACb
+aa abc abcACB
+aa abc abcbaB
+aa abc abcbaC
+aa abc abcbAb
+aa abc abcbAB
+aa abc abcbbb
+aa abc abcbbc
+aa abc abcbbC
+aa abc abcbcb
+aa abc abcbcB
+aa abc abcbCb
+aa abc abcbCB
+aa abc abcbCC
+aa abc abcBaB
+aa abc abcBaC
+aa abc abcBAb
+aa abc abcBAB
+aa abc abcBBB
+aa abc abcBBc
+aa abc abcBBC
+aa abc abcBcb
+aa abc abcBcB
+aa abc abcBCb
+aa abc abcBCB
+aa abc abcBCC
+aa abc abccAb
+aa abc abccAB
+aa abc abccbb
+aa abc abccbC
+aa abc abccBB
+aa abc abccBc
+aa abc abccBC
+aa abc abcccb
+aa abc abcccB
+aa abc abCabC
+aa abc abCaBB
+aa abc abCaBc
+aa abc abCaBC
+aa abc abCacb
+aa abc abCacB
+aa abc abCaCb
+aa abc abCaCB
+aa abc abCaCC
+aa abc abCAbb
+aa abc abCAbC
+aa abc abCABB
+aa abc abCABc
+aa abc abCABC
+aa abc abCAcb
+aa abc abCAcB
+aa abc abCACb
+aa abc abCbaB
+aa abc abCbaC
+aa abc abCbAb
+aa abc abCbAB
+aa abc abCbbb
+aa abc abCbbC
+aa abc abCbcb
+aa abc abCbcB
+aa abc abCbCb
+aa abc abCbCB
+aa abc abCbCC
+aa abc abCBaB
+aa abc abCBaC
+aa abc abCBBB
+aa abc abCBBc
+aa abc abCBBC
+aa abc abCBcb
+aa abc abCBcB
+aa abc abCBCb
+aa abc abCBCB
+aa abc abCBCC
+aa abc abCCaB
+aa abc abCCaC
+aa abc abCCAb
+aa abc abCCAB
+aa abc abCCbb
+aa abc abCCbC
+aa abc abCCBB
+aa abc abCCBC
+aa abc abCCCb
+aa abc abCCCB
+aa abc abCCCC
+aa abc aBaBaC
+aa abc aBaBBC
+aa abc aBaBcb
+aa abc aBaBcB
+aa abc aBaBCb
+aa abc aBaBCB
+aa abc aBaBCC
+aa abc aBacAb
+aa abc aBacAB
+aa abc aBacbb
+aa abc aBacbC
+aa abc aBacBB
+aa abc aBacBC
+aa abc aBaccb
+aa abc aBaccB
+aa abc aBaCAb
+aa abc aBaCAB
+aa abc aBaCbb
+aa abc aBaCbC
+aa abc aBaCBB
+aa abc aBaCBC
+aa abc aBaCCb
+aa abc aBaCCB
+aa abc aBaCCC
+aa abc aBBaBC
+aa abc aBBacb
+aa abc aBBacB
+aa abc aBBaCb
+aa abc aBBaCB
+aa abc aBBaCC
+aa abc aBBBBC
+aa abc aBBBcb
+aa abc aBBBcB
+aa abc aBBBCb
+aa abc aBBBCB
+aa abc aBBBCC
+aa abc aBBcAb
+aa abc aBBcAB
+aa abc aBBcbb
+aa abc aBBcbC
+aa abc aBBcBB
+aa abc aBBcBC
+aa abc aBBccb
+aa abc aBBccB
+aa abc aBBCAb
+aa abc aBBCAB
+aa abc aBBCbb
+aa abc aBBCbC
+aa abc aBBCBB
+aa abc aBBCBC
+aa abc aBBCCb
+aa abc aBBCCB
+aa abc aBcAbb
+aa abc aBcAbC
+aa abc aBcABB
+aa abc aBcABC
+aa abc aBcAcb
+aa abc aBcAcB
+aa abc aBcbAb
+aa abc aBcbAB
+aa abc aBcbbb
+aa abc aBcbbC
+aa abc aBcbcb
+aa abc aBcbcB
+aa abc aBcbCb
+aa abc aBcbCB
+aa abc aBcBBB
+aa abc aBcBBC
+aa abc aBcBcb
+aa abc aBcBcB
+aa abc aBcBCb
+aa abc aBcBCB
+aa abc aBccAb
+aa abc aBccAB
+aa abc aBccbb
+aa abc aBccBB
+aa abc aBccBC
+aa abc aBcccb
+aa abc aBcccB
+aa abc aBCaBC
+aa abc aBCacb
+aa abc aBCacB
+aa abc aBCaCB
+aa abc aBCAbb
+aa abc aBCABB
+aa abc aBCABC
+aa abc aBCAcb
+aa abc aBCbbb
+aa abc aBCbcb
+aa abc aBCbcB
+aa abc aBCbCb
+aa abc aBCbCB
+aa abc aBCBBB
+aa abc aBCBBC
+aa abc aBCBcb
+aa abc aBCBcB
+aa abc aBCBCb
+aa abc aBCBCB
+aa abc aBCCAb
+aa abc aBCCAB
+aa abc aBCCbb
+aa abc aBCCBB
+aa abc aBCCCb
+aa abc aBCCCB
+aa abc acAbbb
+aa abc acAbcb
+aa abc acAbcB
+aa abc acAbCb
+aa abc acAbCB
+aa abc acABBB
+aa abc acABcb
+aa abc acABcB
+aa abc acABCb
+aa abc acABCB
+aa abc acbacb
+aa abc acbacB
+aa abc acbaCB
+aa abc acbbbb
+aa abc acbbcb
+aa abc acbbcB
+aa abc acbbCb
+aa abc acbbCB
+aa abc acbcbb
+aa abc acbcBB
+aa abc acbccB
+aa abc acbCbb
+aa abc acbCBB
+aa abc acbCCb
+aa abc acbCCB
+aa abc acBacB
+aa abc acBaCb
+aa abc acBaCB
+aa abc acBBBB
+aa abc acBBcB
+aa abc acBBCb
+aa abc acBBCB
+aa abc acBcbb
+aa abc acBcBB
+aa abc acBccB
+aa abc acBCbb
+aa abc acBCBB
+aa abc acBCCB
+aa abc accAbb
+aa abc accABB
+aa abc accbbb
+aa abc accbcB
+aa abc accbCB
+aa abc accBBB
+aa abc accBcB
+aa abc accBCB
+aa abc acccBB
+aa abc accccB
+aa abc aCbbcB
+aa abc aCbbCB
+aa abc aCbcBB
+aa abc aCbCBB
+aa abc aCbCCB
+aa abc aCBaCB
+aa abc aCBBBB
+aa abc aCBBCB
+aa abc aCBcBB
+aa abc aCBCBB
+aa abc aCCBBB
+aa abc bbbbbc
+aa abc bbbbbC
+aa abc bbbbcc
+aa abc bbbbCC
+aa abc bbbcbc
+aa abc bbbcbC
+aa abc bbbcBc
+aa abc bbbcBC
+aa abc bbbccc
+aa abc bbbCbc
+aa abc bbbCbC
+aa abc bbbCBc
+aa abc bbbCBC
+aa abc bbbCCC
+aa abc bbcbbc
+aa abc bbcbbC
+aa abc bbcbcc
+aa abc bbcbCC
+aa abc bbcBBc
+aa abc bbcBBC
+aa abc bbcBcc
+aa abc bbcBCC
+aa abc bbccbc
+aa abc bbccbC
+aa abc bbccBC
+aa abc bbCbbC
+aa abc bbCbCC
+aa abc bbCBcc
+aa abc bbCBCC
+aa abc bcbcbc
+aa abc bcbcbC
+aa abc bcbcBC
+aa abc bcbCbC
+aa abc bcbCBc
+aa abc bcbCBC
+aa abc bcBcbC
+aa abc bcBcBC
+aa abc bCbCbC
+aa bbb aaabcc
+aa bbb aaacbc
+aa bbb aaacbC
+aa bbb aabacc
+aa bbb aabAcc
+aa bbb aabbcc
+aa bbb aabcac
+aa bbb aabcaC
+aa bbb aabcAc
+aa bbb aabcAC
+aa bbb aabcbc
+aa bbb aabcbC
+aa bbb aabcBc
+aa bbb aabcBC
+aa bbb aabccb
+aa bbb aabccB
+aa bbb aabccc
+aa bbb aacabc
+aa bbb aacabC
+aa bbb aacAbc
+aa bbb aacAbC
+aa bbb aacbbc
+aa bbb aacbbC
+aa bbb aacbcc
+aa bbb aacbCC
+aa bbb ababcc
+aa bbb abaBcc
+aa bbb abacac
+aa bbb abacaC
+aa bbb abacAc
+aa bbb abacAC
+aa bbb abacbc
+aa bbb abacbC
+aa bbb abacBc
+aa bbb abacBC
+aa bbb abaccc
+aa bbb abAbcc
+aa bbb abABcc
+aa bbb abAcac
+aa bbb abAcaC
+aa bbb abAcbc
+aa bbb abAcbC
+aa bbb abAcBc
+aa bbb abAcBC
+aa bbb abAccc
+aa bbb abbacc
+aa bbb abbAcc
+aa bbb abbbcc
+aa bbb abbcac
+aa bbb abbcaC
+aa bbb abbcAc
+aa bbb abbcAC
+aa bbb abbcbc
+aa bbb abbcbC
+aa bbb abbcBc
+aa bbb abbcBC
+aa bbb abbccb
+aa bbb abbccB
+aa bbb abbccc
+aa bbb abcabc
+aa bbb abcabC
+aa bbb abcaBc
+aa bbb abcaBC
+aa bbb abcacb
+aa bbb abcacB
+aa bbb abcacc
+aa bbb abcaCb
+aa bbb abcaCB
+aa bbb abcaCC
+aa bbb abcAbc
+aa bbb abcAbC
+aa bbb abcABc
+aa bbb abcABC
+aa bbb abcAcb
+aa bbb abcAcB
+aa bbb abcAcc
+aa bbb abcACb
+aa bbb abcACB
+aa bbb abcACC
+aa bbb abcbac
+aa bbb abcbaC
+aa bbb abcbAc
+aa bbb abcbAC
+aa bbb abcbbc
+aa bbb abcbbC
+aa bbb abcbcb
+aa bbb abcbcB
+aa bbb abcbcc
+aa bbb abcbCb
+aa bbb abcbCB
+aa bbb abcbCC
+aa bbb abcBac
+aa bbb abcBaC
+aa bbb abcBAc
+aa bbb abcBAC
+aa bbb abcBBc
+aa bbb abcBBC
+aa bbb abcBcb
+aa bbb abcBcc
+aa bbb abcBCb
+aa bbb abcBCC
+aa bbb abccac
+aa bbb abccaC
+aa bbb abccAc
+aa bbb abccAC
+aa bbb abccbc
+aa bbb abccbC
+aa bbb abccBc
+aa bbb abccBC
+aa bbb abcccb
+aa bbb abcccB
+aa bbb abcccc
+aa bbb acacbc
+aa bbb acacbC
+aa bbb acaCbC
+aa bbb acAcbc
+aa bbb acAcbC
+aa bbb acACbC
+aa bbb acbbbc
+aa bbb acbbbC
+aa bbb acbbcc
+aa bbb acbbCC
+aa bbb acbcbc
+aa bbb acbcbC
+aa bbb acbcBc
+aa bbb acbcBC
+aa bbb acbccc
+aa bbb acbCbc
+aa bbb acbCBc
+aa bbb acbCCC
+aa bbb accbcc
+aa bbb accbCC
+aa bbc aaaaac
+aa bbc aaaabc
+aa bbc aaaabC
+aa bbc aaaacc
+aa bbc aaabac
+aa bbc aaabaC
+aa bbc aaabAc
+aa bbc aaabAC
+aa bbc aaabbc
+aa bbc aaabbC
+aa bbc aaabcb
+aa bbc aaabcB
+aa bbc aaabcc
+aa bbc aaabCb
+aa bbc aaabCC
+aa bbc aaacac
+aa bbc aaacaC
+aa bbc aaacAc
+aa bbc aaacAC
+aa bbc aaacbc
+aa bbc aaacbC
+aa bbc aaacBc
+aa bbc aaaccc
+aa bbc aabaac
+aa bbc aabaaC
+aa bbc aababc
+aa bbc aababC
+aa bbc aabaBc
+aa bbc aabaBC
+aa bbc aabacb
+aa bbc aabacB
+aa bbc aabacc
+aa bbc aabaCb
+aa bbc aabaCB
+aa bbc aabaCC
+aa bbc aabAAc
+aa bbc aabAAC
+aa bbc aabAbc
+aa bbc aabAbC
+aa bbc aabABc
+aa bbc aabABC
+aa bbc aabAcb
+aa bbc aabAcB
+aa bbc aabAcc
+aa bbc aabACb
+aa bbc aabACB
+aa bbc aabACC
+aa bbc aabbac
+aa bbc aabbaC
+aa bbc aabbAc
+aa bbc aabbAC
+aa bbc aabbbc
+aa bbc aabbbC
+aa bbc aabbcb
+aa bbc aabbcB
+aa bbc aabbcc
+aa bbc aabbCb
+aa bbc aabbCB
+aa bbc aabbCC
+aa bbc aabcac
+aa bbc aabcaC
+aa bbc aabcAc
+aa bbc aabcAC
+aa bbc aabcbc
+aa bbc aabcbC
+aa bbc aabcBc
+aa bbc aabcBC
+aa bbc aabccb
+aa bbc aabccB
+aa bbc aabccc
+aa bbc aabCac
+aa bbc aabCaC
+aa bbc aabCAc
+aa bbc aabCAC
+aa bbc aabCbc
+aa bbc aabCbC
+aa bbc aabCBc
+aa bbc aabCBC
+aa bbc aabCCb
+aa bbc aabCCC
+aa bbc aacaac
+aa bbc aacaaC
+aa bbc aacabc
+aa bbc aacabC
+aa bbc aacaBc
+aa bbc aacaBC
+aa bbc aacacc
+aa bbc aacaCC
+aa bbc aacAAc
+aa bbc aacAAC
+aa bbc aacAbc
+aa bbc aacAbC
+aa bbc aacABc
+aa bbc aacABC
+aa bbc aacAcc
+aa bbc aacACC
+aa bbc aacbbc
+aa bbc aacbbC
+aa bbc aacbcc
+aa bbc aacbCC
+aa bbc aacBBc
+aa bbc aacBcc
+aa bbc aacBCC
+aa bbc aacccc
+aa bbc ababac
+aa bbc ababaC
+aa bbc ababAc
+aa bbc ababAC
+aa bbc ababbc
+aa bbc ababbC
+aa bbc ababcb
+aa bbc ababcB
+aa bbc ababcc
+aa bbc ababCb
+aa bbc ababCB
+aa bbc ababCC
+aa bbc abaBac
+aa bbc abaBAc
+aa bbc abaBAC
+aa bbc abaBBc
+aa bbc abaBBC
+aa bbc abaBcB
+aa bbc abaBcc
+aa bbc abaBCB
+aa bbc abaBCC
+aa bbc abacac
+aa bbc abacaC
+aa bbc abacAc
+aa bbc abacAC
+aa bbc abacbc
+aa bbc abacbC
+aa bbc abacBc
+aa bbc abacBC
+aa bbc abaccc
+aa bbc abaCaC
+aa bbc abaCAC
+aa bbc abaCbC
+aa bbc abaCBC
+aa bbc abaCCC
+aa bbc abAbac
+aa bbc abAbaC
+aa bbc abAbbc
+aa bbc abAbbC
+aa bbc abAbcb
+aa bbc abAbcB
+aa bbc abAbcc
+aa bbc abAbCb
+aa bbc abAbCB
+aa bbc abAbCC
+aa bbc abABac
+aa bbc abABBc
+aa bbc abABBC
+aa bbc abABcB
+aa bbc abABcc
+aa bbc abABCB
+aa bbc abABCC
+aa bbc abAcac
+aa bbc abAcaC
+aa bbc abAcAC
+aa bbc abAcbc
+aa bbc abAcbC
+aa bbc abAcBc
+aa bbc abAcBC
+aa bbc abAccc
+aa bbc abACaC
+aa bbc abACbC
+aa bbc abACBC
+aa bbc abACCC
+aa bbc abbabc
+aa bbc abbabC
+aa bbc abbaBc
+aa bbc abbaBC
+aa bbc abbacc
+aa bbc abbaCC
+aa bbc abbAbc
+aa bbc abbAbC
+aa bbc abbABc
+aa bbc abbABC
+aa bbc abbAcc
+aa bbc abbACC
+aa bbc abbbac
+aa bbc abbbaC
+aa bbc abbbAc
+aa bbc abbbAC
+aa bbc abbbbc
+aa bbc abbbbC
+aa bbc abbbcb
+aa bbc abbbcB
+aa bbc abbbcc
+aa bbc abbbCb
+aa bbc abbbCB
+aa bbc abbbCC
+aa bbc abbcac
+aa bbc abbcaC
+aa bbc abbcAc
+aa bbc abbcAC
+aa bbc abbcbb
+aa bbc abbcbc
+aa bbc abbcbC
+aa bbc abbcBB
+aa bbc abbcBc
+aa bbc abbcBC
+aa bbc abbccb
+aa bbc abbccB
+aa bbc abbccc
+aa bbc abbCac
+aa bbc abbCaC
+aa bbc abbCAc
+aa bbc abbCAC
+aa bbc abbCbb
+aa bbc abbCbc
+aa bbc abbCbC
+aa bbc abbCBc
+aa bbc abbCBC
+aa bbc abbCCb
+aa bbc abbCCB
+aa bbc abbCCC
+aa bbc abcabc
+aa bbc abcabC
+aa bbc abcaBc
+aa bbc abcaBC
+aa bbc abcacb
+aa bbc abcacB
+aa bbc abcacc
+aa bbc abcaCb
+aa bbc abcaCB
+aa bbc abcaCC
+aa bbc abcAbc
+aa bbc abcAbC
+aa bbc abcABc
+aa bbc abcABC
+aa bbc abcAcb
+aa bbc abcAcB
+aa bbc abcAcc
+aa bbc abcACb
+aa bbc abcACB
+aa bbc abcACC
+aa bbc abcbac
+aa bbc abcbaC
+aa bbc abcbAc
+aa bbc abcbAC
+aa bbc abcbbc
+aa bbc abcbbC
+aa bbc abcbcb
+aa bbc abcbcB
+aa bbc abcbcc
+aa bbc abcbCb
+aa bbc abcbCB
+aa bbc abcbCC
+aa bbc abcBac
+aa bbc abcBaC
+aa bbc abcBAc
+aa bbc abcBAC
+aa bbc abcBBc
+aa bbc abcBBC
+aa bbc abcBcb
+aa bbc abcBcB
+aa bbc abcBcc
+aa bbc abcBCb
+aa bbc abcBCC
+aa bbc abccac
+aa bbc abccaC
+aa bbc abccAc
+aa bbc abccAC
+aa bbc abccbc
+aa bbc abccbC
+aa bbc abccBc
+aa bbc abccBC
+aa bbc abcccb
+aa bbc abcccB
+aa bbc abcccc
+aa bbc abCabC
+aa bbc abCaBc
+aa bbc abCacB
+aa bbc abCacc
+aa bbc abCaCb
+aa bbc abCaCC
+aa bbc abCAbC
+aa bbc abCABc
+aa bbc abCAcB
+aa bbc abCAcc
+aa bbc abCACb
+aa bbc abCACC
+aa bbc abCbac
+aa bbc abCbaC
+aa bbc abCbAc
+aa bbc abCbAC
+aa bbc abCbbc
+aa bbc abCbbC
+aa bbc abCbcB
+aa bbc abCbcc
+aa bbc abCbCb
+aa bbc abCbCC
+aa bbc abCBBc
+aa bbc abCBBC
+aa bbc abCBcc
+aa bbc abCBCb
+aa bbc abCBCC
+aa bbc abCCac
+aa bbc abCCaC
+aa bbc abCCAc
+aa bbc abCCAC
+aa bbc abCCbc
+aa bbc abCCbC
+aa bbc abCCBc
+aa bbc abCCBC
+aa bbc abCCCb
+aa bbc abCCCC
+aa bbc acacac
+aa bbc acacaC
+aa bbc acacAc
+aa bbc acacAC
+aa bbc acacbc
+aa bbc acacbC
+aa bbc acacBc
+aa bbc acacBC
+aa bbc acaccc
+aa bbc acaCAC
+aa bbc acaCbC
+aa bbc acaCBC
+aa bbc acaCCC
+aa bbc acAcbc
+aa bbc acAcbC
+aa bbc acAcBc
+aa bbc acAcBC
+aa bbc acAccc
+aa bbc acACbC
+aa bbc acACBC
+aa bbc acACCC
+aa bbc acbbbc
+aa bbc acbbbC
+aa bbc acbbcc
+aa bbc acbbCC
+aa bbc acbcbc
+aa bbc acbcbC
+aa bbc acbcBc
+aa bbc acbcBC
+aa bbc acbccc
+aa bbc acbCbc
+aa bbc acbCbC
+aa bbc acbCBc
+aa bbc acbCCC
+aa bbc acBBBc
+aa bbc acBBcc
+aa bbc acBBCC
+aa bbc acBcbC
+aa bbc acBcBc
+aa bbc acBccc
+aa bbc acBCBc
+aa bbc acBCCC
+aa bbc accacc
+aa bbc accaCC
+aa bbc accAcc
+aa bbc accACC
+aa bbc accbcc
+aa bbc accbCC
+aa bbc accBcc
+aa bbc accccc
+aa aaaa abbcc
+aa aaaa abcbc
+aa aaaa abcbC
+aa aaaa abcBC
+aa aaaa abccb
+aa aaaa abccB
+aa aaab aabcc
+aa aaab aaBcc
+aa aaab aacbc
+aa aaab aacbC
+aa aaab aacBc
+aa aaab aacBC
+aa aaab abacc
+aa aaab abAcc
+aa aaab abbcc
+aa aaab abcac
+aa aaab abcaC
+aa aaab abcAc
+aa aaab abcAC
+aa aaab abcbc
+aa aaab abcbC
+aa aaab abcBc
+aa aaab abcBC
+aa aaab abccb
+aa aaab abccB
+aa aaab abccc
+aa aaab aBacc
+aa aaab aBBcc
+aa aaab aBcac
+aa aaab aBcaC
+aa aaab aBcAc
+aa aaab aBcAC
+aa aaab aBcbc
+aa aaab aBcbC
+aa aaab aBcBc
+aa aaab aBcBC
+aa aaab aBccB
+aa aaab aBccc
+aa aaab acbbc
+aa aaab acbbC
+aa aaab acbcc
+aa aaab acbCC
+aa aaab acBBc
+aa aaab acBBC
+aa aaab acBcc
+aa aaab acBCC
+aa aaab bbbcc
+aa aaab bbcbc
+aa aaab bbcbC
+aa aaab bbcBc
+aa aaab bbcBC
+aa aaab bbccc
+aa aaab bcbcc
+aa aaab bcbCC
+aa aaab bcBcc
+aa aaab bcBCC
+aa aaab bcccc
+aa aabb aaacc
+aa aabb aabcc
+aa aabb aaBcc
+aa aabb aacac
+aa aabb aacaC
+aa aabb aacAc
+aa aabb aacAC
+aa aabb aacbc
+aa aabb aacbC
+aa aabb aacBc
+aa aabb aacBC
+aa aabb aaccc
+aa aabb abacc
+aa aabb abAcc
+aa aabb abbcc
+aa aabb abcac
+aa aabb abcaC
+aa aabb abcAc
+aa aabb abcAC
+aa aabb abcbc
+aa aabb abcbC
+aa aabb abcBc
+aa aabb abcBC
+aa aabb abccb
+aa aabb abccB
+aa aabb abccc
+aa aabb aBacc
+aa aabb aBBcc
+aa aabb aBcac
+aa aabb aBcaC
+aa aabb aBcAc
+aa aabb aBcAC
+aa aabb aBcbc
+aa aabb aBcbC
+aa aabb aBcBc
+aa aabb aBcBC
+aa aabb aBccB
+aa aabb aBccc
+aa aabb acacc
+aa aabb acaCC
+aa aabb acAcc
+aa aabb acACC
+aa aabb acbbc
+aa aabb acbbC
+aa aabb acbcc
+aa aabb acbCC
+aa aabb acBBc
+aa aabb acBBC
+aa aabb acBcc
+aa aabb acBCC
+aa aabb acccc
+aa aabb bbbcc
+aa aabb bbcbc
+aa aabb bbcbC
+aa aabb bbcBc
+aa aabb bbcBC
+aa aabb bbccc
+aa aabb bcbcc
+aa aabb bcbCC
+aa aabb bcBcc
+aa aabb bcBCC
+aa aabb bcccc
+aa aabc aaabc
+aa aabc aaabC
+aa aabc aaaBC
+aa aabc aaacb
+aa aabc aaacB
+aa aabc aaaCB
+aa aabc aabac
+aa aabc aabaC
+aa aabc aabAc
+aa aabc aabAC
+aa aabc aabbc
+aa aabc aabbC
+aa aabc aabcb
+aa aabc aabcB
+aa aabc aabCb
+aa aabc aabCB
+aa aabc aabCC
+aa aabc aaBaC
+aa aabc aaBAC
+aa aabc aaBBC
+aa aabc aaBcb
+aa aabc aaBcB
+aa aabc aaBCb
+aa aabc aaBCB
+aa aabc aacab
+aa aabc aacaB
+aa aabc aacAb
+aa aabc aacAB
+aa aabc aacbb
+aa aabc aacBB
+aa aabc aaccB
+aa aabc aaCaB
+aa aabc aaCAB
+aa aabc aaCBB
+aa aabc ababc
+aa aabc ababC
+aa aabc abaBc
+aa aabc abaBC
+aa aabc abacb
+aa aabc abacB
+aa aabc abacc
+aa aabc abaCb
+aa aabc abaCB
+aa aabc abaCC
+aa aabc abAbc
+aa aabc abAbC
+aa aabc abABc
+aa aabc abABC
+aa aabc abAcb
+aa aabc abAcB
+aa aabc abAcc
+aa aabc abACb
+aa aabc abACB
+aa aabc abACC
+aa aabc abbaC
+aa aabc abbbc
+aa aabc abbbC
+aa aabc abbcb
+aa aabc abbcB
+aa aabc abbcc
+aa aabc abbCb
+aa aabc abbCB
+aa aabc abbCC
+aa aabc abcaB
+aa aabc abcAb
+aa aabc abcAB
+aa aabc abcbb
+aa aabc abcbc
+aa aabc abcbC
+aa aabc abcBB
+aa aabc abcBc
+aa aabc abcBC
+aa aabc abccb
+aa aabc abccB
+aa aabc abCaB
+aa aabc abCaC
+aa aabc abCAb
+aa aabc abCAB
+aa aabc abCbb
+aa aabc abCbC
+aa aabc abCBB
+aa aabc abCBc
+aa aabc abCBC
+aa aabc abCCb
+aa aabc abCCB
+aa aabc abCCC
+aa aabc aBaBC
+aa aabc aBacb
+aa aabc aBacB
+aa aabc aBaCb
+aa aabc aBaCB
+aa aabc aBaCC
+aa aabc aBBBC
+aa aabc aBBcb
+aa aabc aBBcB
+aa aabc aBBCb
+aa aabc aBBCB
+aa aabc aBBCC
+aa aabc aBcAb
+aa aabc aBcAB
+aa aabc aBcbb
+aa aabc aBcbC
+aa aabc aBcBB
+aa aabc aBcBC
+aa aabc aBccb
+aa aabc aBccB
+aa aabc aBCAb
+aa aabc aBCAB
+aa aabc aBCbb
+aa aabc aBCBB
+aa aabc aBCBC
+aa aabc aBCCb
+aa aabc aBCCB
+aa aabc acAbb
+aa aabc acABB
+aa aabc acbbb
+aa aabc acbcb
+aa aabc acbcB
+aa aabc acbCb
+aa aabc acbCB
+aa aabc acBBB
+aa aabc acBcB
+aa aabc acBCb
+aa aabc acBCB
+aa aabc accbb
+aa aabc accBB
+aa aabc acccB
+aa aabc aCbcB
+aa aabc aCbCB
+aa aabc aCBBB
+aa aabc aCBCB
+aa aabc aCCBB
+aa aabc bbbbc
+aa aabc bbbbC
+aa aabc bbbcc
+aa aabc bbbCC
+aa aabc bbcbc
+aa aabc bbcbC
+aa aabc bbcBc
+aa aabc bbcBC
+aa aabc bbCbc
+aa aabc bbCbC
+aa aabc bbCBc
+aa aabc bbCBC
+aa abab aaacc
+aa abab aabcc
+aa abab aaBcc
+aa abab aacac
+aa abab aacaC
+aa abab aacAc
+aa abab aacAC
+aa abab aacbc
+aa abab aacbC
+aa abab aacBc
+aa abab aacBC
+aa abab aaccc
+aa abab abacc
+aa abab abAcc
+aa abab abbcc
+aa abab abcac
+aa abab abcaC
+aa abab abcAc
+aa abab abcAC
+aa abab abcbc
+aa abab abcbC
+aa abab abcBc
+aa abab abcBC
+aa abab abccb
+aa abab abccB
+aa abab abccc
+aa abab aBacc
+aa abab aBBcc
+aa abab aBcac
+aa abab aBcaC
+aa abab aBcAc
+aa abab aBcAC
+aa abab aBcbc
+aa abab aBcbC
+aa abab aBcBc
+aa abab aBcBC
+aa abab aBccB
+aa abab aBccc
+aa abab acacc
+aa abab acaCC
+aa abab acAcc
+aa abab acACC
+aa abab acbbc
+aa abab acbbC
+aa abab acbcc
+aa abab acbCC
+aa abab acBBc
+aa abab acBBC
+aa abab acBcc
+aa abab acBCC
+aa abab acccc
+aa abab bbbcc
+aa abab bbcbc
+aa abab bbcbC
+aa abab bbcBc
+aa abab bbcBC
+aa abab bbccc
+aa abab bcbcc
+aa abab bcbCC
+aa abab bcBcc
+aa abab bcBCC
+aa abab bcccc
+aa abaB aaacc
+aa abaB aabcc
+aa abaB aacac
+aa abaB aacaC
+aa abaB aacAc
+aa abaB aacAC
+aa abaB aacbc
+aa abaB aacbC
+aa abaB aaccc
+aa abaB abacc
+aa abaB abAcc
+aa abaB abbcc
+aa abaB abcac
+aa abaB abcaC
+aa abaB abcAc
+aa abaB abcAC
+aa abaB abcbc
+aa abaB abcbC
+aa abaB abcBc
+aa abaB abcBC
+aa abaB abccb
+aa abaB abccB
+aa abaB abccc
+aa abaB acacc
+aa abaB acaCC
+aa abaB acAcc
+aa abaB acACC
+aa abaB acbbc
+aa abaB acbbC
+aa abaB acbcc
+aa abaB acbCC
+aa abaB acccc
+aa abaB bbbcc
+aa abaB bbcbc
+aa abaB bbcbC
+aa abaB bbcBc
+aa abaB bbcBC
+aa abaB bbccc
+aa abaB bcbcc
+aa abaB bcbCC
+aa abaB bcBcc
+aa abaB bcBCC
+aa abaB bcccc
+aa abac aaabc
+aa abac aaabC
+aa abac aaaBC
+aa abac aabac
+aa abac aabaC
+aa abac aabAc
+aa abac aabAC
+aa abac aabbc
+aa abac aabbC
+aa abac aabcb
+aa abac aabcB
+aa abac aabCb
+aa abac aabCB
+aa abac aabCC
+aa abac aaBaC
+aa abac aaBAC
+aa abac aaBBC
+aa abac aaBcB
+aa abac aaBCB
+aa abac ababc
+aa abac ababC
+aa abac abaBc
+aa abac abaBC
+aa abac abacc
+aa abac abaCC
+aa abac abAbc
+aa abac abAbC
+aa abac abABc
+aa abac abABC
+aa abac abAcb
+aa abac abAcB
+aa abac abAcc
+aa abac abACb
+aa abac abACB
+aa abac abACC
+aa abac abbaC
+aa abac abbbc
+aa abac abbbC
+aa abac abbcb
+aa abac abbcB
+aa abac abbcc
+aa abac abbCb
+aa abac abbCB
+aa abac abbCC
+aa abac abcaB
+aa abac abcbc
+aa abac abcbC
+aa abac abcBB
+aa abac abcBc
+aa abac abcBC
+aa abac abccb
+aa abac abccB
+aa abac abCaB
+aa abac abCaC
+aa abac abCbC
+aa abac abCBB
+aa abac abCBc
+aa abac abCBC
+aa abac abCCb
+aa abac abCCB
+aa abac abCCC
+aa abac aBaBC
+aa abac aBaCC
+aa abac aBBBC
+aa abac aBBcB
+aa abac aBBCB
+aa abac aBBCC
+aa abac aBcbC
+aa abac aBcBC
+aa abac aBccB
+aa abac aBCBC
+aa abac aBCCB
+aa abac bbbbc
+aa abac bbbbC
+aa abac bbbcc
+aa abac bbbCC
+aa abac bbcbc
+aa abac bbcbC
+aa abac bbcBc
+aa abac bbcBC
+aa abac bbCbC
+aa abac bbCBC
+aa abAb aaacc
+aa abAb aabcc
+aa abAb aacac
+aa abAb aacaC
+aa abAb aacAc
+aa abAb aacAC
+aa abAb aacbc
+aa abAb aacbC
+aa abAb aaccc
+aa abAb abacc
+aa abAb abAcc
+aa abAb abbcc
+aa abAb abcac
+aa abAb abcaC
+aa abAb abcAc
+aa abAb abcAC
+aa abAb abcbc
+aa abAb abcbC
+aa abAb abcBc
+aa abAb abcBC
+aa abAb abccb
+aa abAb abccB
+aa abAb abccc
+aa abAb acacc
+aa abAb acaCC
+aa abAb acAcc
+aa abAb acACC
+aa abAb acbbc
+aa abAb acbbC
+aa abAb acbcc
+aa abAb acbCC
+aa abAb acccc
+aa abAb bbbcc
+aa abAb bbcbc
+aa abAb bbcbC
+aa abAb bbcBc
+aa abAb bbcBC
+aa abAb bbccc
+aa abAb bcbcc
+aa abAb bcbCC
+aa abAb bcBcc
+aa abAb bcBCC
+aa abAb bcccc
+aa abAB aaacc
+aa abAB aabcc
+aa abAB aacac
+aa abAB aacaC
+aa abAB aacAc
+aa abAB aacAC
+aa abAB aacbc
+aa abAB aacbC
+aa abAB aaccc
+aa abAB abacc
+aa abAB abAcc
+aa abAB abbcc
+aa abAB abcac
+aa abAB abcaC
+aa abAB abcAc
+aa abAB abcAC
+aa abAB abcbc
+aa abAB abcbC
+aa abAB abcBc
+aa abAB abcBC
+aa abAB abccb
+aa abAB abccB
+aa abAB abccc
+aa abAB acacc
+aa abAB acaCC
+aa abAB acAcc
+aa abAB acACC
+aa abAB acbbc
+aa abAB acbbC
+aa abAB acbcc
+aa abAB acbCC
+aa abAB acccc
+aa abAB bbbcc
+aa abAB bbcbc
+aa abAB bbcbC
+aa abAB bbcBc
+aa abAB bbcBC
+aa abAB bbccc
+aa abAB bcbcc
+aa abAB bcbCC
+aa abAB bcBcc
+aa abAB bcBCC
+aa abAB bcccc
+aa abAc aaabc
+aa abAc aaabC
+aa abAc aaacb
+aa abAc aaacB
+aa abAc aabac
+aa abAc aabaC
+aa abAc aabAc
+aa abAc aabAC
+aa abAc aabbc
+aa abAc aabbC
+aa abAc aabcb
+aa abAc aabcB
+aa abAc aabCb
+aa abAc aabCB
+aa abAc aacab
+aa abAc aacaB
+aa abAc aacAb
+aa abAc aacAB
+aa abAc aacbb
+aa abAc aacBB
+aa abAc ababc
+aa abAc ababC
+aa abAc abaBc
+aa abAc abaBC
+aa abAc abacb
+aa abAc abacB
+aa abAc abacc
+aa abAc abaCb
+aa abAc abaCB
+aa abAc abaCC
+aa abAc abAbc
+aa abAc abAbC
+aa abAc abABc
+aa abAc abABC
+aa abAc abAcc
+aa abAc abACC
+aa abAc abbbc
+aa abAc abbbC
+aa abAc abbcb
+aa abAc abbcB
+aa abAc abbcc
+aa abAc abbCb
+aa abAc abbCB
+aa abAc abbCC
+aa abAc abcAb
+aa abAc abcAB
+aa abAc abcbb
+aa abAc abcbc
+aa abAc abcbC
+aa abAc abcBB
+aa abAc abcBc
+aa abAc abcBC
+aa abAc abccb
+aa abAc abccB
+aa abAc abCAb
+aa abAc abCAB
+aa abAc abCbb
+aa abAc abCbC
+aa abAc abCBB
+aa abAc abCBc
+aa abAc abCCb
+aa abAc abCCB
+aa abAc acAbb
+aa abAc acABB
+aa abAc acbbb
+aa abAc acbcb
+aa abAc acbcB
+aa abAc acbCb
+aa abAc acbCB
+aa abAc acBBB
+aa abAc acBcB
+aa abAc acBCb
+aa abAc accbb
+aa abAc accBB
+aa abAc bbbbc
+aa abAc bbbbC
+aa abAc bbbcc
+aa abAc bbbCC
+aa abAc bbcbc
+aa abAc bbcbC
+aa abAc bbcBc
+aa abAc bbcBC
+aa abAc bbCbC
+aa abAc bbCBC
+aa abbb aaacc
+aa abbb aabcc
+aa abbb aaBcc
+aa abbb aacac
+aa abbb aacaC
+aa abbb aacAc
+aa abbb aacAC
+aa abbb aacbc
+aa abbb aacbC
+aa abbb aacBc
+aa abbb aacBC
+aa abbb aaccc
+aa abbb abacc
+aa abbb abAcc
+aa abbb abbcc
+aa abbb abcac
+aa abbb abcaC
+aa abbb abcAc
+aa abbb abcAC
+aa abbb abcbc
+aa abbb abcbC
+aa abbb abcBc
+aa abbb abcBC
+aa abbb abccb
+aa abbb abccB
+aa abbb abccc
+aa abbb aBacc
+aa abbb aBBcc
+aa abbb aBcac
+aa abbb aBcaC
+aa abbb aBcAc
+aa abbb aBcAC
+aa abbb aBcbc
+aa abbb aBcbC
+aa abbb aBcBc
+aa abbb aBcBC
+aa abbb aBccB
+aa abbb aBccc
+aa abbb acacc
+aa abbb acaCC
+aa abbb acAcc
+aa abbb acACC
+aa abbb acbbc
+aa abbb acbbC
+aa abbb acbcc
+aa abbb acbCC
+aa abbb acBBc
+aa abbb acBBC
+aa abbb acBcc
+aa abbb acBCC
+aa abbb acccc
+aa abbb bbbcc
+aa abbb bbcbc
+aa abbb bbcbC
+aa abbb bbcBc
+aa abbb bbcBC
+aa abbb bbccc
+aa abbb bcbcc
+aa abbb bcbCC
+aa abbb bcBcc
+aa abbb bcBCC
+aa abbb bcccc
+aa abbc aaaac
+aa abbc aaaaC
+aa abbc aaabc
+aa abbc aaabC
+aa abbc aaaBc
+aa abbc aaaBC
+aa abbc aaacb
+aa abbc aaacB
+aa abbc aaacc
+aa abbc aaaCb
+aa abbc aaaCB
+aa abbc aaaCC
+aa abbc aabac
+aa abbc aabaC
+aa abbc aabAc
+aa abbc aabAC
+aa abbc aabbc
+aa abbc aabbC
+aa abbc aabcb
+aa abbc aabcB
+aa abbc aabcc
+aa abbc aabCb
+aa abbc aabCB
+aa abbc aabCC
+aa abbc aaBac
+aa abbc aaBaC
+aa abbc aaBAc
+aa abbc aaBAC
+aa abbc aaBBc
+aa abbc aaBBC
+aa abbc aaBcb
+aa abbc aaBcB
+aa abbc aaBcc
+aa abbc aaBCb
+aa abbc aaBCB
+aa abbc aaBCC
+aa abbc aacab
+aa abbc aacaB
+aa abbc aacac
+aa abbc aacaC
+aa abbc aacAb
+aa abbc aacAB
+aa abbc aacAc
+aa abbc aacAC
+aa abbc aacbb
+aa abbc aacbc
+aa abbc aacbC
+aa abbc aacBB
+aa abbc aacBc
+aa abbc aacBC
+aa abbc aaccb
+aa abbc aaccB
+aa abbc aaccc
+aa abbc aaCab
+aa abbc aaCaB
+aa abbc aaCac
+aa abbc aaCaC
+aa abbc aaCAb
+aa abbc aaCAB
+aa abbc aaCAc
+aa abbc aaCAC
+aa abbc aaCbb
+aa abbc aaCbc
+aa abbc aaCbC
+aa abbc aaCBB
+aa abbc aaCBc
+aa abbc aaCBC
+aa abbc aaCCb
+aa abbc aaCCB
+aa abbc aaCCC
+aa abbc ababc
+aa abbc ababC
+aa abbc abaBc
+aa abbc abaBC
+aa abbc abacb
+aa abbc abacB
+aa abbc abacc
+aa abbc abaCb
+aa abbc abaCB
+aa abbc abaCC
+aa abbc abAbc
+aa abbc abAbC
+aa abbc abABc
+aa abbc abABC
+aa abbc abAcb
+aa abbc abAcB
+aa abbc abAcc
+aa abbc abACb
+aa abbc abACB
+aa abbc abACC
+aa abbc abbac
+aa abbc abbaC
+aa abbc abbAc
+aa abbc abbAC
+aa abbc abbbc
+aa abbc abbbC
+aa abbc abbcb
+aa abbc abbcB
+aa abbc abbcc
+aa abbc abbCb
+aa abbc abbCB
+aa abbc abbCC
+aa abbc abcaB
+aa abbc abcac
+aa abbc abcaC
+aa abbc abcAb
+aa abbc abcAB
+aa abbc abcAc
+aa abbc abcAC
+aa abbc abcbb
+aa abbc abcbc
+aa abbc abcbC
+aa abbc abcBB
+aa abbc abcBc
+aa abbc abcBC
+aa abbc abccb
+aa abbc abccB
+aa abbc abccc
+aa abbc abCaB
+aa abbc abCac
+aa abbc abCaC
+aa abbc abCAb
+aa abbc abCAB
+aa abbc abCAc
+aa abbc abCAC
+aa abbc abCbb
+aa abbc abCbc
+aa abbc abCbC
+aa abbc abCBB
+aa abbc abCBc
+aa abbc abCBC
+aa abbc abCCb
+aa abbc abCCB
+aa abbc abCCC
+aa abbc aBaBc
+aa abbc aBaBC
+aa abbc aBacb
+aa abbc aBacB
+aa abbc aBacc
+aa abbc aBaCb
+aa abbc aBaCB
+aa abbc aBaCC
+aa abbc aBBac
+aa abbc aBBaC
+aa abbc aBBBc
+aa abbc aBBBC
+aa abbc aBBcb
+aa abbc aBBcB
+aa abbc aBBcc
+aa abbc aBBCb
+aa abbc aBBCB
+aa abbc aBBCC
+aa abbc aBcac
+aa abbc aBcaC
+aa abbc aBcAb
+aa abbc aBcAB
+aa abbc aBcAc
+aa abbc aBcAC
+aa abbc aBcbb
+aa abbc aBcbc
+aa abbc aBcbC
+aa abbc aBcBB
+aa abbc aBcBc
+aa abbc aBcBC
+aa abbc aBccb
+aa abbc aBccB
+aa abbc aBccc
+aa abbc aBCac
+aa abbc aBCaC
+aa abbc aBCAb
+aa abbc aBCAB
+aa abbc aBCAc
+aa abbc aBCAC
+aa abbc aBCbb
+aa abbc aBCbc
+aa abbc aBCbC
+aa abbc aBCBB
+aa abbc aBCBc
+aa abbc aBCBC
+aa abbc aBCCb
+aa abbc aBCCB
+aa abbc aBCCC
+aa abbc acacb
+aa abbc acacB
+aa abbc acacc
+aa abbc acaCb
+aa abbc acaCB
+aa abbc acaCC
+aa abbc acAbb
+aa abbc acAbc
+aa abbc acAbC
+aa abbc acABB
+aa abbc acABc
+aa abbc acABC
+aa abbc acAcb
+aa abbc acAcB
+aa abbc acAcc
+aa abbc acACb
+aa abbc acACB
+aa abbc acACC
+aa abbc acbaC
+aa abbc acbbb
+aa abbc acbbc
+aa abbc acbbC
+aa abbc acbcb
+aa abbc acbcB
+aa abbc acbcc
+aa abbc acbCb
+aa abbc acbCB
+aa abbc acbCC
+aa abbc acBaC
+aa abbc acBBB
+aa abbc acBBc
+aa abbc acBBC
+aa abbc acBcb
+aa abbc acBcB
+aa abbc acBcc
+aa abbc acBCb
+aa abbc acBCB
+aa abbc acBCC
+aa abbc accaC
+aa abbc accAb
+aa abbc accAB
+aa abbc accAc
+aa abbc accAC
+aa abbc accbb
+aa abbc accbc
+aa abbc accbC
+aa abbc accBB
+aa abbc accBc
+aa abbc accBC
+aa abbc acccb
+aa abbc acccB
+aa abbc acccc
+aa abbc aCaCb
+aa abbc aCaCB
+aa abbc aCaCC
+aa abbc aCbbb
+aa abbc aCbbc
+aa abbc aCbbC
+aa abbc aCbcb
+aa abbc aCbcB
+aa abbc aCbcc
+aa abbc aCbCb
+aa abbc aCbCB
+aa abbc aCbCC
+aa abbc aCBBB
+aa abbc aCBBc
+aa abbc aCBBC
+aa abbc aCBcb
+aa abbc aCBcB
+aa abbc aCBcc
+aa abbc aCBCb
+aa abbc aCBCB
+aa abbc aCBCC
+aa abbc aCCbb
+aa abbc aCCbc
+aa abbc aCCbC
+aa abbc aCCBB
+aa abbc aCCBc
+aa abbc aCCBC
+aa abbc aCCCb
+aa abbc aCCCB
+aa abbc aCCCC
+aa abbc bbbbc
+aa abbc bbbbC
+aa abbc bbbcc
+aa abbc bbbCC
+aa abbc bbcbc
+aa abbc bbcbC
+aa abbc bbcBc
+aa abbc bbcBC
+aa abbc bbccc
+aa abbc bbCbc
+aa abbc bbCbC
+aa abbc bbCBc
+aa abbc bbCBC
+aa abbc bbCCC
+aa abbc bcbcc
+aa abbc bcbCC
+aa abbc bcBcc
+aa abbc bcBCC
+aa abbc bccbC
+aa abbc bccBc
+aa abbc bccBC
+aa abbc bcccc
+aa abbc bCbCC
+aa abbc bCCCC
+aa abbc ccccc
+aa abcb aaaac
+aa abcb aaaaC
+aa abcb aaabc
+aa abcb aaabC
+aa abcb aaaBc
+aa abcb aaaBC
+aa abcb aaacc
+aa abcb aaaCC
+aa abcb aabac
+aa abcb aabaC
+aa abcb aabAc
+aa abcb aabAC
+aa abcb aabbc
+aa abcb aabbC
+aa abcb aabcb
+aa abcb aabcB
+aa abcb aabcc
+aa abcb aabCb
+aa abcb aabCB
+aa abcb aabCC
+aa abcb aaBac
+aa abcb aaBaC
+aa abcb aaBAc
+aa abcb aaBAC
+aa abcb aaBBc
+aa abcb aaBBC
+aa abcb aaBcB
+aa abcb aaBcc
+aa abcb aaBCB
+aa abcb aaBCC
+aa abcb aacac
+aa abcb aacaC
+aa abcb aacAc
+aa abcb aacAC
+aa abcb aacbc
+aa abcb aacbC
+aa abcb aacBc
+aa abcb aacBC
+aa abcb aaccc
+aa abcb aaCaC
+aa abcb aaCAC
+aa abcb aaCbC
+aa abcb aaCBC
+aa abcb aaCCC
+aa abcb ababc
+aa abcb ababC
+aa abcb abaBc
+aa abcb abaBC
+aa abcb abacc
+aa abcb abaCC
+aa abcb abAbc
+aa abcb abAbC
+aa abcb abABc
+aa abcb abABC
+aa abcb abAcb
+aa abcb abAcB
+aa abcb abAcc
+aa abcb abACb
+aa abcb abACB
+aa abcb abACC
+aa abcb abbac
+aa abcb abbaC
+aa abcb abbAc
+aa abcb abbAC
+aa abcb abbbc
+aa abcb abbbC
+aa abcb abbcb
+aa abcb abbcB
+aa abcb abbcc
+aa abcb abbCb
+aa abcb abbCB
+aa abcb abbCC
+aa abcb abcaB
+aa abcb abcac
+aa abcb abcaC
+aa abcb abcAc
+aa abcb abcAC
+aa abcb abcbc
+aa abcb abcbC
+aa abcb abcBB
+aa abcb abcBc
+aa abcb abcBC
+aa abcb abccb
+aa abcb abccB
+aa abcb abccc
+aa abcb abCaB
+aa abcb abCac
+aa abcb abCaC
+aa abcb abCAc
+aa abcb abCAC
+aa abcb abCbc
+aa abcb abCbC
+aa abcb abCBB
+aa abcb abCBc
+aa abcb abCBC
+aa abcb abCCb
+aa abcb abCCB
+aa abcb abCCC
+aa abcb aBaBc
+aa abcb aBaBC
+aa abcb aBacc
+aa abcb aBaCC
+aa abcb aBBac
+aa abcb aBBaC
+aa abcb aBBBc
+aa abcb aBBBC
+aa abcb aBBcB
+aa abcb aBBcc
+aa abcb aBBCB
+aa abcb aBBCC
+aa abcb aBcac
+aa abcb aBcaC
+aa abcb aBcAc
+aa abcb aBcAC
+aa abcb aBcbc
+aa abcb aBcbC
+aa abcb aBcBc
+aa abcb aBcBC
+aa abcb aBccB
+aa abcb aBccc
+aa abcb aBCac
+aa abcb aBCaC
+aa abcb aBCAc
+aa abcb aBCAC
+aa abcb aBCbc
+aa abcb aBCbC
+aa abcb aBCBc
+aa abcb aBCBC
+aa abcb aBCCB
+aa abcb aBCCC
+aa abcb acacc
+aa abcb acaCC
+aa abcb acAcc
+aa abcb acACC
+aa abcb acbbc
+aa abcb acbbC
+aa abcb acbcc
+aa abcb acbCC
+aa abcb acBBc
+aa abcb acBBC
+aa abcb acBcc
+aa abcb acBCC
+aa abcb accaC
+aa abcb accbC
+aa abcb accBC
+aa abcb acccc
+aa abcb aCaCC
+aa abcb aCbbC
+aa abcb aCbCC
+aa abcb aCBBC
+aa abcb aCBCC
+aa abcb aCCCC
+aa abcb bbbbc
+aa abcb bbbbC
+aa abcb bbbcc
+aa abcb bbbCC
+aa abcb bbcbc
+aa abcb bbcbC
+aa abcb bbcBc
+aa abcb bbcBC
+aa abcb bbccc
+aa abcb bbCbC
+aa abcb bbCBC
+aa abcb bbCCC
+aa abcb bcbcc
+aa abcb bcbCC
+aa abcb bcBcc
+aa abcb bcBCC
+aa abcb bccbC
+aa abcb bcccc
+aa abcb bCbCC
+aa abcb bCCCC
+aa abcb ccccc
+aa abcB aaaac
+aa abcB aaaaC
+aa abcB aaabc
+aa abcB aaabC
+aa abcB aaaBc
+aa abcB aaaBC
+aa abcB aaacc
+aa abcB aaaCC
+aa abcB aabac
+aa abcB aabaC
+aa abcB aabAc
+aa abcB aabAC
+aa abcB aabbc
+aa abcB aabbC
+aa abcB aabcb
+aa abcB aabcB
+aa abcB aabcc
+aa abcB aabCb
+aa abcB aabCB
+aa abcB aabCC
+aa abcB aaBac
+aa abcB aaBaC
+aa abcB aaBAc
+aa abcB aaBAC
+aa abcB aaBBc
+aa abcB aaBBC
+aa abcB aaBcb
+aa abcB aaBcc
+aa abcB aaBCb
+aa abcB aaBCC
+aa abcB aacac
+aa abcB aacaC
+aa abcB aacAc
+aa abcB aacAC
+aa abcB aacbc
+aa abcB aacbC
+aa abcB aacBC
+aa abcB aaccc
+aa abcB aaCaC
+aa abcB aaCAC
+aa abcB aaCbC
+aa abcB aaCCC
+aa abcB ababc
+aa abcB ababC
+aa abcB abaBc
+aa abcB abaBC
+aa abcB abacb
+aa abcB abacB
+aa abcB abacc
+aa abcB abaCb
+aa abcB abaCB
+aa abcB abaCC
+aa abcB abAbc
+aa abcB abAbC
+aa abcB abABc
+aa abcB abABC
+aa abcB abAcb
+aa abcB abAcB
+aa abcB abAcc
+aa abcB abACb
+aa abcB abACB
+aa abcB abACC
+aa abcB abbac
+aa abcB abbaC
+aa abcB abbAc
+aa abcB abbAC
+aa abcB abbbc
+aa abcB abbbC
+aa abcB abbcb
+aa abcB abbcB
+aa abcB abbcc
+aa abcB abbCb
+aa abcB abbCB
+aa abcB abbCC
+aa abcB abcac
+aa abcB abcaC
+aa abcB abcAc
+aa abcB abcAC
+aa abcB abcbb
+aa abcB abcbc
+aa abcB abcbC
+aa abcB abcBc
+aa abcB abcBC
+aa abcB abccb
+aa abcB abccB
+aa abcB abccc
+aa abcB abCac
+aa abcB abCaC
+aa abcB abCAc
+aa abcB abCAC
+aa abcB abCbb
+aa abcB abCbc
+aa abcB abCbC
+aa abcB abCBc
+aa abcB abCBC
+aa abcB abCCb
+aa abcB abCCB
+aa abcB abCCC
+aa abcB aBBBc
+aa abcB aBBBC
+aa abcB aBBcb
+aa abcB aBBcc
+aa abcB aBBCb
+aa abcB aBBCC
+aa abcB aBcac
+aa abcB aBcaC
+aa abcB aBcAc
+aa abcB aBcAC
+aa abcB aBcbc
+aa abcB aBcbC
+aa abcB aBcBc
+aa abcB aBcBC
+aa abcB aBccb
+aa abcB aBccc
+aa abcB aBCac
+aa abcB aBCaC
+aa abcB aBCAc
+aa abcB aBCAC
+aa abcB aBCbc
+aa abcB aBCbC
+aa abcB aBCBc
+aa abcB aBCBC
+aa abcB aBCCb
+aa abcB aBCCC
+aa abcB acacc
+aa abcB acaCC
+aa abcB acAcc
+aa abcB acACC
+aa abcB acbbc
+aa abcB acbbC
+aa abcB acbcc
+aa abcB acbCC
+aa abcB acBBC
+aa abcB acBcc
+aa abcB acBCC
+aa abcB accaC
+aa abcB accbC
+aa abcB accBC
+aa abcB acccc
+aa abcB aCaCC
+aa abcB aCbbC
+aa abcB aCbCC
+aa abcB aCBCC
+aa abcB aCCCC
+aa abcB bbbbc
+aa abcB bbbcc
+aa abcB bbcbc
+aa abcB bbcbC
+aa abcB bbcBc
+aa abcB bbcBC
+aa abcB bbccc
+aa abcB bcbcc
+aa abcB bcbCC
+aa abcB bcBcc
+aa abcB bcBCC
+aa abcB bccBc
+aa abcB bccBC
+aa abcB bcccc
+aa abcB ccccc
+aa bbbb aabcc
+aa bbbb aacbc
+aa bbbb aacbC
+aa bbbb abacc
+aa bbbb abAcc
+aa bbbb abbcc
+aa bbbb abcac
+aa bbbb abcaC
+aa bbbb abcAc
+aa bbbb abcAC
+aa bbbb abcbc
+aa bbbb abcbC
+aa bbbb abcBc
+aa bbbb abcBC
+aa bbbb abccb
+aa bbbb abccB
+aa bbbb abccc
+aa bbbb acbbc
+aa bbbb acbbC
+aa bbbb acbcc
+aa bbbb acbCC
+aa bbbc aaaac
+aa bbbc aaabc
+aa bbbc aaabC
+aa bbbc aaacc
+aa bbbc aabac
+aa bbbc aabaC
+aa bbbc aabAc
+aa bbbc aabAC
+aa bbbc aabbc
+aa bbbc aabbC
+aa bbbc aabcb
+aa bbbc aabcB
+aa bbbc aabcc
+aa bbbc aabCb
+aa bbbc aabCC
+aa bbbc aacac
+aa bbbc aacaC
+aa bbbc aacAc
+aa bbbc aacAC
+aa bbbc aacbc
+aa bbbc aacbC
+aa bbbc aacBc
+aa bbbc aaccc
+aa bbbc ababc
+aa bbbc ababC
+aa bbbc abaBc
+aa bbbc abaBC
+aa bbbc abacc
+aa bbbc abaCC
+aa bbbc abAbc
+aa bbbc abAbC
+aa bbbc abABc
+aa bbbc abABC
+aa bbbc abAcc
+aa bbbc abACC
+aa bbbc abbac
+aa bbbc abbaC
+aa bbbc abbAc
+aa bbbc abbAC
+aa bbbc abbbc
+aa bbbc abbbC
+aa bbbc abbcb
+aa bbbc abbcB
+aa bbbc abbcc
+aa bbbc abbCb
+aa bbbc abbCB
+aa bbbc abbCC
+aa bbbc abcac
+aa bbbc abcaC
+aa bbbc abcAc
+aa bbbc abcAC
+aa bbbc abcbc
+aa bbbc abcbC
+aa bbbc abcBc
+aa bbbc abcBC
+aa bbbc abccb
+aa bbbc abccB
+aa bbbc abccc
+aa bbbc abCac
+aa bbbc abCaC
+aa bbbc abCAc
+aa bbbc abCAC
+aa bbbc abCbc
+aa bbbc abCbC
+aa bbbc abCBc
+aa bbbc abCBC
+aa bbbc abCCb
+aa bbbc abCCC
+aa bbbc acacc
+aa bbbc acaCC
+aa bbbc acAcc
+aa bbbc acACC
+aa bbbc acbbc
+aa bbbc acbbC
+aa bbbc acbcc
+aa bbbc acbCC
+aa bbbc acBBc
+aa bbbc acBcc
+aa bbbc acBCC
+aa bbbc acccc
+aa bbcc aaaab
+aa bbcc aaabb
+aa bbcc aaabc
+aa bbcc aaabC
+aa bbcc aabab
+aa bbcc aabaB
+aa bbcc aabac
+aa bbcc aabaC
+aa bbcc aabAb
+aa bbcc aabAB
+aa bbcc aabAc
+aa bbcc aabAC
+aa bbcc aabbb
+aa bbcc aabbc
+aa bbcc aabbC
+aa bbcc aabcb
+aa bbcc aabcB
+aa bbcc aabCb
+aa bbcc ababb
+aa bbcc ababc
+aa bbcc ababC
+aa bbcc abaBB
+aa bbcc abaBc
+aa bbcc abaBC
+aa bbcc abacc
+aa bbcc abaCC
+aa bbcc abAbb
+aa bbcc abAbc
+aa bbcc abAbC
+aa bbcc abABB
+aa bbcc abABc
+aa bbcc abABC
+aa bbcc abAcc
+aa bbcc abACC
+aa bbcc abbbb
+aa bbcc abbbc
+aa bbcc abbbC
+aa bbcc abbcb
+aa bbcc abbcB
+aa bbcc abbcc
+aa bbcc abbCb
+aa bbcc abbCB
+aa bbcc abbCC
+aa bbcc abcbc
+aa bbcc abcbC
+aa bbcc abcBc
+aa bbcc abcBC
+aa bbcc abccb
+aa bbcc abccB
+aa bbcc abCbC
+aa bbcc abCBc
+aa bbcc abCCb
+aa bcbc aaaab
+aa bcbc aaabb
+aa bcbc aaabc
+aa bcbc aaabC
+aa bcbc aabab
+aa bcbc aabaB
+aa bcbc aabac
+aa bcbc aabaC
+aa bcbc aabAb
+aa bcbc aabAB
+aa bcbc aabAc
+aa bcbc aabAC
+aa bcbc aabbb
+aa bcbc aabbc
+aa bcbc aabbC
+aa bcbc aabcb
+aa bcbc aabcB
+aa bcbc aabCb
+aa bcbc ababb
+aa bcbc ababc
+aa bcbc ababC
+aa bcbc abaBB
+aa bcbc abaBc
+aa bcbc abaBC
+aa bcbc abacc
+aa bcbc abaCC
+aa bcbc abAbb
+aa bcbc abAbc
+aa bcbc abAbC
+aa bcbc abABB
+aa bcbc abABc
+aa bcbc abABC
+aa bcbc abAcc
+aa bcbc abACC
+aa bcbc abbbb
+aa bcbc abbbc
+aa bcbc abbbC
+aa bcbc abbcb
+aa bcbc abbcB
+aa bcbc abbcc
+aa bcbc abbCb
+aa bcbc abbCB
+aa bcbc abbCC
+aa bcbc abcbc
+aa bcbc abcbC
+aa bcbc abcBc
+aa bcbc abcBC
+aa bcbc abccb
+aa bcbc abccB
+aa bcbc abCbC
+aa bcbc abCBc
+aa bcbc abCCb
+aa bcbC aaaab
+aa bcbC aaaac
+aa bcbC aaabb
+aa bcbC aaabc
+aa bcbC aaacc
+aa bcbC aabab
+aa bcbC aabaB
+aa bcbC aabac
+aa bcbC aabAb
+aa bcbC aabAB
+aa bcbC aabAc
+aa bcbC aabbb
+aa bcbC aabbc
+aa bcbC aabcb
+aa bcbC aabcB
+aa bcbC aabcc
+aa bcbC aacac
+aa bcbC aacaC
+aa bcbC aacAc
+aa bcbC aacAC
+aa bcbC aacbc
+aa bcbC aacbC
+aa bcbC aaccc
+aa bcbC ababb
+aa bcbC ababc
+aa bcbC abaBB
+aa bcbC abaBc
+aa bcbC abacc
+aa bcbC abAbb
+aa bcbC abAbc
+aa bcbC abABB
+aa bcbC abABc
+aa bcbC abAcc
+aa bcbC abbac
+aa bcbC abbAc
+aa bcbC abbbb
+aa bcbC abbbc
+aa bcbC abbcb
+aa bcbC abbcB
+aa bcbC abbcc
+aa bcbC abcac
+aa bcbC abcaC
+aa bcbC abcAc
+aa bcbC abcAC
+aa bcbC abcbc
+aa bcbC abcbC
+aa bcbC abcBc
+aa bcbC abcBC
+aa bcbC abccb
+aa bcbC abccB
+aa bcbC abccc
+aa bcbC acacc
+aa bcbC acaCC
+aa bcbC acAcc
+aa bcbC acACC
+aa bcbC acbbc
+aa bcbC acbbC
+aa bcbC acbcc
+aa bcbC acbCC
+aa bcbC acccc
+aa bcBC aaaab
+aa bcBC aaabb
+aa bcBC aaabc
+aa bcBC aabab
+aa bcBC aabaB
+aa bcBC aabac
+aa bcBC aabAb
+aa bcBC aabAB
+aa bcBC aabAc
+aa bcBC aabbb
+aa bcBC aabbc
+aa bcBC aabcb
+aa bcBC aabcB
+aa bcBC ababb
+aa bcBC ababc
+aa bcBC abaBB
+aa bcBC abaBc
+aa bcBC abacc
+aa bcBC abAbb
+aa bcBC abAbc
+aa bcBC abABB
+aa bcBC abABc
+aa bcBC abAcc
+aa bcBC abbbb
+aa bcBC abbbc
+aa bcBC abbcb
+aa bcBC abbcB
+aa bcBC abbcc
+aa bcBC abcbc
+aa bcBC abcbC
+aa bcBC abcBC
+aa bcBC abccb
+aa bcBC abccB
+aaa aab aabcc
+aaa aab aaBcc
+aaa aab aacbc
+aaa aab aacbC
+aaa aab aacBc
+aaa aab aacBC
+aaa aab abacc
+aaa aab abAcc
+aaa aab abbcc
+aaa aab abcac
+aaa aab abcaC
+aaa aab abcAc
+aaa aab abcAC
+aaa aab abcbc
+aaa aab abcbC
+aaa aab abcBc
+aaa aab abcBC
+aaa aab abccb
+aaa aab abccB
+aaa aab abccc
+aaa aab aBacc
+aaa aab aBBcc
+aaa aab aBcac
+aaa aab aBcaC
+aaa aab aBcAc
+aaa aab aBcAC
+aaa aab aBcbc
+aaa aab aBcbC
+aaa aab aBcBc
+aaa aab aBcBC
+aaa aab aBccB
+aaa aab aBccc
+aaa aab acbbc
+aaa aab acbbC
+aaa aab acbcc
+aaa aab acbCC
+aaa aab acBBc
+aaa aab acBBC
+aaa aab acBcc
+aaa aab acBCC
+aaa aab bbbcc
+aaa aab bbcbc
+aaa aab bbcbC
+aaa aab bbcBc
+aaa aab bbcBC
+aaa aab bbccc
+aaa aab bcbcc
+aaa aab bcbCC
+aaa aab bcBcc
+aaa aab bcBCC
+aaa aab bcccc
+aaa abb aaacc
+aaa abb aabcc
+aaa abb aaBcc
+aaa abb aacac
+aaa abb aacaC
+aaa abb aacAc
+aaa abb aacAC
+aaa abb aacbc
+aaa abb aacbC
+aaa abb aacBc
+aaa abb aacBC
+aaa abb aaccc
+aaa abb abacc
+aaa abb abAcc
+aaa abb abbcc
+aaa abb abcac
+aaa abb abcaC
+aaa abb abcAc
+aaa abb abcAC
+aaa abb abcbc
+aaa abb abcbC
+aaa abb abcBc
+aaa abb abcBC
+aaa abb abccb
+aaa abb abccB
+aaa abb abccc
+aaa abb aBacc
+aaa abb aBBcc
+aaa abb aBcac
+aaa abb aBcaC
+aaa abb aBcAc
+aaa abb aBcAC
+aaa abb aBcbc
+aaa abb aBcbC
+aaa abb aBcBc
+aaa abb aBcBC
+aaa abb aBccB
+aaa abb aBccc
+aaa abb acacc
+aaa abb acaCC
+aaa abb acAcc
+aaa abb acACC
+aaa abb acbbc
+aaa abb acbbC
+aaa abb acbcc
+aaa abb acbCC
+aaa abb acBBc
+aaa abb acBBC
+aaa abb acBcc
+aaa abb acBCC
+aaa abb acccc
+aaa abb bbbcc
+aaa abb bbcbc
+aaa abb bbcbC
+aaa abb bbcBc
+aaa abb bbcBC
+aaa abb bbccc
+aaa abb bcbcc
+aaa abb bcbCC
+aaa abb bcBcc
+aaa abb bcBCC
+aaa abb bcccc
+aaa abc aaabc
+aaa abc aaabC
+aaa abc aaaBC
+aaa abc aaacb
+aaa abc aaacB
+aaa abc aaaCB
+aaa abc aabac
+aaa abc aabaC
+aaa abc aabAc
+aaa abc aabAC
+aaa abc aabbc
+aaa abc aabbC
+aaa abc aabcb
+aaa abc aabcB
+aaa abc aabCb
+aaa abc aabCB
+aaa abc aabCC
+aaa abc aaBaC
+aaa abc aaBAC
+aaa abc aaBBC
+aaa abc aaBcb
+aaa abc aaBcB
+aaa abc aaBCb
+aaa abc aaBCB
+aaa abc aacab
+aaa abc aacaB
+aaa abc aacAb
+aaa abc aacAB
+aaa abc aacbb
+aaa abc aacBB
+aaa abc aaccB
+aaa abc aaCaB
+aaa abc aaCAB
+aaa abc aaCBB
+aaa abc ababc
+aaa abc ababC
+aaa abc abaBc
+aaa abc abaBC
+aaa abc abacb
+aaa abc abacB
+aaa abc abacc
+aaa abc abaCb
+aaa abc abaCB
+aaa abc abaCC
+aaa abc abAbc
+aaa abc abAbC
+aaa abc abABc
+aaa abc abABC
+aaa abc abAcb
+aaa abc abAcB
+aaa abc abAcc
+aaa abc abACb
+aaa abc abACB
+aaa abc abACC
+aaa abc abbaC
+aaa abc abbbc
+aaa abc abbbC
+aaa abc abbcb
+aaa abc abbcB
+aaa abc abbcc
+aaa abc abbCb
+aaa abc abbCB
+aaa abc abbCC
+aaa abc abcaB
+aaa abc abcAb
+aaa abc abcAB
+aaa abc abcbb
+aaa abc abcbc
+aaa abc abcbC
+aaa abc abcBB
+aaa abc abcBc
+aaa abc abcBC
+aaa abc abccb
+aaa abc abccB
+aaa abc abCaB
+aaa abc abCaC
+aaa abc abCAb
+aaa abc abCAB
+aaa abc abCbb
+aaa abc abCbC
+aaa abc abCBB
+aaa abc abCBc
+aaa abc abCBC
+aaa abc abCCb
+aaa abc abCCB
+aaa abc abCCC
+aaa abc aBaBC
+aaa abc aBacb
+aaa abc aBacB
+aaa abc aBaCb
+aaa abc aBaCB
+aaa abc aBaCC
+aaa abc aBBBC
+aaa abc aBBcb
+aaa abc aBBcB
+aaa abc aBBCb
+aaa abc aBBCB
+aaa abc aBBCC
+aaa abc aBcAb
+aaa abc aBcAB
+aaa abc aBcbb
+aaa abc aBcbC
+aaa abc aBcBB
+aaa abc aBcBC
+aaa abc aBccb
+aaa abc aBccB
+aaa abc aBCAb
+aaa abc aBCAB
+aaa abc aBCbb
+aaa abc aBCBB
+aaa abc aBCBC
+aaa abc aBCCb
+aaa abc aBCCB
+aaa abc acAbb
+aaa abc acABB
+aaa abc acbbb
+aaa abc acbcb
+aaa abc acbcB
+aaa abc acbCb
+aaa abc acbCB
+aaa abc acBBB
+aaa abc acBcB
+aaa abc acBCb
+aaa abc acBCB
+aaa abc accbb
+aaa abc accBB
+aaa abc acccB
+aaa abc aCbcB
+aaa abc aCbCB
+aaa abc aCBBB
+aaa abc aCBCB
+aaa abc aCCBB
+aaa abc bbbbc
+aaa abc bbbbC
+aaa abc bbbcc
+aaa abc bbbCC
+aaa abc bbcbc
+aaa abc bbcbC
+aaa abc bbcBc
+aaa abc bbcBC
+aaa abc bbCbc
+aaa abc bbCbC
+aaa abc bbCBc
+aaa abc bbCBC
+aaa bbb aabcc
+aaa bbb aacbc
+aaa bbb aacbC
+aaa bbb abacc
+aaa bbb abAcc
+aaa bbb abcac
+aaa bbb abcaC
+aaa bbb abcAc
+aaa bbb abcAC
+aaa bbb abccc
+aaa bbb acbcc
+aaa bbb acbCC
+aaa bbc aaaac
+aaa bbc aaabc
+aaa bbc aaabC
+aaa bbc aaacc
+aaa bbc aabac
+aaa bbc aabaC
+aaa bbc aabAc
+aaa bbc aabAC
+aaa bbc aabbc
+aaa bbc aabbC
+aaa bbc aabcb
+aaa bbc aabcB
+aaa bbc aabcc
+aaa bbc aabCb
+aaa bbc aabCC
+aaa bbc aacac
+aaa bbc aacaC
+aaa bbc aacAc
+aaa bbc aacAC
+aaa bbc aacbc
+aaa bbc aacbC
+aaa bbc aacBc
+aaa bbc aaccc
+aaa bbc ababc
+aaa bbc ababC
+aaa bbc abaBc
+aaa bbc abaBC
+aaa bbc abacc
+aaa bbc abaCC
+aaa bbc abAbc
+aaa bbc abAbC
+aaa bbc abABc
+aaa bbc abABC
+aaa bbc abAcc
+aaa bbc abACC
+aaa bbc abbac
+aaa bbc abbaC
+aaa bbc abbAc
+aaa bbc abbAC
+aaa bbc abbbc
+aaa bbc abbbC
+aaa bbc abbcb
+aaa bbc abbcB
+aaa bbc abbcc
+aaa bbc abbCb
+aaa bbc abbCB
+aaa bbc abbCC
+aaa bbc abcac
+aaa bbc abcaC
+aaa bbc abcAc
+aaa bbc abcAC
+aaa bbc abcbc
+aaa bbc abcbC
+aaa bbc abcBc
+aaa bbc abcBC
+aaa bbc abccb
+aaa bbc abccB
+aaa bbc abccc
+aaa bbc abCac
+aaa bbc abCaC
+aaa bbc abCAc
+aaa bbc abCAC
+aaa bbc abCbc
+aaa bbc abCbC
+aaa bbc abCBc
+aaa bbc abCBC
+aaa bbc abCCb
+aaa bbc abCCC
+aaa bbc acacc
+aaa bbc acaCC
+aaa bbc acAcc
+aaa bbc acACC
+aaa bbc acbbc
+aaa bbc acbbC
+aaa bbc acbcc
+aaa bbc acbCC
+aaa bbc acBBc
+aaa bbc acBcc
+aaa bbc acBCC
+aaa bbc acccc
+aab aaB aaacc
+aab aaB aabcc
+aab aaB aacac
+aab aaB aacaC
+aab aaB aacAc
+aab aaB aacAC
+aab aaB aacbc
+aab aaB aacbC
+aab aaB aaccc
+aab aaB abacc
+aab aaB abAcc
+aab aaB abbcc
+aab aaB abcac
+aab aaB abcaC
+aab aaB abcAc
+aab aaB abcAC
+aab aaB abcbc
+aab aaB abcbC
+aab aaB abcBc
+aab aaB abcBC
+aab aaB abccb
+aab aaB abccB
+aab aaB abccc
+aab aaB acacc
+aab aaB acaCC
+aab aaB acAcc
+aab aaB acACC
+aab aaB acbbc
+aab aaB acbbC
+aab aaB acbcc
+aab aaB acbCC
+aab aaB acccc
+aab aaB bbbcc
+aab aaB bbcbc
+aab aaB bbcbC
+aab aaB bbcBc
+aab aaB bbcBC
+aab aaB bbccc
+aab aaB bcbcc
+aab aaB bcbCC
+aab aaB bcBcc
+aab aaB bcBCC
+aab aaB bcccc
+aab aac aaabc
+aab aac aaabC
+aab aac aaaBC
+aab aac aabac
+aab aac aabaC
+aab aac aabAc
+aab aac aabAC
+aab aac aabbc
+aab aac aabbC
+aab aac aabcb
+aab aac aabcB
+aab aac aabCb
+aab aac aabCB
+aab aac aabCC
+aab aac aaBaC
+aab aac aaBAC
+aab aac aaBBC
+aab aac aaBcB
+aab aac aaBCB
+aab aac ababc
+aab aac ababC
+aab aac abaBc
+aab aac abaBC
+aab aac abacc
+aab aac abaCC
+aab aac abAbc
+aab aac abAbC
+aab aac abABc
+aab aac abABC
+aab aac abAcb
+aab aac abAcB
+aab aac abAcc
+aab aac abACb
+aab aac abACB
+aab aac abACC
+aab aac abbaC
+aab aac abbbc
+aab aac abbbC
+aab aac abbcb
+aab aac abbcB
+aab aac abbcc
+aab aac abbCb
+aab aac abbCB
+aab aac abbCC
+aab aac abcaB
+aab aac abcbc
+aab aac abcbC
+aab aac abcBB
+aab aac abcBc
+aab aac abcBC
+aab aac abccb
+aab aac abccB
+aab aac abCaB
+aab aac abCaC
+aab aac abCbC
+aab aac abCBB
+aab aac abCBc
+aab aac abCBC
+aab aac abCCb
+aab aac abCCB
+aab aac abCCC
+aab aac aBaBC
+aab aac aBaCC
+aab aac aBBBC
+aab aac aBBcB
+aab aac aBBCB
+aab aac aBBCC
+aab aac aBcbC
+aab aac aBcBC
+aab aac aBccB
+aab aac aBCBC
+aab aac aBCCB
+aab aac bbbbc
+aab aac bbbbC
+aab aac bbbcc
+aab aac bbbCC
+aab aac bbcbc
+aab aac bbcbC
+aab aac bbcBc
+aab aac bbcBC
+aab aac bbCbC
+aab aac bbCBC
+aab abb aaacc
+aab abb aabcc
+aab abb aaBcc
+aab abb aacac
+aab abb aacaC
+aab abb aacAc
+aab abb aacAC
+aab abb aacbc
+aab abb aacbC
+aab abb aacBc
+aab abb aacBC
+aab abb aaccc
+aab abb abacc
+aab abb abAcc
+aab abb abcac
+aab abb abcaC
+aab abb abcAc
+aab abb abcAC
+aab abb abccc
+aab abb aBacc
+aab abb aBcac
+aab abb aBcaC
+aab abb aBcAc
+aab abb aBcAC
+aab abb aBccc
+aab abb acacc
+aab abb acaCC
+aab abb acAcc
+aab abb acACC
+aab abb acbcc
+aab abb acbCC
+aab abb acBcc
+aab abb acBCC
+aab abb acccc
+aab abc aaaac
+aab abc aaaaC
+aab abc aaabc
+aab abc aaabC
+aab abc aaaBc
+aab abc aaaBC
+aab abc aaacb
+aab abc aaacB
+aab abc aaacc
+aab abc aaaCb
+aab abc aaaCB
+aab abc aaaCC
+aab abc aabac
+aab abc aabaC
+aab abc aabAc
+aab abc aabAC
+aab abc aabbc
+aab abc aabbC
+aab abc aabcb
+aab abc aabcB
+aab abc aabcc
+aab abc aabCb
+aab abc aabCB
+aab abc aabCC
+aab abc aaBac
+aab abc aaBaC
+aab abc aaBAc
+aab abc aaBAC
+aab abc aaBBc
+aab abc aaBBC
+aab abc aaBcb
+aab abc aaBcB
+aab abc aaBcc
+aab abc aaBCb
+aab abc aaBCB
+aab abc aaBCC
+aab abc aacab
+aab abc aacaB
+aab abc aacac
+aab abc aacaC
+aab abc aacAb
+aab abc aacAB
+aab abc aacAc
+aab abc aacAC
+aab abc aacbb
+aab abc aacbc
+aab abc aacbC
+aab abc aacBB
+aab abc aacBc
+aab abc aacBC
+aab abc aaccb
+aab abc aaccB
+aab abc aaccc
+aab abc aaCab
+aab abc aaCaB
+aab abc aaCac
+aab abc aaCaC
+aab abc aaCAb
+aab abc aaCAB
+aab abc aaCAc
+aab abc aaCAC
+aab abc aaCbb
+aab abc aaCbc
+aab abc aaCbC
+aab abc aaCBB
+aab abc aaCBc
+aab abc aaCBC
+aab abc aaCCb
+aab abc aaCCB
+aab abc aaCCC
+aab abc ababc
+aab abc ababC
+aab abc abaBc
+aab abc abaBC
+aab abc abacb
+aab abc abacB
+aab abc abacc
+aab abc abaCb
+aab abc abaCB
+aab abc abaCC
+aab abc abAbc
+aab abc abAbC
+aab abc abABc
+aab abc abABC
+aab abc abAcb
+aab abc abAcB
+aab abc abAcc
+aab abc abACb
+aab abc abACB
+aab abc abACC
+aab abc abbac
+aab abc abbaC
+aab abc abbAc
+aab abc abbAC
+aab abc abbbc
+aab abc abbbC
+aab abc abbcb
+aab abc abbcB
+aab abc abbcc
+aab abc abbCb
+aab abc abbCB
+aab abc abbCC
+aab abc abcaB
+aab abc abcac
+aab abc abcaC
+aab abc abcAb
+aab abc abcAB
+aab abc abcAc
+aab abc abcAC
+aab abc abcbb
+aab abc abcbc
+aab abc abcbC
+aab abc abcBB
+aab abc abcBc
+aab abc abcBC
+aab abc abccb
+aab abc abccB
+aab abc abccc
+aab abc abCaB
+aab abc abCac
+aab abc abCaC
+aab abc abCAb
+aab abc abCAB
+aab abc abCAc
+aab abc abCAC
+aab abc abCbb
+aab abc abCbc
+aab abc abCbC
+aab abc abCBB
+aab abc abCBc
+aab abc abCBC
+aab abc abCCb
+aab abc abCCB
+aab abc abCCC
+aab abc aBaBc
+aab abc aBaBC
+aab abc aBacb
+aab abc aBacB
+aab abc aBacc
+aab abc aBaCb
+aab abc aBaCB
+aab abc aBaCC
+aab abc aBBac
+aab abc aBBaC
+aab abc aBBBc
+aab abc aBBBC
+aab abc aBBcb
+aab abc aBBcB
+aab abc aBBcc
+aab abc aBBCb
+aab abc aBBCB
+aab abc aBBCC
+aab abc aBcac
+aab abc aBcaC
+aab abc aBcAb
+aab abc aBcAB
+aab abc aBcAc
+aab abc aBcAC
+aab abc aBcbb
+aab abc aBcbc
+aab abc aBcbC
+aab abc aBcBB
+aab abc aBcBc
+aab abc aBcBC
+aab abc aBccb
+aab abc aBccB
+aab abc aBccc
+aab abc aBCac
+aab abc aBCaC
+aab abc aBCAb
+aab abc aBCAB
+aab abc aBCAc
+aab abc aBCAC
+aab abc aBCbb
+aab abc aBCbc
+aab abc aBCbC
+aab abc aBCBB
+aab abc aBCBc
+aab abc aBCBC
+aab abc aBCCb
+aab abc aBCCB
+aab abc aBCCC
+aab abc acacb
+aab abc acacB
+aab abc acacc
+aab abc acaCb
+aab abc acaCB
+aab abc acaCC
+aab abc acAbb
+aab abc acAbc
+aab abc acAbC
+aab abc acABB
+aab abc acABc
+aab abc acABC
+aab abc acAcb
+aab abc acAcB
+aab abc acAcc
+aab abc acACb
+aab abc acACB
+aab abc acACC
+aab abc acbaC
+aab abc acbbb
+aab abc acbbc
+aab abc acbbC
+aab abc acbcb
+aab abc acbcB
+aab abc acbcc
+aab abc acbCb
+aab abc acbCB
+aab abc acbCC
+aab abc acBaC
+aab abc acBBB
+aab abc acBBc
+aab abc acBBC
+aab abc acBcb
+aab abc acBcB
+aab abc acBcc
+aab abc acBCb
+aab abc acBCB
+aab abc acBCC
+aab abc accaC
+aab abc accAb
+aab abc accAB
+aab abc accAc
+aab abc accAC
+aab abc accbb
+aab abc accbc
+aab abc accbC
+aab abc accBB
+aab abc accBc
+aab abc accBC
+aab abc acccb
+aab abc acccB
+aab abc acccc
+aab abc aCaCb
+aab abc aCaCB
+aab abc aCaCC
+aab abc aCbbb
+aab abc aCbbc
+aab abc aCbbC
+aab abc aCbcb
+aab abc aCbcB
+aab abc aCbcc
+aab abc aCbCb
+aab abc aCbCB
+aab abc aCbCC
+aab abc aCBBB
+aab abc aCBBc
+aab abc aCBBC
+aab abc aCBcb
+aab abc aCBcB
+aab abc aCBcc
+aab abc aCBCb
+aab abc aCBCB
+aab abc aCBCC
+aab abc aCCbb
+aab abc aCCbc
+aab abc aCCbC
+aab abc aCCBB
+aab abc aCCBc
+aab abc aCCBC
+aab abc aCCCb
+aab abc aCCCB
+aab abc aCCCC
+aab abc bbbbc
+aab abc bbbbC
+aab abc bbbcc
+aab abc bbbCC
+aab abc bbcbc
+aab abc bbcbC
+aab abc bbcBc
+aab abc bbcBC
+aab abc bbccc
+aab abc bbCbc
+aab abc bbCbC
+aab abc bbCBc
+aab abc bbCBC
+aab abc bbCCC
+aab abc bcbcc
+aab abc bcbCC
+aab abc bcBcc
+aab abc bcBCC
+aab abc bccbC
+aab abc bccBc
+aab abc bccBC
+aab abc bcccc
+aab abc bCbCC
+aab abc bCCCC
+aab abc ccccc
+aab aBB aaacc
+aab aBB aabcc
+aab aBB aaBcc
+aab aBB aacac
+aab aBB aacaC
+aab aBB aacAc
+aab aBB aacAC
+aab aBB aacbc
+aab aBB aacbC
+aab aBB aacBc
+aab aBB aacBC
+aab aBB aaccc
+aab aBB abacc
+aab aBB abAcc
+aab aBB abcac
+aab aBB abcaC
+aab aBB abcAc
+aab aBB abcAC
+aab aBB abcbc
+aab aBB abcbC
+aab aBB abcBc
+aab aBB abcBC
+aab aBB abccb
+aab aBB abccc
+aab aBB acacc
+aab aBB acaCC
+aab aBB acAcc
+aab aBB acACC
+aab aBB acbcc
+aab aBB acbCC
+aab aBB acccc
+aab aBc aaaac
+aab aBc aaaaC
+aab aBc aaabc
+aab aBc aaabC
+aab aBc aaaBc
+aab aBc aaaBC
+aab aBc aaacb
+aab aBc aaacB
+aab aBc aaacc
+aab aBc aaaCb
+aab aBc aaaCB
+aab aBc aaaCC
+aab aBc aabac
+aab aBc aabaC
+aab aBc aabAc
+aab aBc aabAC
+aab aBc aabbc
+aab aBc aabbC
+aab aBc aabcb
+aab aBc aabcB
+aab aBc aabcc
+aab aBc aabCb
+aab aBc aabCB
+aab aBc aabCC
+aab aBc aaBac
+aab aBc aaBaC
+aab aBc aaBAc
+aab aBc aaBAC
+aab aBc aaBBc
+aab aBc aaBBC
+aab aBc aaBcb
+aab aBc aaBcB
+aab aBc aaBcc
+aab aBc aaBCb
+aab aBc aaBCB
+aab aBc aaBCC
+aab aBc aacab
+aab aBc aacaB
+aab aBc aacac
+aab aBc aacaC
+aab aBc aacAb
+aab aBc aacAB
+aab aBc aacAc
+aab aBc aacAC
+aab aBc aacbb
+aab aBc aacbc
+aab aBc aacbC
+aab aBc aacBB
+aab aBc aacBc
+aab aBc aacBC
+aab aBc aaccb
+aab aBc aaccB
+aab aBc aaccc
+aab aBc aaCab
+aab aBc aaCaB
+aab aBc aaCac
+aab aBc aaCaC
+aab aBc aaCAb
+aab aBc aaCAB
+aab aBc aaCAc
+aab aBc aaCAC
+aab aBc aaCbb
+aab aBc aaCbc
+aab aBc aaCbC
+aab aBc aaCBB
+aab aBc aaCBc
+aab aBc aaCBC
+aab aBc aaCCb
+aab aBc aaCCB
+aab aBc aaCCC
+aab aBc ababc
+aab aBc ababC
+aab aBc abaBc
+aab aBc abaBC
+aab aBc abacb
+aab aBc abacB
+aab aBc abacc
+aab aBc abaCb
+aab aBc abaCB
+aab aBc abaCC
+aab aBc abAbc
+aab aBc abAbC
+aab aBc abABc
+aab aBc abABC
+aab aBc abAcb
+aab aBc abAcB
+aab aBc abAcc
+aab aBc abACb
+aab aBc abACB
+aab aBc abACC
+aab aBc abbac
+aab aBc abbaC
+aab aBc abbAc
+aab aBc abbAC
+aab aBc abbbc
+aab aBc abbbC
+aab aBc abbcb
+aab aBc abbcB
+aab aBc abbcc
+aab aBc abbCb
+aab aBc abbCB
+aab aBc abbCC
+aab aBc abcaB
+aab aBc abcac
+aab aBc abcaC
+aab aBc abcAb
+aab aBc abcAB
+aab aBc abcAc
+aab aBc abcAC
+aab aBc abcbb
+aab aBc abcbc
+aab aBc abcbC
+aab aBc abcBB
+aab aBc abcBc
+aab aBc abcBC
+aab aBc abccb
+aab aBc abccB
+aab aBc abccc
+aab aBc abCaB
+aab aBc abCac
+aab aBc abCaC
+aab aBc abCAb
+aab aBc abCAB
+aab aBc abCAc
+aab aBc abCAC
+aab aBc abCbb
+aab aBc abCbc
+aab aBc abCbC
+aab aBc abCBB
+aab aBc abCBc
+aab aBc abCBC
+aab aBc abCCb
+aab aBc abCCB
+aab aBc abCCC
+aab aBc aBaBc
+aab aBc aBaBC
+aab aBc aBacb
+aab aBc aBacB
+aab aBc aBacc
+aab aBc aBaCb
+aab aBc aBaCB
+aab aBc aBaCC
+aab aBc aBBac
+aab aBc aBBaC
+aab aBc aBBBc
+aab aBc aBBBC
+aab aBc aBBcb
+aab aBc aBBcB
+aab aBc aBBcc
+aab aBc aBBCb
+aab aBc aBBCB
+aab aBc aBBCC
+aab aBc aBcac
+aab aBc aBcaC
+aab aBc aBcAb
+aab aBc aBcAB
+aab aBc aBcAc
+aab aBc aBcAC
+aab aBc aBcbb
+aab aBc aBcbc
+aab aBc aBcbC
+aab aBc aBcBB
+aab aBc aBcBc
+aab aBc aBcBC
+aab aBc aBccb
+aab aBc aBccB
+aab aBc aBccc
+aab aBc aBCac
+aab aBc aBCaC
+aab aBc aBCAb
+aab aBc aBCAB
+aab aBc aBCAc
+aab aBc aBCAC
+aab aBc aBCbb
+aab aBc aBCbc
+aab aBc aBCbC
+aab aBc aBCBB
+aab aBc aBCBc
+aab aBc aBCBC
+aab aBc aBCCb
+aab aBc aBCCB
+aab aBc aBCCC
+aab aBc acacb
+aab aBc acacB
+aab aBc acacc
+aab aBc acaCb
+aab aBc acaCB
+aab aBc acaCC
+aab aBc acAbb
+aab aBc acAbc
+aab aBc acAbC
+aab aBc acABB
+aab aBc acABc
+aab aBc acABC
+aab aBc acAcb
+aab aBc acAcB
+aab aBc acAcc
+aab aBc acACb
+aab aBc acACB
+aab aBc acACC
+aab aBc acbaC
+aab aBc acbbb
+aab aBc acbbc
+aab aBc acbbC
+aab aBc acbcb
+aab aBc acbcB
+aab aBc acbcc
+aab aBc acbCb
+aab aBc acbCB
+aab aBc acbCC
+aab aBc acBaC
+aab aBc acBBB
+aab aBc acBBc
+aab aBc acBBC
+aab aBc acBcb
+aab aBc acBcB
+aab aBc acBcc
+aab aBc acBCb
+aab aBc acBCB
+aab aBc acBCC
+aab aBc accaC
+aab aBc accAb
+aab aBc accAB
+aab aBc accAc
+aab aBc accAC
+aab aBc accbb
+aab aBc accbc
+aab aBc accbC
+aab aBc accBB
+aab aBc accBc
+aab aBc accBC
+aab aBc acccb
+aab aBc acccB
+aab aBc acccc
+aab aBc aCaCb
+aab aBc aCaCB
+aab aBc aCaCC
+aab aBc aCbbb
+aab aBc aCbbc
+aab aBc aCbbC
+aab aBc aCbcb
+aab aBc aCbcB
+aab aBc aCbcc
+aab aBc aCbCb
+aab aBc aCbCB
+aab aBc aCbCC
+aab aBc aCBBB
+aab aBc aCBBc
+aab aBc aCBBC
+aab aBc aCBcb
+aab aBc aCBcB
+aab aBc aCBcc
+aab aBc aCBCb
+aab aBc aCBCB
+aab aBc aCBCC
+aab aBc aCCbb
+aab aBc aCCbc
+aab aBc aCCbC
+aab aBc aCCBB
+aab aBc aCCBc
+aab aBc aCCBC
+aab aBc aCCCb
+aab aBc aCCCB
+aab aBc aCCCC
+aab aBc bbbbc
+aab aBc bbbbC
+aab aBc bbbcc
+aab aBc bbbCC
+aab aBc bbcbc
+aab aBc bbcbC
+aab aBc bbcBc
+aab aBc bbcBC
+aab aBc bbccc
+aab aBc bbCbc
+aab aBc bbCbC
+aab aBc bbCBc
+aab aBc bbCBC
+aab aBc bbCCC
+aab aBc bcbcc
+aab aBc bcbCC
+aab aBc bcBcc
+aab aBc bcBCC
+aab aBc bccbC
+aab aBc bccBc
+aab aBc bccBC
+aab aBc bcccc
+aab aBc bCbCC
+aab aBc bCCCC
+aab aBc ccccc
+aab acc aaaab
+aab acc aaaaB
+aab acc aaabb
+aab acc aaabc
+aab acc aaabC
+aab acc aaaBB
+aab acc aaaBc
+aab acc aaaBC
+aab acc aabab
+aab acc aabaB
+aab acc aabac
+aab acc aabaC
+aab acc aabAb
+aab acc aabAB
+aab acc aabAc
+aab acc aabAC
+aab acc aabbb
+aab acc aabbc
+aab acc aabbC
+aab acc aabcb
+aab acc aabcB
+aab acc aabcc
+aab acc aabCb
+aab acc aabCB
+aab acc aabCC
+aab acc aaBaB
+aab acc aaBac
+aab acc aaBaC
+aab acc aaBAB
+aab acc aaBAc
+aab acc aaBAC
+aab acc aaBBB
+aab acc aaBBc
+aab acc aaBBC
+aab acc aaBcB
+aab acc aaBcc
+aab acc aaBCB
+aab acc aaBCC
+aab acc aacbc
+aab acc aacbC
+aab acc aacBc
+aab acc aacBC
+aab acc aaCbC
+aab acc aaCBC
+aab acc ababb
+aab acc ababc
+aab acc ababC
+aab acc abaBB
+aab acc abaBc
+aab acc abaBC
+aab acc abacc
+aab acc abaCC
+aab acc abAbb
+aab acc abAbc
+aab acc abAbC
+aab acc abABB
+aab acc abABc
+aab acc abABC
+aab acc abAcb
+aab acc abAcB
+aab acc abAcc
+aab acc abACb
+aab acc abACB
+aab acc abACC
+aab acc abbaB
+aab acc abbac
+aab acc abbaC
+aab acc abbAc
+aab acc abbAC
+aab acc abbbb
+aab acc abbbc
+aab acc abbbC
+aab acc abbcb
+aab acc abbcB
+aab acc abbcc
+aab acc abbCb
+aab acc abbCB
+aab acc abbCC
+aab acc abcaB
+aab acc abcac
+aab acc abcaC
+aab acc abcAc
+aab acc abcAC
+aab acc abcbc
+aab acc abcbC
+aab acc abcBB
+aab acc abcBc
+aab acc abcBC
+aab acc abccb
+aab acc abccB
+aab acc abccc
+aab acc abCaB
+aab acc abCac
+aab acc abCaC
+aab acc abCAc
+aab acc abCAC
+aab acc abCbc
+aab acc abCbC
+aab acc abCBB
+aab acc abCBc
+aab acc abCBC
+aab acc abCCb
+aab acc abCCB
+aab acc abCCC
+aab acc aBaBB
+aab acc aBaBc
+aab acc aBaBC
+aab acc aBacc
+aab acc aBaCC
+aab acc aBBac
+aab acc aBBaC
+aab acc aBBBB
+aab acc aBBBc
+aab acc aBBBC
+aab acc aBBcB
+aab acc aBBcc
+aab acc aBBCB
+aab acc aBBCC
+aab acc aBcac
+aab acc aBcaC
+aab acc aBcAc
+aab acc aBcAC
+aab acc aBcbc
+aab acc aBcbC
+aab acc aBcBc
+aab acc aBcBC
+aab acc aBccB
+aab acc aBccc
+aab acc aBCac
+aab acc aBCaC
+aab acc aBCAc
+aab acc aBCAC
+aab acc aBCbc
+aab acc aBCbC
+aab acc aBCBc
+aab acc aBCBC
+aab acc aBCCB
+aab acc aBCCC
+aab acc acbbc
+aab acc acbbC
+aab acc acbcc
+aab acc acbCC
+aab acc acBBc
+aab acc acBBC
+aab acc acBcc
+aab acc acBCC
+aab acc accbC
+aab acc accBC
+aab acc aCbbC
+aab acc aCbCC
+aab acc aCBBC
+aab acc aCBCC
+aab acc bbbbb
+aab acc bbbbc
+aab acc bbbbC
+aab acc bbbcc
+aab acc bbbCC
+aab acc bbcbc
+aab acc bbcbC
+aab acc bbcBc
+aab acc bbcBC
+aab acc bbccc
+aab acc bbCbC
+aab acc bbCBC
+aab acc bbCCC
+aab acc bcbcc
+aab acc bcbCC
+aab acc bcBcc
+aab acc bcBCC
+aab acc bccbC
+aab acc bcccc
+aab acc bCbCC
+aab acc bCCCC
+aab bcc aaaaa
+aab bcc aaaab
+aab bcc aaaaB
+aab bcc aaaac
+aab bcc aaaaC
+aab bcc aaabb
+aab bcc aaabc
+aab bcc aaabC
+aab bcc aaaBB
+aab bcc aaaBc
+aab bcc aaaBC
+aab bcc aaacc
+aab bcc aaaCC
+aab bcc aabab
+aab bcc aabaB
+aab bcc aabac
+aab bcc aabaC
+aab bcc aabAb
+aab bcc aabAB
+aab bcc aabAc
+aab bcc aabAC
+aab bcc aabbb
+aab bcc aabbc
+aab bcc aabbC
+aab bcc aabcb
+aab bcc aabcB
+aab bcc aabcc
+aab bcc aabCb
+aab bcc aabCB
+aab bcc aabCC
+aab bcc aaBaB
+aab bcc aaBac
+aab bcc aaBaC
+aab bcc aaBAB
+aab bcc aaBAc
+aab bcc aaBAC
+aab bcc aaBBB
+aab bcc aaBBc
+aab bcc aaBBC
+aab bcc aaBcB
+aab bcc aaBcc
+aab bcc aaBCB
+aab bcc aacac
+aab bcc aacaC
+aab bcc aacAc
+aab bcc aacAC
+aab bcc aacbc
+aab bcc aacbC
+aab bcc aacBc
+aab bcc aacBC
+aab bcc aaCaC
+aab bcc aaCAC
+aab bcc aaCbC
+aab bcc aaCBC
+aab bcc ababb
+aab bcc ababc
+aab bcc ababC
+aab bcc abaBB
+aab bcc abaBc
+aab bcc abaBC
+aab bcc abAbb
+aab bcc abAbc
+aab bcc abAbC
+aab bcc abABB
+aab bcc abABc
+aab bcc abABC
+aab bcc abAcb
+aab bcc abAcB
+aab bcc abACb
+aab bcc abACB
+aab bcc abbaB
+aab bcc abbac
+aab bcc abbaC
+aab bcc abbAc
+aab bcc abbAC
+aab bcc abbbb
+aab bcc abbbc
+aab bcc abbbC
+aab bcc abbcb
+aab bcc abbcB
+aab bcc abbCb
+aab bcc abbCB
+aab bcc abcaB
+aab bcc abcac
+aab bcc abcaC
+aab bcc abcAC
+aab bcc abcBB
+aab bcc abCaB
+aab bcc abCac
+aab bcc abCaC
+aab bcc abCAc
+aab bcc abCAC
+aab bcc abCbC
+aab bcc aBaBB
+aab bcc aBaBc
+aab bcc aBBac
+aab bcc aBBaC
+aab bcc aBBBB
+aab bcc aBBBc
+aab bcc aBBcB
+aab bcc aBcac
+aab bcc aBcaC
+aab bcc aBcAC
+aab bcc bbbbb
+abc abC aaaaa
+abc abC aaaab
+abc abC aaaaB
+abc abC aaaac
+abc abC aaabb
+abc abC aaabc
+abc abC aaaBB
+abc abC aaaBc
+abc abC aaacb
+abc abC aaacB
+abc abC aaacc
+abc abC aabab
+abc abC aabaB
+abc abC aabac
+abc abC aabAb
+abc abC aabAB
+abc abC aabAc
+abc abC aabbc
+abc abC aabcb
+abc abC aabcB
+abc abC aabcc
+abc abC aaBab
+abc abC aaBaB
+abc abC aaBac
+abc abC aaBAb
+abc abC aaBAB
+abc abC aaBAc
+abc abC aaBBc
+abc abC aaBcb
+abc abC aaBcB
+abc abC aaBcc
+abc abC aacab
+abc abC aacaB
+abc abC aacac
+abc abC aacaC
+abc abC aacAb
+abc abC aacAB
+abc abC aacAc
+abc abC aacAC
+abc abC aacbb
+abc abC aacbc
+abc abC aacbC
+abc abC aacBc
+abc abC aacBC
+abc abC aaccb
+abc abC aaccB
+abc abC aaccc
+abc abC ababc
+abc abC abaBc
+abc abC abacb
+abc abC abacB
+abc abC abacc
+abc abC abAbc
+abc abC abABc
+abc abC abAcB
+abc abC abAcc
+abc abC abcac
+abc abC abcaC
+abc abC abcAc
+abc abC abcAC
+abc abC abccc
+abc abC aBaBc
+abc abC aBacb
+abc abC aBacc
+abc abC aBcac
+abc abC aBcaC
+abc abC aBcAb
+abc abC aBcAc
+abc abC aBcAC
+abc abC aBcbc
+abc abC aBcbC
+abc abC aBcBc
+abc abC aBcBC
+abc abC aBccb
+abc abC aBccc
+abc abC acacb
+abc abC acacc
+abc abC acaCb
+abc abC acaCC
+abc abC acABc
+abc abC acABC
+abc abC acAcc
+abc abC acACC
+abc abC acbcc
+abc abC acbCC
+abc abC acBcc
+abc abC acBCC
+abc abC accAc
+abc abC accAC
+abc abC accbc
+abc abC accbC
+abc abC acccb
+abc abC acccc
+abc abC ccccc
+abc aBC aaaaa
+abc aBC aaaab
+abc aBC aaabb
+abc aBC aaabc
+abc aBC aaabC
+abc aBC aaacb
+abc aBC aaacB
+abc aBC aabab
+abc aBC aabaB
+abc aBC aabac
+abc aBC aabaC
+abc aBC aabAb
+abc aBC aabAB
+abc aBC aabAc
+abc aBC aabAC
+abc aBC aabbb
+abc aBC aabbc
+abc aBC aabbC
+abc aBC aabcb
+abc aBC aabcB
+abc aBC aabCb
+abc aBC aabCB
+abc aBC aacab
+abc aBC aacaB
+abc aBC aacAb
+abc aBC aacAB
+abc aBC aacbb
+abc aBC aacBB
+abc aBC ababb
+abc aBC ababc
+abc aBC ababC
+abc aBC abaBB
+abc aBC abaBc
+abc aBC abaBC
+abc aBC abacb
+abc aBC abacB
+abc aBC abacc
+abc aBC abaCb
+abc aBC abaCB
+abc aBC abaCC
+abc aBC abAbb
+abc aBC abAbc
+abc aBC abAbC
+abc aBC abABB
+abc aBC abABc
+abc aBC abABC
+abc aBC abAcc
+abc aBC abACC
+abc aBC abbAb
+abc aBC abbAB
+abc aBC abbbb
+abc aBC abbbc
+abc aBC abbbC
+abc aBC abbcb
+abc aBC abbcB
+abc aBC abbcc
+abc aBC abbCb
+abc aBC abbCB
+abc aBC abbCC
+abc aBC abcAb
+abc aBC abcAB
+abc aBC abcbb
+abc aBC abcbc
+abc aBC abcbC
+abc aBC abcBB
+abc aBC abcBc
+abc aBC abcBC
+abc aBC abccb
+abc aBC abccB
+abc aBC abCAb
+abc aBC abCAB
+abc aBC abCbb
+abc aBC abCbC
+abc aBC abCBB
+abc aBC abCBc
+abc aBC abCCb
+abc aBC abCCB
+abc aBC acAbb
+abc aBC acABB
+abc aBC acbbb
+abc aBC acbcb
+abc aBC acbcB
+abc aBC acbCb
+abc aBC acbCB
+abc aBC acBBB
+abc aBC acBcB
+abc aBC acBCb
+abc aBC accbb
+abc aBC accBB
+abc aBC bbbbb
+abc aBC bbbbc
+abc aBC bbbbC
+abc aBC bbbcc
+abc aBC bbbCC
+abc aBC bbcbc
+abc aBC bbcbC
+abc aBC bbcBc
+abc aBC bbcBC
+abc aBC bbCbC
+abc aBC bbCBC
+abc acb aaaaa
+abc acb aaaab
+abc acb aaaaB
+abc acb aaabb
+abc acb aaabc
+abc acb aaabC
+abc acb aaaBB
+abc acb aaaBC
+abc acb aabab
+abc acb aabaB
+abc acb aabac
+abc acb aabaC
+abc acb aabAb
+abc acb aabAB
+abc acb aabAc
+abc acb aabAC
+abc acb aabbc
+abc acb aabbC
+abc acb aabcb
+abc acb aabcB
+abc acb aabCb
+abc acb aabCB
+abc acb aabCC
+abc acb aaBaB
+abc acb aaBaC
+abc acb aaBAB
+abc acb aaBAC
+abc acb aaBcB
+abc acb aaBCB
+abc acb ababc
+abc acb ababC
+abc acb abaBc
+abc acb abaBC
+abc acb abAbc
+abc acb abAbC
+abc acb abABc
+abc acb abAcB
+abc acb abACB
+abc acb abCaC
+aaa aaab abcc
+aaa aaab aBcc
+aaa aaab acbc
+aaa aaab acbC
+aaa aaab acBc
+aaa aaab acBC
+aaa aaab bbcc
+aaa aaab bcbc
+aaa aaab bcbC
+aaa aaab bcBc
+aaa aaab bcBC
+aaa aaab bccc
+aaa aabb aacc
+aaa aabb abcc
+aaa aabb aBcc
+aaa aabb acac
+aaa aabb acaC
+aaa aabb acAc
+aaa aabb acAC
+aaa aabb acbc
+aaa aabb acbC
+aaa aabb acBc
+aaa aabb acBC
+aaa aabb accc
+aaa aabb bbcc
+aaa aabb bcbc
+aaa aabb bcbC
+aaa aabb bcBc
+aaa aabb bcBC
+aaa aabb bccc
+aaa aabc aabC
+aaa aabc aaBC
+aaa aabc aacb
+aaa aabc aacB
+aaa aabc aaCB
+aaa aabc abac
+aaa aabc abaC
+aaa aabc abAc
+aaa aabc abAC
+aaa aabc abbc
+aaa aabc abbC
+aaa aabc abcb
+aaa aabc abcB
+aaa aabc abCb
+aaa aabc abCB
+aaa aabc abCC
+aaa aabc aBaC
+aaa aabc aBBC
+aaa aabc aBcb
+aaa aabc aBcB
+aaa aabc aBCb
+aaa aabc aBCB
+aaa aabc acAb
+aaa aabc acAB
+aaa aabc acbb
+aaa aabc acBB
+aaa aabc accB
+aaa aabc aCBB
+aaa aabc bbbc
+aaa aabc bbbC
+aaa aabc bbcc
+aaa aabc bbCC
+aaa aabc bcbc
+aaa aabc bcbC
+aaa aabc bcBC
+aaa aabc bCbC
+aaa abab abcc
+aaa abab aBcc
+aaa abab acac
+aaa abab acaC
+aaa abab acAc
+aaa abab acAC
+aaa abab acbc
+aaa abab acbC
+aaa abab acBc
+aaa abab acBC
+aaa abab accc
+aaa abab bbcc
+aaa abab bcbc
+aaa abab bcbC
+aaa abab bcBc
+aaa abab bcBC
+aaa abab bccc
+aaa abaB abcc
+aaa abaB acaC
+aaa abaB acAc
+aaa abaB acAC
+aaa abaB acbc
+aaa abaB acbC
+aaa abaB accc
+aaa abaB bbcc
+aaa abaB bcbc
+aaa abaB bcbC
+aaa abaB bcBc
+aaa abaB bcBC
+aaa abaB bccc
+aaa abac abaC
+aaa abac abAc
+aaa abac abAC
+aaa abac abbc
+aaa abac abbC
+aaa abac abcb
+aaa abac abcB
+aaa abac abCb
+aaa abac abCB
+aaa abac abCC
+aaa abac aBaC
+aaa abac aBBC
+aaa abac aBcB
+aaa abac aBCB
+aaa abac bbbc
+aaa abac bbbC
+aaa abac bbcc
+aaa abac bbCC
+aaa abac bcbc
+aaa abac bcbC
+aaa abac bcBC
+aaa abac bCbC
+aaa abAb abcc
+aaa abAb acAc
+aaa abAb acAC
+aaa abAb acbc
+aaa abAb acbC
+aaa abAb accc
+aaa abAb bbcc
+aaa abAb bcbc
+aaa abAb bcbC
+aaa abAb bcBc
+aaa abAb bcBC
+aaa abAb bccc
+aaa abAB abcc
+aaa abAB acAC
+aaa abAB acbc
+aaa abAB acbC
+aaa abAB accc
+aaa abAB bbcc
+aaa abAB bcbc
+aaa abAB bcbC
+aaa abAB bcBc
+aaa abAB bcBC
+aaa abAB bccc
+aaa abAc abAC
+aaa abAc abbc
+aaa abAc abbC
+aaa abAc abcb
+aaa abAc abcB
+aaa abAc abCb
+aaa abAc abCB
+aaa abAc acAb
+aaa abAc acAB
+aaa abAc acbb
+aaa abAc acBB
+aaa abAc bbbc
+aaa abAc bbbC
+aaa abAc bbcc
+aaa abAc bbCC
+aaa abAc bcbc
+aaa abAc bcbC
+aaa abAc bcBC
+aaa abAc bCbC
+aaa abbb abcc
+aaa abbb aBcc
+aaa abbb acbc
+aaa abbb acbC
+aaa abbb acBc
+aaa abbb acBC
+aaa abbb accc
+aaa abbb bbcc
+aaa abbb bcbc
+aaa abbb bcbC
+aaa abbb bcBc
+aaa abbb bcBC
+aaa abbb bccc
+aaa abbc abbC
+aaa abbc abcb
+aaa abbc abcB
+aaa abbc abcc
+aaa abbc abCb
+aaa abbc abCB
+aaa abbc abCC
+aaa abbc aBBc
+aaa abbc aBBC
+aaa abbc aBcb
+aaa abbc aBcB
+aaa abbc aBCb
+aaa abbc aBCB
+aaa abbc aBCC
+aaa abbc acbb
+aaa abbc acbc
+aaa abbc acbC
+aaa abbc acBB
+aaa abbc acBc
+aaa abbc acBC
+aaa abbc accb
+aaa abbc accB
+aaa abbc aCbb
+aaa abbc aCbc
+aaa abbc aCbC
+aaa abbc aCBB
+aaa abbc aCBc
+aaa abbc aCBC
+aaa abbc aCCB
+aaa abbc bbbc
+aaa abbc bbbC
+aaa abbc bbcc
+aaa abbc bbCC
+aaa abbc bcbc
+aaa abbc bcbC
+aaa abbc bcBc
+aaa abbc bcBC
+aaa abbc bccc
+aaa abbc bCbC
+aaa abbc bCCC
+aaa abbc cccc
+aaa abcb abcB
+aaa abcb abCb
+aaa abcb abCB
+aaa abcb aBcB
+aaa abcb aBCB
+aaa abcb acbc
+aaa abcb acbC
+aaa abcb acBc
+aaa abcb acBC
+aaa abcb aCBC
+aaa abcb bbbc
+aaa abcb bbbC
+aaa abcb bbcc
+aaa abcb bbCC
+aaa abcb bcbc
+aaa abcb bcbC
+aaa abcb bcBc
+aaa abcb bcBC
+aaa abcb bccc
+aaa abcb bCbC
+aaa abcb bCCC
+aaa abcb cccc
+aaa abcB abCB
+aaa abcB aBcb
+aaa abcB aBCb
+aaa abcB acbC
+aaa abcB acBC
+aaa abcB bbbc
+aaa abcB bbcc
+aaa abcB bcbc
+aaa abcB bcbC
+aaa abcB bcBc
+aaa abcB bcBC
+aaa abcB bccc
+aaa abcB cccc
+aab aaaa abcc
+aab aaaa aBcc
+aab aaaa acbc
+aab aaaa acbC
+aab aaaa acBc
+aab aaaa acBC
+aab aaaa bbcc
+aab aaaa bcbc
+aab aaaa bcbC
+aab aaaa bcBc
+aab aaaa bcBC
+aab aaaa bccc
+aab aaab aacc
+aab aaab abcc
+aab aaab aBcc
+aab aaab acac
+aab aaab acaC
+aab aaab acAc
+aab aaab acAC
+aab aaab acbc
+aab aaab acbC
+aab aaab acBc
+aab aaab acBC
+aab aaab accc
+aab aaab bbcc
+aab aaab bcbc
+aab aaab bcbC
+aab aaab bcBc
+aab aaab bcBC
+aab aaab bccc
+aab aaaB aacc
+aab aaaB abcc
+aab aaaB aBcc
+aab aaaB acac
+aab aaaB acaC
+aab aaaB acAc
+aab aaaB acAC
+aab aaaB acbc
+aab aaaB acbC
+aab aaaB acBc
+aab aaaB acBC
+aab aaaB accc
+aab aaaB bbcc
+aab aaaB bcbc
+aab aaaB bcbC
+aab aaaB bcBc
+aab aaaB bcBC
+aab aaaB bccc
+aab aaac aabc
+aab aaac aabC
+aab aaac aaBc
+aab aaac aaBC
+aab aaac abac
+aab aaac abaC
+aab aaac abAc
+aab aaac abAC
+aab aaac abbc
+aab aaac abbC
+aab aaac abcb
+aab aaac abcB
+aab aaac abcc
+aab aaac abCb
+aab aaac abCB
+aab aaac abCC
+aab aaac aBac
+aab aaac aBaC
+aab aaac aBBc
+aab aaac aBBC
+aab aaac aBcB
+aab aaac aBcc
+aab aaac aBCB
+aab aaac aBCC
+aab aaac acbc
+aab aaac acbC
+aab aaac acBc
+aab aaac acBC
+aab aaac aCbC
+aab aaac aCBC
+aab aaac bbbc
+aab aaac bbbC
+aab aaac bbcc
+aab aaac bbCC
+aab aaac bcbc
+aab aaac bcbC
+aab aaac bcBc
+aab aaac bcBC
+aab aaac bccc
+aab aaac bCbC
+aab aaac bCCC
+aab aabb aacc
+aab aabb abcc
+aab aabb aBcc
+aab aabb acac
+aab aabb acaC
+aab aabb acAc
+aab aabb acAC
+aab aabb acbc
+aab aabb acbC
+aab aabb acBc
+aab aabb acBC
+aab aabb accc
+aab aabb bbcc
+aab aabb bcbc
+aab aabb bcbC
+aab aabb bcBc
+aab aabb bcBC
+aab aabb bccc
+aab aabc aabC
+aab aabc aaBc
+aab aabc aaBC
+aab aabc aacb
+aab aabc aacB
+aab aabc aacc
+aab aabc aaCb
+aab aabc aaCB
+aab aabc aaCC
+aab aabc abac
+aab aabc abaC
+aab aabc abAc
+aab aabc abAC
+aab aabc abbc
+aab aabc abbC
+aab aabc abcb
+aab aabc abcB
+aab aabc abcc
+aab aabc abCb
+aab aabc abCB
+aab aabc abCC
+aab aabc aBac
+aab aabc aBaC
+aab aabc aBBc
+aab aabc aBBC
+aab aabc aBcb
+aab aabc aBcB
+aab aabc aBcc
+aab aabc aBCb
+aab aabc aBCB
+aab aabc aBCC
+aab aabc acac
+aab aabc acaC
+aab aabc acAb
+aab aabc acAB
+aab aabc acAc
+aab aabc acAC
+aab aabc acbb
+aab aabc acbc
+aab aabc acbC
+aab aabc acBB
+aab aabc acBc
+aab aabc acBC
+aab aabc accb
+aab aabc accB
+aab aabc accc
+aab aabc aCaC
+aab aabc aCbb
+aab aabc aCbc
+aab aabc aCbC
+aab aabc aCBB
+aab aabc aCBc
+aab aabc aCBC
+aab aabc aCCb
+aab aabc aCCB
+aab aabc aCCC
+aab aabc bbbc
+aab aabc bbbC
+aab aabc bbcc
+aab aabc bbCC
+aab aabc bcbc
+aab aabc bcbC
+aab aabc bcBc
+aab aabc bcBC
+aab aabc bccc
+aab aabc bCbC
+aab aabc bCCC
+aab aabc cccc
+aab aaBB aacc
+aab aaBB abcc
+aab aaBB aBcc
+aab aaBB acac
+aab aaBB acaC
+aab aaBB acAc
+aab aaBB acAC
+aab aaBB acbc
+aab aaBB acbC
+aab aaBB acBc
+aab aaBB acBC
+aab aaBB accc
+aab aaBB bbcc
+aab aaBB bcbc
+aab aaBB bcbC
+aab aaBB bcBc
+aab aaBB bcBC
+aab aaBB bccc
+aab aaBc aaBC
+aab aaBc aacB
+aab aaBc aacc
+aab aaBc aaCB
+aab aaBc aaCC
+aab aaBc abac
+aab aaBc abaC
+aab aaBc abAc
+aab aaBc abAC
+aab aaBc abbc
+aab aaBc abbC
+aab aaBc abcb
+aab aaBc abcB
+aab aaBc abcc
+aab aaBc abCb
+aab aaBc abCB
+aab aaBc abCC
+aab aaBc aBac
+aab aaBc aBaC
+aab aaBc aBBc
+aab aaBc aBBC
+aab aaBc aBcb
+aab aaBc aBcB
+aab aaBc aBcc
+aab aaBc aBCb
+aab aaBc aBCB
+aab aaBc aBCC
+aab aaBc acac
+aab aaBc acaC
+aab aaBc acAb
+aab aaBc acAB
+aab aaBc acAc
+aab aaBc acAC
+aab aaBc acbb
+aab aaBc acbc
+aab aaBc acbC
+aab aaBc acBB
+aab aaBc acBc
+aab aaBc acBC
+aab aaBc accb
+aab aaBc accB
+aab aaBc accc
+aab aaBc aCaC
+aab aaBc aCbb
+aab aaBc aCbc
+aab aaBc aCbC
+aab aaBc aCBB
+aab aaBc aCBc
+aab aaBc aCBC
+aab aaBc aCCb
+aab aaBc aCCB
+aab aaBc aCCC
+aab aaBc bbbc
+aab aaBc bbbC
+aab aaBc bbcc
+aab aaBc bbCC
+aab aaBc bcbc
+aab aaBc bcbC
+aab aaBc bcBc
+aab aaBc bcBC
+aab aaBc bccc
+aab aaBc bCbC
+aab aaBc bCCC
+aab aaBc cccc
+aab aacc abab
+aab aacc abaB
+aab aacc abac
+aab aacc abaC
+aab aacc abAb
+aab aacc abAB
+aab aacc abAc
+aab aacc abAC
+aab aacc abbb
+aab aacc abbc
+aab aacc abbC
+aab aacc abcb
+aab aacc abcB
+aab aacc abcc
+aab aacc abCb
+aab aacc abCB
+aab aacc abCC
+aab aacc aBaB
+aab aacc aBac
+aab aacc aBaC
+aab aacc aBBB
+aab aacc aBBc
+aab aacc aBBC
+aab aacc aBcB
+aab aacc aBcc
+aab aacc aBCB
+aab aacc aBCC
+aab aacc acbc
+aab aacc acbC
+aab aacc acBc
+aab aacc acBC
+aab aacc aCbC
+aab aacc aCBC
+aab aacc bbbb
+aab aacc bbbc
+aab aacc bbbC
+aab aacc bbcc
+aab aacc bbCC
+aab aacc bcbc
+aab aacc bcbC
+aab aacc bcBc
+aab aacc bcBC
+aab aacc bccc
+aab aacc bCbC
+aab aacc bCCC
+aab abab abcc
+aab abab aBcc
+aab abab acac
+aab abab acaC
+aab abab acAc
+aab abab acAC
+aab abab acbc
+aab abab acbC
+aab abab acBc
+aab abab acBC
+aab abab accc
+aab abab bbcc
+aab abab bcbc
+aab abab bcbC
+aab abab bcBc
+aab abab bcBC
+aab abab bccc
+aab abaB abcc
+aab abaB aBcc
+aab abaB acac
+aab abaB acaC
+aab abaB acAc
+aab abaB acAC
+aab abaB acbc
+aab abaB acbC
+aab abaB acBc
+aab abaB acBC
+aab abaB accc
+aab abaB bbcc
+aab abaB bcbc
+aab abaB bcbC
+aab abaB bcBc
+aab abaB bcBC
+aab abaB bccc
+aab abac abaC
+aab abac abAc
+aab abac abAC
+aab abac abbc
+aab abac abbC
+aab abac abcb
+aab abac abcB
+aab abac abcc
+aab abac abCb
+aab abac abCB
+aab abac abCC
+aab abac aBac
+aab abac aBaC
+aab abac aBBc
+aab abac aBBC
+aab abac aBcB
+aab abac aBcc
+aab abac aBCB
+aab abac aBCC
+aab abac acac
+aab abac acaC
+aab abac acAc
+aab abac acAC
+aab abac acbc
+aab abac acbC
+aab abac acBc
+aab abac acBC
+aab abac accc
+aab abac aCaC
+aab abac aCbC
+aab abac aCBC
+aab abac aCCC
+aab abac bbbc
+aab abac bbbC
+aab abac bbcc
+aab abac bbCC
+aab abac bcbc
+aab abac bcbC
+aab abac bcBc
+aab abac bcBC
+aab abac bccc
+aab abac bCbC
+aab abac bCCC
+aab abac cccc
+aab abAb abcc
+aab abAb aBcc
+aab abAb acac
+aab abAb acaC
+aab abAb acAc
+aab abAb acAC
+aab abAb acbc
+aab abAb acbC
+aab abAb acBc
+aab abAb acBC
+aab abAb accc
+aab abAb bbcc
+aab abAb bcbc
+aab abAb bcbC
+aab abAb bcBc
+aab abAb bcBC
+aab abAb bccc
+aab abAB abcc
+aab abAB aBcc
+aab abAB acac
+aab abAB acaC
+aab abAB acAc
+aab abAB acAC
+aab abAB acbc
+aab abAB acbC
+aab abAB acBc
+aab abAB acBC
+aab abAB accc
+aab abAB bbcc
+aab abAB bcbc
+aab abAB bcbC
+aab abAB bcBc
+aab abAB bcBC
+aab abAB bccc
+aab abAc abAC
+aab abAc abbc
+aab abAc abbC
+aab abAc abcb
+aab abAc abcB
+aab abAc abcc
+aab abAc abCb
+aab abAc abCB
+aab abAc abCC
+aab abAc aBac
+aab abAc aBaC
+aab abAc aBBc
+aab abAc aBBC
+aab abAc aBcb
+aab abAc aBcB
+aab abAc aBcc
+aab abAc aBCb
+aab abAc aBCB
+aab abAc aBCC
+aab abAc acac
+aab abAc acaC
+aab abAc acAb
+aab abAc acAB
+aab abAc acAc
+aab abAc acAC
+aab abAc acbb
+aab abAc acbc
+aab abAc acbC
+aab abAc acBB
+aab abAc acBc
+aab abAc acBC
+aab abAc accb
+aab abAc accB
+aab abAc accc
+aab abAc aCaC
+aab abAc aCbb
+aab abAc aCbc
+aab abAc aCbC
+aab abAc aCBB
+aab abAc aCBc
+aab abAc aCBC
+aab abAc aCCb
+aab abAc aCCB
+aab abAc aCCC
+aab abAc bbbc
+aab abAc bbbC
+aab abAc bbcc
+aab abAc bbCC
+aab abAc bcbc
+aab abAc bcbC
+aab abAc bcBc
+aab abAc bcBC
+aab abAc bccc
+aab abAc bCbC
+aab abAc bCCC
+aab abAc cccc
+aab abbb abcc
+aab abbb aBcc
+aab abbb acac
+aab abbb acaC
+aab abbb acAc
+aab abbb acAC
+aab abbb acbc
+aab abbb acbC
+aab abbb acBc
+aab abbb acBC
+aab abbb accc
+aab abbb bbcc
+aab abbb bcbc
+aab abbb bcbC
+aab abbb bcBc
+aab abbb bcBC
+aab abbb bccc
+aab abbc abbC
+aab abbc abcb
+aab abbc abcB
+aab abbc abcc
+aab abbc abCb
+aab abbc abCB
+aab abbc abCC
+aab abbc aBac
+aab abbc aBaC
+aab abbc aBBc
+aab abbc aBBC
+aab abbc aBcb
+aab abbc aBcB
+aab abbc aBcc
+aab abbc aBCb
+aab abbc aBCB
+aab abbc aBCC
+aab abbc acac
+aab abbc acaC
+aab abbc acAc
+aab abbc acAC
+aab abbc acbb
+aab abbc acbc
+aab abbc acbC
+aab abbc acBB
+aab abbc acBc
+aab abbc acBC
+aab abbc accb
+aab abbc accB
+aab abbc accc
+aab abbc aCaC
+aab abbc aCbb
+aab abbc aCbc
+aab abbc aCbC
+aab abbc aCBB
+aab abbc aCBc
+aab abbc aCBC
+aab abbc aCCb
+aab abbc aCCB
+aab abbc aCCC
+aab abbc bbbc
+aab abbc bbbC
+aab abbc bbcc
+aab abbc bbCC
+aab abbc bcbc
+aab abbc bcbC
+aab abbc bcBc
+aab abbc bcBC
+aab abbc bccc
+aab abbc bCbC
+aab abbc bCCC
+aab abbc cccc
+aab abcb abcB
+aab abcb abcc
+aab abcb abCb
+aab abcb abCB
+aab abcb abCC
+aab abcb aBac
+aab abcb aBaC
+aab abcb aBBc
+aab abcb aBBC
+aab abcb aBcB
+aab abcb aBcc
+aab abcb aBCB
+aab abcb aBCC
+aab abcb acac
+aab abcb acaC
+aab abcb acAc
+aab abcb acAC
+aab abcb acbc
+aab abcb acbC
+aab abcb acBc
+aab abcb acBC
+aab abcb accc
+aab abcb aCaC
+aab abcb aCbC
+aab abcb aCBC
+aab abcb aCCC
+aab abcb bbbc
+aab abcb bbbC
+aab abcb bbcc
+aab abcb bbCC
+aab abcb bcbc
+aab abcb bcbC
+aab abcb bcBc
+aab abcb bcBC
+aab abcb bccc
+aab abcb bCbC
+aab abcb bCCC
+aab abcb cccc
+aab abcB abcc
+aab abcB abCB
+aab abcB abCC
+aab abcB aBac
+aab abcB aBaC
+aab abcB aBBc
+aab abcB aBBC
+aab abcB aBcb
+aab abcB aBcB
+aab abcB aBcc
+aab abcB aBCb
+aab abcB aBCB
+aab abcB aBCC
+aab abcB acac
+aab abcB acaC
+aab abcB acAc
+aab abcB acAC
+aab abcB acbc
+aab abcB acbC
+aab abcB acBB
+aab abcB acBc
+aab abcB acBC
+aab abcB accb
+aab abcB accB
+aab abcB accc
+aab abcB aCaC
+aab abcB aCbc
+aab abcB aCbC
+aab abcB aCBB
+aab abcB aCBc
+aab abcB aCBC
+aab abcB aCCb
+aab abcB aCCB
+aab abcB aCCC
+aab abcB bbbc
+aab abcB bbbC
+aab abcB bbcc
+aab abcB bbCC
+aab abcB bcbc
+aab abcB bcbC
+aab abcB bcBc
+aab abcB bcBC
+aab abcB bccc
+aab abcB bCbC
+aab abcB bCCC
+aab abcB cccc
+aab abcc abCC
+aab abcc aBaB
+aab abcc aBac
+aab abcc aBaC
+aab abcc aBBB
+aab abcc aBBc
+aab abcc aBBC
+aab abcc aBcB
+aab abcc aBcc
+aab abcc aBCB
+aab abcc aBCC
+aab abcc acac
+aab abcc acaC
+aab abcc acAc
+aab abcc acAC
+aab abcc acbc
+aab abcc acbC
+aab abcc acBB
+aab abcc acBc
+aab abcc acBC
+aab abcc accb
+aab abcc accB
+aab abcc accc
+aab abcc aCaC
+aab abcc aCbc
+aab abcc aCbC
+aab abcc aCBB
+aab abcc aCBc
+aab abcc aCBC
+aab abcc aCCb
+aab abcc aCCB
+aab abcc aCCC
+aab abcc bbbb
+aab abcc bbbc
+aab abcc bbbC
+aab abcc bbcc
+aab abcc bbCC
+aab abcc bcbc
+aab abcc bcbC
+aab abcc bcBc
+aab abcc bcBC
+aab abcc bccc
+aab abcc bCbC
+aab abcc bCCC
+aab abcc cccc
+aab aBaB aBcc
+aab aBaB acac
+aab aBaB acaC
+aab aBaB acAc
+aab aBaB acAC
+aab aBaB acbc
+aab aBaB acbC
+aab aBaB acBc
+aab aBaB acBC
+aab aBaB accc
+aab aBaB bbcc
+aab aBaB bcbc
+aab aBaB bcbC
+aab aBaB bcBc
+aab aBaB bcBC
+aab aBaB bccc
+aab aBac aBaC
+aab aBac aBBc
+aab aBac aBBC
+aab aBac aBcB
+aab aBac aBcc
+aab aBac aBCB
+aab aBac aBCC
+aab aBac acac
+aab aBac acaC
+aab aBac acAc
+aab aBac acAC
+aab aBac acbc
+aab aBac acbC
+aab aBac acBc
+aab aBac acBC
+aab aBac accc
+aab aBac aCaC
+aab aBac aCbC
+aab aBac aCBC
+aab aBac aCCC
+aab aBac bbbc
+aab aBac bbbC
+aab aBac bbcc
+aab aBac bbCC
+aab aBac bcbc
+aab aBac bcbC
+aab aBac bcBc
+aab aBac bcBC
+aab aBac bccc
+aab aBac bCbC
+aab aBac bCCC
+aab aBac cccc
+aab aBBB aBcc
+aab aBBB acac
+aab aBBB acaC
+aab aBBB acAc
+aab aBBB acAC
+aab aBBB acbc
+aab aBBB acbC
+aab aBBB acBc
+aab aBBB acBC
+aab aBBB accc
+aab aBBB bbcc
+aab aBBB bcbc
+aab aBBB bcbC
+aab aBBB bcBc
+aab aBBB bcBC
+aab aBBB bccc
+aab aBBc aBBC
+aab aBBc aBcB
+aab aBBc aBcc
+aab aBBc aBCB
+aab aBBc aBCC
+aab aBBc acac
+aab aBBc acaC
+aab aBBc acAc
+aab aBBc acAC
+aab aBBc acbc
+aab aBBc acbC
+aab aBBc acBB
+aab aBBc acBc
+aab aBBc acBC
+aab aBBc accB
+aab aBBc accc
+aab aBBc aCaC
+aab aBBc aCbc
+aab aBBc aCbC
+aab aBBc aCBB
+aab aBBc aCBc
+aab aBBc aCBC
+aab aBBc aCCB
+aab aBBc aCCC
+aab aBBc bbbc
+aab aBBc bbbC
+aab aBBc bbcc
+aab aBBc bbCC
+aab aBBc bcbc
+aab aBBc bcbC
+aab aBBc bcBc
+aab aBBc bcBC
+aab aBBc bccc
+aab aBBc bCbC
+aab aBBc bCCC
+aab aBBc cccc
+aab aBcB aBcc
+aab aBcB aBCB
+aab aBcB aBCC
+aab aBcB acac
+aab aBcB acaC
+aab aBcB acAc
+aab aBcB acAC
+aab aBcB acbc
+aab aBcB acbC
+aab aBcB acBc
+aab aBcB acBC
+aab aBcB accc
+aab aBcB aCaC
+aab aBcB aCbC
+aab aBcB aCBC
+aab aBcB aCCC
+aab aBcB bbbc
+aab aBcB bbbC
+aab aBcB bbcc
+aab aBcB bbCC
+aab aBcB bcbc
+aab aBcB bcbC
+aab aBcB bcBc
+aab aBcB bcBC
+aab aBcB bccc
+aab aBcB bCbC
+aab aBcB bCCC
+aab aBcB cccc
+aab aBcc aBCC
+aab aBcc acac
+aab aBcc acaC
+aab aBcc acAc
+aab aBcc acAC
+aab aBcc acbc
+aab aBcc acbC
+aab aBcc acBc
+aab aBcc acBC
+aab aBcc accB
+aab aBcc accc
+aab aBcc aCaC
+aab aBcc aCbc
+aab aBcc aCbC
+aab aBcc aCBc
+aab aBcc aCBC
+aab aBcc aCCB
+aab aBcc aCCC
+aab aBcc bbbb
+aab aBcc bbbc
+aab aBcc bbbC
+aab aBcc bbcc
+aab aBcc bbCC
+aab aBcc bcbc
+aab aBcc bcbC
+aab aBcc bcBc
+aab aBcc bcBC
+aab aBcc bccc
+aab aBcc bCbC
+aab aBcc bCCC
+aab aBcc cccc
+aab acac acbc
+aab acac acbC
+aab acac acBc
+aab acac acBC
+aab acac aCbC
+aab acac aCBC
+aab acac bbbb
+aab acac bbbc
+aab acac bbbC
+aab acac bbcc
+aab acac bbCC
+aab acac bcbc
+aab acac bcbC
+aab acac bcBc
+aab acac bcBC
+aab acac bccc
+aab acac bCbC
+aab acac bCCC
+aab acaC acbc
+aab acaC acbC
+aab acaC acBc
+aab acaC acBC
+aab acaC bbbb
+aab acaC bbbc
+aab acaC bbcc
+aab acaC bcbc
+aab acaC bcbC
+aab acaC bcBc
+aab acaC bcBC
+aab acaC bccc
+aab acAc acbc
+aab acAc acbC
+aab acAc acBc
+aab acAc acBC
+aab acAc bbbb
+aab acAc bbbc
+aab acAc bbcc
+aab acAc bcbc
+aab acAc bcbC
+aab acAc bcBc
+aab acAc bcBC
+aab acAc bccc
+aab acAC acbc
+aab acAC acbC
+aab acAC acBc
+aab acAC acBC
+aab acAC bbbb
+aab acAC bbbc
+aab acAC bbcc
+aab acAC bcbc
+aab acAC bcbC
+aab acAC bcBc
+aab acAC bcBC
+aab acAC bccc
+aab acbc acbC
+aab acbc acBc
+aab acbc acBC
+aab acbc accc
+aab acbc aCbC
+aab acbc aCBC
+aab acbc aCCC
+aab acbc bbbb
+aab acbc bbbc
+aab acbc bbbC
+aab acbc bbcc
+aab acbc bbCC
+aab acbc bcbc
+aab acbc bcbC
+aab acbc bcBc
+aab acbc bcBC
+aab acbc bccc
+aab acbc bCbC
+aab acbc bCCC
+aab acbc cccc
+aab acbC acBc
+aab acbC acBC
+aab acbC accc
+aab acbC aCbc
+aab acbC aCBc
+aab acbC bbbb
+aab acbC bbbc
+aab acbC bbcc
+aab acbC bcbc
+aab acbC bcbC
+aab acbC bcBc
+aab acbC bcBC
+aab acbC bccc
+aab acbC cccc
+aab acBc acBC
+aab acBc accc
+aab acBc aCBC
+aab acBc aCCC
+aab acBc bbbb
+aab acBc bbbc
+aab acBc bbbC
+aab acBc bbcc
+aab acBc bbCC
+aab acBc bcbc
+aab acBc bcbC
+aab acBc bcBc
+aab acBc bcBC
+aab acBc bccc
+aab acBc bCbC
+aab acBc bCCC
+aab acBc cccc
+aab acBC accc
+aab acBC aCBc
+aab acBC bbbb
+aab acBC bbbc
+aab acBC bbcc
+aab acBC bcbc
+aab acBC bcbC
+aab acBC bcBc
+aab acBC bcBC
+aab acBC bccc
+aab acBC cccc
+aab accc bbbb
+aab accc bbbc
+aab accc bbbC
+aab accc bbcc
+aab accc bbCC
+aab accc bcbc
+aab accc bcbC
+aab accc bcBc
+aab accc bcBC
+aab accc bccc
+aab accc bCbC
+aab accc bCCC
+aab bbbb bbcc
+aab bbbb bcbc
+aab bbbb bcbC
+aab bbbb bcBc
+aab bbbb bcBC
+aab bbbb bccc
+aab bbbc bbbC
+aab bbbc bbcc
+aab bbbc bbCC
+aab bbbc bcbc
+aab bbbc bcbC
+aab bbbc bcBc
+aab bbbc bcBC
+aab bbbc bccc
+aab bbbc bCbC
+aab bbbc bCCC
+aab bbbc cccc
+aab bbcc bbCC
+aab bbcc bcbc
+aab bbcc bcbC
+aab bbcc bcBc
+aab bbcc bcBC
+aab bbcc bccc
+aab bbcc bCbC
+aab bbcc bCCC
+aab bbcc cccc
+aab bcbc bcbC
+aab bcbc bcBc
+aab bcbc bcBC
+aab bcbc bccc
+aab bcbc bCbC
+aab bcbc bCCC
+aab bcbc cccc
+aab bcbC bcBc
+aab bcbC bcBC
+aab bcbC bccc
+aab bcbC cccc
+aab bcBc bcBC
+aab bcBc bccc
+aab bcBc cccc
+aab bcBC bccc
+aab bcBC cccc
+aab bccc bCCC
+aab bccc cccc
+abc aaaa aabc
+abc aaaa aabC
+abc aaaa aaBC
+abc aaaa aacb
+abc aaaa aacB
+abc aaaa aaCB
+abc aaaa abac
+abc aaaa abaC
+abc aaaa abAc
+abc aaaa abAC
+abc aaaa abbc
+abc aaaa abbC
+abc aaaa abcb
+abc aaaa abcB
+abc aaaa abCb
+abc aaaa abCB
+abc aaaa abCC
+abc aaaa aBaC
+abc aaaa aBBC
+abc aaaa aBcb
+abc aaaa aBcB
+abc aaaa aBCb
+abc aaaa aBCB
+abc aaaa acAb
+abc aaaa acAB
+abc aaaa acbb
+abc aaaa acBB
+abc aaaa accB
+abc aaaa aCBB
+abc aaaa bbbc
+abc aaaa bbbC
+abc aaaa bbcc
+abc aaaa bbCC
+abc aaaa bcbc
+abc aaaa bcbC
+abc aaaa bcBC
+abc aaaa bCbC
+abc aaab aaac
+abc aaab aaaC
+abc aaab aabc
+abc aaab aabC
+abc aaab aaBc
+abc aaab aaBC
+abc aaab aacb
+abc aaab aacB
+abc aaab aacc
+abc aaab aaCb
+abc aaab aaCB
+abc aaab aaCC
+abc aaab abac
+abc aaab abaC
+abc aaab abAc
+abc aaab abAC
+abc aaab abbc
+abc aaab abbC
+abc aaab abcb
+abc aaab abcB
+abc aaab abcc
+abc aaab abCb
+abc aaab abCB
+abc aaab abCC
+abc aaab aBac
+abc aaab aBaC
+abc aaab aBBc
+abc aaab aBBC
+abc aaab aBcb
+abc aaab aBcB
+abc aaab aBcc
+abc aaab aBCb
+abc aaab aBCB
+abc aaab aBCC
+abc aaab acac
+abc aaab acaC
+abc aaab acAb
+abc aaab acAB
+abc aaab acAc
+abc aaab acAC
+abc aaab acbb
+abc aaab acbc
+abc aaab acbC
+abc aaab acBB
+abc aaab acBc
+abc aaab acBC
+abc aaab accb
+abc aaab accB
+abc aaab accc
+abc aaab aCaC
+abc aaab aCbb
+abc aaab aCbc
+abc aaab aCbC
+abc aaab aCBB
+abc aaab aCBc
+abc aaab aCBC
+abc aaab aCCb
+abc aaab aCCB
+abc aaab aCCC
+abc aaab bbbC
+abc aaab bbcc
+abc aaab bbCC
+abc aaab bcbc
+abc aaab bcbC
+abc aaab bcBc
+abc aaab bcBC
+abc aaab bccc
+abc aaab bCbC
+abc aaab bCCC
+abc aaaB aaaC
+abc aaaB aabc
+abc aaaB aabC
+abc aaaB aaBc
+abc aaaB aaBC
+abc aaaB aacb
+abc aaaB aacB
+abc aaaB aacc
+abc aaaB aaCb
+abc aaaB aaCB
+abc aaaB aaCC
+abc aaaB abac
+abc aaaB abaC
+abc aaaB abAc
+abc aaaB abAC
+abc aaaB abbc
+abc aaaB abbC
+abc aaaB abcb
+abc aaaB abcB
+abc aaaB abcc
+abc aaaB abCb
+abc aaaB abCB
+abc aaaB abCC
+abc aaaB aBac
+abc aaaB aBaC
+abc aaaB aBBc
+abc aaaB aBBC
+abc aaaB aBcb
+abc aaaB aBcB
+abc aaaB aBcc
+abc aaaB aBCb
+abc aaaB aBCB
+abc aaaB aBCC
+abc aaaB acac
+abc aaaB acaC
+abc aaaB acAb
+abc aaaB acAB
+abc aaaB acAc
+abc aaaB acAC
+abc aaaB acbb
+abc aaaB acbc
+abc aaaB acbC
+abc aaaB acBB
+abc aaaB acBc
+abc aaaB acBC
+abc aaaB accb
+abc aaaB accB
+abc aaaB aCaC
+abc aaaB aCbb
+abc aaaB aCbc
+abc aaaB aCbC
+abc aaaB aCBB
+abc aaaB aCBc
+abc aaaB aCBC
+abc aaaB aCCb
+abc aaaB aCCB
+abc aaaB aCCC
+abc aaaB bbcc
+abc aaaB bbCC
+abc aaaB bcbc
+abc aaaB bcbC
+abc aaaB bcBc
+abc aaaB bcBC
+abc aaaB bCbC
+abc aaaB bCCC
+abc aabb aabc
+abc aabb aabC
+abc aabb aaBc
+abc aabb aaBC
+abc aabb aacb
+abc aabb aacB
+abc aabb aacc
+abc aabb aaCb
+abc aabb aaCB
+abc aabb aaCC
+abc aabb abac
+abc aabb abaC
+abc aabb abAc
+abc aabb abAC
+abc aabb abcc
+abc aabb abCC
+abc aabb aBac
+abc aabb aBaC
+abc aabb aBcb
+abc aabb aBcc
+abc aabb aBCb
+abc aabb aBCC
+abc aabb acac
+abc aabb acaC
+abc aabb acAc
+abc aabb acAC
+abc aabb acbc
+abc aabb acbC
+abc aabb acBc
+abc aabb acBC
+abc aabb accb
+abc aabb aCaC
+abc aabb aCbc
+abc aabb aCbC
+abc aabb aCBc
+abc aabb aCCb
+abc aabc aabC
+abc aabc aaBB
+abc aabc aaBC
+abc aabc aacb
+abc aabc aacB
+abc aabc aaCB
+abc aabc abab
+abc aabc abaB
+abc aabc abac
+abc aabc abaC
+abc aabc abAb
+abc aabc abAB
+abc aabc abAc
+abc aabc abAC
+abc aabc abbc
+abc aabc abbC
+abc aabc abcb
+abc aabc abcB
+abc aabc abCb
+abc aabc abCB
+abc aabc abCC
+abc aabc aBaB
+abc aabc aBaC
+abc aabc aBBC
+abc aabc aBcb
+abc aabc aBcB
+abc aabc aBCb
+abc aabc aBCB
+abc aabc acAb
+abc aabc acAB
+abc aabc acbb
+abc aabc acBB
+abc aabc accB
+abc aabc aCBB
+abc aabc bbCC
+abc aabc bcbc
+abc aabc bcbC
+abc aabc bcBC
+abc aabc bCbC
+abc aabC aaBB
+abc aabC aaBc
+abc aabC aaBC
+abc aabC aacb
+abc aabC aacB
+abc aabC aaCb
+abc aabC aaCB
+abc aabC aaCC
+abc aabC abab
+abc aabC abaB
+abc aabC abac
+abc aabC abaC
+abc aabC abAb
+abc aabC abAB
+abc aabC abAc
+abc aabC abAC
+abc aabC abbC
+abc aabC abcb
+abc aabC abcB
+abc aabC abCb
+abc aabC abCB
+abc aabC abCC
+abc aabC aBaB
+abc aabC aBac
+abc aabC aBaC
+abc aabC aBBc
+abc aabC aBBC
+abc aabC aBcb
+abc aabC aBcB
+abc aabC aBcc
+abc aabC aBCb
+abc aabC aBCB
+abc aabC aBCC
+abc aabC acac
+abc aabC acaC
+abc aabC acAb
+abc aabC acAB
+abc aabC acAc
+abc aabC acAC
+abc aabC acbb
+abc aabC acbc
+abc aabC acbC
+abc aabC acBB
+abc aabC acBc
+abc aabC acBC
+abc aabC accb
+abc aabC accB
+abc aabC aCaC
+abc aabC aCbb
+abc aabC aCbc
+abc aabC aCbC
+abc aabC aCBc
+abc aabC aCBC
+abc aabC aCCb
+abc aabC aCCB
+abc aabC bbCC
+abc aabC bcbc
+abc aabC bcbC
+abc aabC bcBc
+abc aabC bcBC
+abc aabC bCbC
+abc aaBB aaBC
+abc aaBB aacb
+abc aaBB aacB
+abc aaBB aaCb
+abc aaBB aaCB
+abc aaBB aaCC
+abc aaBB abac
+abc aaBB abaC
+abc aaBB abAc
+abc aaBB abAC
+abc aaBB abCC
+abc aaBB aBac
+abc aaBB aBaC
+abc aaBB aBcb
+abc aaBB aBCb
+abc aaBB aBCC
+abc aaBB acac
+abc aaBB acaC
+abc aaBB acAc
+abc aaBB acAC
+abc aaBB acbc
+abc aaBB acbC
+abc aaBB acBc
+abc aaBB acBC
+abc aaBB accb
+abc aaBB aCaC
+abc aaBB aCbc
+abc aaBB aCbC
+abc aaBB aCBc
+abc aaBB aCCb
+abc aaBC aacb
+abc aaBC aacB
+abc aaBC aaCB
+abc aaBC abab
+abc aaBC abaB
+abc aaBC abac
+abc aaBC abaC
+abc aaBC abAb
+abc aaBC abAB
+abc aaBC abAc
+abc aaBC abAC
+abc aaBC abcb
+abc aaBC abcB
+abc aaBC abCb
+abc aaBC abCB
+abc aaBC abCC
+abc aaBC aBaB
+abc aaBC aBaC
+abc aaBC aBBC
+abc aaBC aBcb
+abc aaBC aBcB
+abc aaBC aBCb
+abc aaBC aBCB
+abc aaBC acAb
+abc aaBC acAB
+abc aaBC acbb
+abc aaBC acBB
+abc aaBC accB
+abc aaBC bcbc
+abc aaBC bcbC
+abc aaBC bcBC
+abc aaBC bCbC
+abc aacb aacB
+abc aacb aaCB
+abc aacb abab
+abc aacb abaB
+abc aacb abac
+abc aacb abaC
+abc aacb abAb
+abc aacb abAB
+abc aacb abAc
+abc aacb abAC
+abc aacb abcb
+abc aacb abcB
+abc aacb abCb
+abc aacb abCB
+abc aacb abCC
+abc aacb aBaB
+abc aacb aBaC
+abc aacb aBBC
+abc aacb aBcb
+abc aacb aBcB
+abc aacb aBCb
+abc aacb aBCB
+abc aacb acAb
+abc aacb acAB
+abc aacb acbb
+abc aacb accB
+abc aacb bcbc
+abc aacb bcbC
+abc aacb bcBC
+abc aacb bCbC
+abc aacB aaCb
+abc aacB aaCB
+abc aacB abab
+abc aacB abaB
+abc aacB abac
+abc aacB abaC
+abc aacB abAb
+abc aacB abAB
+abc aacB abAc
+abc aacB abAC
+abc aacB abcb
+abc aacB abcB
+abc aacB abCb
+abc aacB abCB
+abc aacB abCC
+abc aacB aBaB
+abc aacB aBac
+abc aacB aBaC
+abc aacB aBBc
+abc aacB aBBC
+abc aacB aBcb
+abc aacB aBcB
+abc aacB aBCb
+abc aacB aBCB
+abc aacB aBCC
+abc aacB acac
+abc aacB acaC
+abc aacB acAb
+abc aacB acAB
+abc aacB acAc
+abc aacB acAC
+abc aacB acbc
+abc aacB acbC
+abc aacB acBc
+abc aacB acBC
+abc aacB accB
+abc aacB aCaC
+abc aacB aCbc
+abc aacB aCbC
+abc aacB aCBc
+abc aacB aCBC
+abc aacB bcbc
+abc aacB bcbC
+abc aacB bcBc
+abc aacB bcBC
+abc aacB bCbC
+abc aaCB abab
+abc aaCB abaB
+abc aaCB abac
+abc aaCB abaC
+abc aaCB abAb
+abc aaCB abAB
+abc aaCB abAc
+abc aaCB abAC
+abc aaCB abcb
+abc aaCB abcB
+abc aaCB abCb
+abc aaCB abCB
+abc aaCB abCC
+abc aaCB aBaB
+abc aaCB aBaC
+abc aaCB aBcb
+abc aaCB aBcB
+abc aaCB aBCb
+abc aaCB aBCB
+abc aaCB acAb
+abc aaCB acAB
+abc aaCB bcbc
+abc aaCB bcbC
+abc aaCB bcBC
+abc aaCB bCbC
+abc abab abac
+abc abab abaC
+abc abab abAc
+abc abab abAC
+abc abab aBac
+abc abab aBaC
+abc abab aBcb
+abc abab aBCb
+abc abab acac
+abc abab acaC
+abc abab acAc
+abc abab acAC
+abc abab acbc
+abc abab acbC
+abc abab acBc
+abc abab acBC
+abc abab aCaC
+abc abab aCbc
+abc abab aCbC
+abc abab aCBc
+abc abaB abac
+abc abaB abaC
+abc abaB abAc
+abc abaB abAC
+abc abaB abcb
+abc abaB abcB
+abc abaB abCb
+abc abaB abCB
+abc abaB aBac
+abc abaB aBaC
+abc abaB aBcb
+abc abaB aBcB
+abc abaB aBCb
+abc abaB aBCB
+abc abaB acaC
+abc abaB acAb
+abc abaB acAB
+abc abaB acAc
+abc abaB acAC
+abc abaB acbc
+abc abaB acbC
+abc abaB acBc
+abc abaB acBC
+abc abaB aCaC
+abc abaB aCbc
+abc abaB aCbC
+abc abaB aCBc
+abc abaB aCBC
+abc abaB bcBc
+abc abaB bcBC
+abc abaB bCbC
+abc abac abaC
+abc abac abAB
+abc abac abAc
+abc abac abAC
+abc abac abcb
+abc abac abcB
+abc abac abCb
+abc abac abCB
+abc abac aBaB
+abc abac aBaC
+abc abac aBcb
+abc abac aBcB
+abc abac aBCb
+abc abac aBCB
+abc abac acAb
+abc abac acAB
+abc abac bcBC
+abc abac bCbC
+abc abaC abAB
+abc abaC abAc
+abc abaC abAC
+abc abaC abcB
+abc abaC abCb
+abc abaC abCB
+abc abaC aBaB
+abc abaC aBac
+abc abaC aBaC
+abc abaC aBcb
+abc abaC aBcB
+abc abaC aBCb
+abc abaC aBCB
+abc abaC acAb
+abc abaC acAB
+abc abaC acAC
+abc abaC acbC
+abc abaC acBC
+abc abaC aCaC
+abc abaC aCbc
+abc abaC aCbC
+abc abaC aCBc
+abc abaC aCBC
+abc abaC bcBC
+abc abaC bCbC
+abc abAB abAc
+abc abAB abAC
+abc abAB aBaC
+abc abAB aBcb
+abc abAB aBCb
+abc abAB acAC
+abc abAB acbC
+abc abAB acBC
+abc abAB aCaC
+abc abAB aCbc
+abc abAB aCbC
+abc abAB aCBc
+abc abAc abAC
+abc abAc abcB
+abc abAc abCB
+abc abAc aBaB
+abc abAc aBaC
+abc abAc aBcb
+abc abAc aBcB
+abc abAc aBCb
+abc abAc acAb
+abc abAc acAB
+abc abAc bCbC
+abc abAC abCB
+abc abAC aBaB
+abc abAC aBaC
+abc abAC aBcb
+abc abAC aBcB
+abc abAC aBCb
+abc abAC acAb
+abc abAC acAB
+abc abAC bCbC
+abc aBaB aBaC
+abc aBaB aBcb
+abc aBaB aBCb
+abc aBaB acbC
+abc aBaB acBC
+abc aBaB aCaC
+abc aBaB aCbC
+abc aBaC aBcb
+abc aBaC aBcB
+abc aBaC aBCb
+abc aBaC acAb
+abc aBaC acAB
+abc aBcb aBCb
+abc aBcb acAb
+abc aBcb acAB
+abc aBCb acAB
+aa bb cc abcdd
+aa bb cc abdcd
+aa bb cc abdcD
+aa bb aac bcdd
+aa bb aac bdcd
+aa bb aac bdcD
+aa bb abc acdd
+aa bb abc aCdd
+aa bb abc adcd
+aa bb abc adcD
+aa bb abc adCd
+aa bb abc adCD
+aa bb abc addc
+aa bb abc addC
+aa bb abc ccdd
+aa bb abc cdcd
+aa bb abc cdcD
+aa bb abc cdCd
+aa bb abc cdCD
+aa bb abc cddd
+aa bb acc abdd
+aa bb acc adbd
+aa bb acc adbD
+aa bb acc bcdd
+aa bb acc bdcd
+aa bb acc bdcD
+aa bb acd abcd
+aa bb acd abcD
+aa bb acd abCd
+aa bb acd abCD
+aa bb acd abdc
+aa bb acd abdC
+aa bb acd abDc
+aa bb acd abDC
+aa bb acd acbd
+aa bb acd acbD
+aa bb acd aCbD
+aa bb acd adbc
+aa bb acd adbC
+aa bb acd aDbC
+aa bb acd bbcd
+aa bb acd bbcD
+aa bb acd bbCD
+aa bb acd bcbd
+aa bb acd bcbD
+aa bb acd bcBd
+aa bb acd bcBD
+aa bb acd bccd
+aa bb acd bccD
+aa bb acd bcdc
+aa bb acd bcdC
+aa bb acd bcDc
+aa bb acd bcDD
+aa bb acd bCCD
+aa bb acd bCdc
+aa bb ccd aabd
+aa bb ccd abad
+aa bb ccd abAd
+aa bb ccd abcd
+aa bb ccd abcD
+aa bb ccd abdd
+aa bb ccd acbd
+aa bb ccd acbD
+aa bb ccd adbd
+aa bb ccd adbD
+aa aab abc cdd
+aa aab aBc cdd
+aa aab acc bdd
+aa aab acd bcd
+aa aab acd bcD
+aa aab acd bCD
+aa aab acd bdc
+aa aab acd bdC
+aa aab acd bDC
+aa aab bbc cdd
+aa aab bcc bdd
+aa aab bcc cdd
+aa aab bcd bcD
+aa aab bcd bCD
+aa aab bcd bdc
+aa aab bcd bdC
+aa aab bcd bDC
+aa aab bcd ccd
+aa aab bcd ccD
+aa abb abc cdd
+aa abb aBc cdd
+aa abb acc add
+aa abb acc bdd
+aa abb acd acD
+aa abb acd aCD
+aa abb acd adc
+aa abb acd adC
+aa abb acd aDC
+aa abb acd bcd
+aa abb acd bcD
+aa abb acd bCD
+aa abb acd bdc
+aa abb acd bdC
+aa abb acd bDC
+aa abb acd ccd
+aa abb acd ccD
+aa abb bbc cdd
+aa abb bcc bdd
+aa abb bcc cdd
+aa abb bcd bcD
+aa abb bcd bCD
+aa abb bcd bdc
+aa abb bcd bdC
+aa abb bcd bDC
+aa abb bcd ccd
+aa abb bcd ccD
+aa abc abC bdd
+aa abc abC cdd
+aa abc abd acd
+aa abc abd acD
+aa abc abd aCd
+aa abc abd aCD
+aa abc abd bcd
+aa abc abd bcD
+aa abc abd bCd
+aa abc abd bCD
+aa abc abd ccd
+aa abc abd ccD
+aa abc aBC bdd
+aa abc aBd acD
+aa abc aBd aCD
+aa abc aBd bcd
+aa abc aBd bcD
+aa abc aBd bCd
+aa abc aBd bdc
+aa abc aBd bdC
+aa abc aBd bDc
+aa abc aBd ccd
+aa abc aBd ccD
+aa abc acb bdd
+aa abc acB bdd
+aa abc acB cdd
+aa abc acd adb
+aa abc acd adB
+aa abc acd aDB
+aa abc acd bbd
+aa abc acd bbD
+aa abc acd bcd
+aa abc acd bcD
+aa abc acd bCd
+aa abc acd bCD
+aa abc acd bdc
+aa abc acd bdC
+aa abc aCB bdd
+aa abc aCd aDB
+aa abc aCd bbd
+aa abc aCd bbD
+aa abc aCd bcd
+aa abc aCd bcD
+aa abc aCd bCD
+aa abc aCd bdc
+aa abc bbb cdd
+aa abc bbc bdd
+aa abc bbc cdd
+aa abc bbC bdd
+aa abc bbC cdd
+aa abc bbd bcd
+aa abc bbd bcD
+aa abc bbd bCd
+aa abc bbd bCD
+aa abc bbd bdc
+aa abc bbd bdC
+aa abc bbd bDc
+aa abc bbd bDC
+aa abc bbd ccd
+aa abc bbd ccD
+aa abc bbd cdd
+aa abc bbd cDD
+aa abc bcd bcD
+aa abc bcd bCd
+aa abc bcd bCD
+aa abc bcd bdc
+aa abc bcd bdd
+aa abc bcd bDc
+aa abc bcd bDD
+aa abc bcd ddd
+aa abc bCd bCD
+aa abc bCd bdc
+aa abc bCd bdC
+aa abc bCd bdd
+aa abc bCd bDc
+aa abc bCd bDC
+aa abc bCd bDD
+aa abc bCd cdd
+aa abc bCd cDD
+aa abc bCd ddd
+aa abc bdc bdd
+aa abc bdc bDc
+aa abc bdc bDD
+aa abc bdc ddd
+aa abc bdd cdd
+aa abc bdd cDD

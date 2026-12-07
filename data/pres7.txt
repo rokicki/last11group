@@ -1,0 +1,33 @@
+aa aaaaa
+aaa aaaa
+aaaaaaa
+aa bb aab
+aa aaabb
+aa aabab
+aa aabaB
+aa aabAb
+aa aabAB
+aa aabbb
+aa ababb
+aa abaBB
+aa abAbb
+aa abABB
+aa abbbb
+aaa aabb
+aaa abab
+aaa abaB
+aaa abAb
+aaa abAB
+aaa abbb
+aab aaab
+aab aaaB
+aab aabb
+aab aaBB
+aab abab
+aab abaB
+aab abAb
+aab abAB
+aab abbb
+aab aBaB
+aab aBBB
+aab bbbb

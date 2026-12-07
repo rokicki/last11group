@@ -1,0 +1,1 @@
+aa | FINITE | 2 | 2,1 | C2 | TC

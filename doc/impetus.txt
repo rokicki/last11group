@@ -1,0 +1,28 @@
+From: Allan Wechsler <acwacw@gmail.com>
+Date: Wed, 5 Jun 2024 18:47:29 -0400
+Message-ID: <CADy-sGFqRDPjcQxq+BMKBWy+-EXFMZ6Rp83ccpPz2Na2TFMkQw@mail.gmail.com>
+To: math-fun <math-fun@mailman.xmission.com>
+
+A group can be presented as a set of relations. For example, the dihedral
+group with 8 elements can be presented as (aa,bbbb,abab). This particular
+presentation has three generating words with a total of 10 letters.
+
+Among all possible representations of this group, some one of them has a
+minimal number of letters. Call this minimal number the *relational
+complexity* of that group. I have no idea what the relational complexity of
+the 8-element dihedral group is (is it called D8 or D4? I can never get
+that straight) but I know that it is no more than 10.
+
+(To clarify, I allow both generators and their inverses in a relation.)
+
+For a given N, what largest achievable order for a finite group with
+relational complexity N?
+
+This would, of course, make a fabulous sequence. I know A(1) = 1 and I'm
+pretty sure A(2) = 2. I suspect A(3) = 3. I also guess that once it gets
+off the ground, it grows moderately fast.
+
+It's also my suspicion that this problem can be outright solved, despite
+it's busy-beaverish vibe. Groups are really very tightly constrained
+things. I am guessing that A(N) grows faster than any polynomial but falls
+short of exponential, but I wouldn't bet that I was right.

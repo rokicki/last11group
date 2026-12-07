@@ -1,0 +1,12 @@
+aa aaaa
+aaaaaa
+aa aabb
+aa abab
+aa abaB
+aa abAb
+aa abAB
+aa abbb
+aaa abb
+aab aaB
+aab abb
+aab aBB

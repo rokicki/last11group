@@ -1,0 +1,12 @@
+aa aaaa | FINITE | 2 | 2,1 | C2 | TC
+aaaaaa | FINITE | 6 | 6,2 | C6 | TC
+aa aabb | INFINITE | - | - | - | DS 4 [ 0 ]
+aa abab | INFINITE | - | - | - | DS 4 [ 0 ]
+aa abaB | INFINITE | - | - | - | AB
+aa abAb | INFINITE | - | - | - | DS 4 [ 0 ]
+aa abAB | INFINITE | - | - | - | AB
+aa abbb | FINITE | 6 | 6,2 | C6 | TC
+aaa abb | FINITE | 6 | 6,2 | C6 | TC
+aab aaB | FINITE | 4 | 4,1 | C4 | TC
+aab abb | FINITE | 3 | 3,1 | C3 | TC
+aab aBB | FINITE | 5 | 5,1 | C5 | TC

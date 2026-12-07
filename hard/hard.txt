@@ -1,0 +1,4 @@
+# Presentations that the generic pipeline (src/classify.g) cannot settle.
+# Format as in results/class*.txt.  See hard/README.md for the proofs.
+aaa ababbbAB | FINITE | 333 | 333,? | C37 : C9 | KB (hard/G7.g)
+aaa abaBABBB | FINITE | 86184 | ? | (C19 x PSL(2,8)) : C9 | see hard/README.md

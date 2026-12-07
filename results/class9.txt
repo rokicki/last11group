@@ -1,0 +1,414 @@
+aa aaa aaaa | FINITE | 1 | 1,1 | 1 | TC
+aa aaaaaaa | FINITE | 1 | 1,1 | 1 | TC
+aaa aaaaaa | FINITE | 3 | 3,1 | C3 | TC
+aaaa aaaaa | FINITE | 1 | 1,1 | 1 | TC
+aaaaaaaaa | FINITE | 9 | 9,1 | C9 | TC
+aa bb aaaab | FINITE | 2 | 2,1 | C2 | TC
+aa bb aaabb | FINITE | 2 | 2,1 | C2 | TC
+aa bb aabab | FINITE | 2 | 2,1 | C2 | TC
+aa bb aabaB | FINITE | 2 | 2,1 | C2 | TC
+aa bb aabAb | FINITE | 2 | 2,1 | C2 | TC
+aa bb aabAB | FINITE | 2 | 2,1 | C2 | TC
+aa aaa aabb | FINITE | 2 | 2,1 | C2 | TC
+aa aaa abab | FINITE | 2 | 2,1 | C2 | TC
+aa aaa abaB | INFINITE | - | - | - | AB
+aa aaa abAb | FINITE | 2 | 2,1 | C2 | TC
+aa aaa abAB | INFINITE | - | - | - | AB
+aa aaa abbb | FINITE | 3 | 3,1 | C3 | TC
+aa aab aaab | FINITE | 1 | 1,1 | 1 | TC
+aa aab aaaB | FINITE | 1 | 1,1 | 1 | TC
+aa aab aabb | FINITE | 2 | 2,1 | C2 | TC
+aa aab aaBB | FINITE | 2 | 2,1 | C2 | TC
+aa aab abab | FINITE | 2 | 2,1 | C2 | TC
+aa aab abaB | FINITE | 2 | 2,1 | C2 | TC
+aa aab abAb | FINITE | 2 | 2,1 | C2 | TC
+aa aab abAB | FINITE | 2 | 2,1 | C2 | TC
+aa aab abbb | FINITE | 1 | 1,1 | 1 | TC
+aa aab aBaB | FINITE | 2 | 2,1 | C2 | TC
+aa aab aBBB | FINITE | 1 | 1,1 | 1 | TC
+aa aab bbbb | FINITE | 2 | 2,1 | C2 | TC
+aa abb aaaa | FINITE | 4 | 4,1 | C4 | TC
+aa abb aaab | FINITE | 1 | 1,1 | 1 | TC
+aa abb aaaB | FINITE | 1 | 1,1 | 1 | TC
+aa abb aabb | FINITE | 2 | 2,1 | C2 | TC
+aa abb aaBB | FINITE | 2 | 2,1 | C2 | TC
+aa abb abab | FINITE | 2 | 2,1 | C2 | TC
+aa abb abaB | FINITE | 4 | 4,1 | C4 | TC
+aa abb abAb | FINITE | 2 | 2,1 | C2 | TC
+aa abb abAB | FINITE | 4 | 4,1 | C4 | TC
+aa abb abbb | FINITE | 1 | 1,1 | 1 | TC
+aa abb aBaB | FINITE | 2 | 2,1 | C2 | TC
+aa abb aBBB | FINITE | 1 | 1,1 | 1 | TC
+aa abb bbbb | FINITE | 4 | 4,1 | C4 | TC
+aa bbb aaab | FINITE | 1 | 1,1 | 1 | TC
+aa bbb aabb | FINITE | 2 | 2,1 | C2 | TC
+aa bbb abab | FINITE | 6 | 6,1 | S3 | TC
+aa bbb abaB | FINITE | 6 | 6,2 | C6 | TC
+aa bbb abAb | FINITE | 6 | 6,1 | S3 | TC
+aa bbb abAB | FINITE | 6 | 6,2 | C6 | TC
+aa bbb abbb | FINITE | 3 | 3,1 | C3 | TC
+aa aaaaabb | FINITE | 4 | 4,1 | C4 | TC
+aa aaaabab | FINITE | 4 | 4,1 | C4 | TC
+aa aaaabaB | INFINITE | - | - | - | AB
+aa aaaabAb | FINITE | 4 | 4,1 | C4 | TC
+aa aaaabAB | INFINITE | - | - | - | AB
+aa aaaabbb | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa aaabaab | FINITE | 4 | 4,1 | C4 | TC
+aa aaabaaB | INFINITE | - | - | - | AB
+aa aaababb | FINITE | 6 | 6,2 | C6 | TC
+aa aaabaBB | FINITE | 6 | 6,1 | S3 | TC
+aa aaabAAb | FINITE | 4 | 4,1 | C4 | TC
+aa aaabAAB | INFINITE | - | - | - | AB
+aa aaabAbb | FINITE | 6 | 6,2 | C6 | TC
+aa aaabABB | FINITE | 6 | 6,1 | S3 | TC
+aa aaabbbb | FINITE | 8 | 8,1 | C8 | TC
+aa aabaabb | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa aabaaBB | FINITE | 2 | 2,1 | C2 | TC
+aa aababab | FINITE | 6 | 6,2 | C6 | TC
+aa aababaB | FINITE | 2 | 2,1 | C2 | TC
+aa aababAb | FINITE | 6 | 6,2 | C6 | TC
+aa aababAB | FINITE | 2 | 2,1 | C2 | TC
+aa aababbb | FINITE | 8 | 8,1 | C8 | TC
+aa aabaBab | FINITE | 6 | 6,1 | S3 | TC
+aa aabaBAb | FINITE | 6 | 6,1 | S3 | TC
+aa aabaBAB | FINITE | 2 | 2,1 | C2 | TC
+aa aabaBBB | FINITE | 4 | 4,1 | C4 | TC
+aa aabAAbb | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa aabAABB | FINITE | 2 | 2,1 | C2 | TC
+aa aabAbAb | FINITE | 6 | 6,2 | C6 | TC
+aa aabAbAB | FINITE | 2 | 2,1 | C2 | TC
+aa aabAbbb | FINITE | 8 | 8,1 | C8 | TC
+aa aabABAb | FINITE | 6 | 6,1 | S3 | TC
+aa aabABBB | FINITE | 4 | 4,1 | C4 | TC
+aa aabbabb | FINITE | 8 | 8,1 | C8 | TC
+aa aabbaBB | INFINITE | - | - | - | AB
+aa aabbAbb | FINITE | 8 | 8,1 | C8 | TC
+aa aabbABB | INFINITE | - | - | - | AB
+aa aabbbbb | INFINITE | - | - | - | DS 10 [ 0, 0, 0, 0 ]
+aa abababb | FINITE | 8 | 8,1 | C8 | TC
+aa ababaBB | INFINITE | - | - | - | AB
+aa ababAbb | FINITE | 8 | 8,1 | C8 | TC
+aa ababABB | INFINITE | - | - | - | AB
+aa ababbaB | FINITE | 20 | 20,3 | C5 : C4 | TC
+aa ababbAB | FINITE | 20 | 20,3 | C5 : C4 | TC
+aa ababbbb | FINITE | 30 | 30,1 | C5 x S3 | TC
+aa abaBABB | FINITE | 20 | 20,3 | C5 : C4 | TC
+aa abaBBBB | FINITE | 30 | 30,2 | C3 x D10 | TC
+aa abAbabb | FINITE | 8 | 8,1 | C8 | TC
+aa abAbaBB | INFINITE | - | - | - | AB
+aa abAbbAB | FINITE | 20 | 20,3 | C5 : C4 | TC
+aa abAbbbb | FINITE | 30 | 30,1 | C5 x S3 | TC
+aa abABBBB | FINITE | 30 | 30,2 | C3 x D10 | TC
+aa abbabbb | FINITE | 10 | 10,2 | C10 | TC
+aa abbaBBB | FINITE | 10 | 10,1 | D10 | TC
+aa abbAbbb | FINITE | 10 | 10,2 | C10 | TC
+aa abbABBB | FINITE | 10 | 10,1 | D10 | TC
+aa abbbbbb | FINITE | 12 | 12,2 | C12 | TC
+aaa aab aaB | FINITE | 1 | 1,1 | 1 | TC
+aaa aab abb | FINITE | 3 | 3,1 | C3 | TC
+aaa aab aBB | FINITE | 1 | 1,1 | 1 | TC
+aaa aab bbb | FINITE | 3 | 3,1 | C3 | TC
+aaa abb aBB | FINITE | 2 | 2,1 | C2 | TC
+aab aaB abb | FINITE | 1 | 1,1 | 1 | TC
+aaa aaaabb | FINITE | 6 | 6,2 | C6 | TC
+aaa aaabab | FINITE | 6 | 6,2 | C6 | TC
+aaa aaabaB | INFINITE | - | - | - | AB
+aaa aaabAb | FINITE | 6 | 6,2 | C6 | TC
+aaa aaabAB | INFINITE | - | - | - | AB
+aaa aaabbb | INFINITE | - | - | - | DS 9 [ 0, 0, 0, 0 ]
+aaa aabaab | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aaa aabaaB | INFINITE | - | - | - | AB
+aaa aababb | FINITE | 27 | 27,4 | C9 : C3 | TC
+aaa aabaBB | FINITE | 21 | 21,1 | C7 : C3 | TC
+aaa aabAAb | FINITE | 6 | 6,2 | C6 | TC
+aaa aabAAB | INFINITE | - | - | - | AB
+aaa aabAbb | FINITE | 9 | 9,1 | C9 | TC
+aaa aabABB | FINITE | 24 | 24,3 | SL(2,3) | TC
+aaa aabbbb | FINITE | 12 | 12,2 | C12 | TC
+aaa ababab | INFINITE | - | - | - | DS 9 [ 0, 0, 0, 0 ]
+aaa ababaB | FINITE | 24 | 24,3 | SL(2,3) | TC
+aaa ababAb | FINITE | 9 | 9,1 | C9 | TC
+aaa ababAB | FINITE | 21 | 21,1 | C7 : C3 | TC
+aaa ababbb | FINITE | 36 | 36,6 | C3 x (C3 : C4) | TC
+aaa abaBAB | FINITE | 24 | 24,3 | SL(2,3) | TC
+aaa abaBBB | FINITE | 144 | 144,121 | C3 x (C2 . S4 = SL(2,3) . C2) | TC
+aaa abAbbb | FINITE | 84 | 84,2 | C4 x (C7 : C3) | TC
+aaa abABBB | FINITE | 78 | 78,2 | C2 x (C13 : C3) | TC
+aaa abbabb | INFINITE | - | - | - | DS 12 [ 0, 0, 0, 0 ]
+aaa abbaBB | INFINITE | - | - | - | AB
+aaa abbAbb | INFINITE | - | - | - | DS 12 [ 0, 0 ]
+aaa abbABB | INFINITE | - | - | - | AB
+aaa abbbbb | FINITE | 15 | 15,1 | C15 | TC
+aab aaaaab | FINITE | 3 | 3,1 | C3 | TC
+aab aaaaaB | FINITE | 7 | 7,1 | C7 | TC
+aab aaaabb | INFINITE | - | - | - | AB
+aab aaaaBB | FINITE | 8 | 8,1 | C8 | TC
+aab aaabab | INFINITE | - | - | - | AB
+aab aaabaB | FINITE | 4 | 4,1 | C4 | TC
+aab aaabAb | FINITE | 2 | 2,1 | C2 | TC
+aab aaabAB | FINITE | 2 | 2,1 | C2 | TC
+aab aaabbb | FINITE | 3 | 3,1 | C3 | TC
+aab aaaBaB | FINITE | 8 | 8,1 | C8 | TC
+aab aaaBAB | FINITE | 6 | 6,2 | C6 | TC
+aab aaaBBB | FINITE | 9 | 9,1 | C9 | TC
+aab aabaab | INFINITE | - | - | - | AB
+aab aabaaB | FINITE | 4 | 4,1 | C4 | TC
+aab aababb | FINITE | 3 | 3,1 | C3 | TC
+aab aabaBB | FINITE | 5 | 5,1 | C5 | TC
+aab aabAAb | FINITE | 4 | 4,1 | C4 | TC
+aab aabAAB | INFINITE | - | - | - | AB
+aab aabAbb | FINITE | 5 | 5,1 | C5 | TC
+aab aabABB | FINITE | 3 | 3,1 | C3 | TC
+aab aabbaB | FINITE | 1 | 1,1 | 1 | TC
+aab aabbAB | FINITE | 1 | 1,1 | 1 | TC
+aab aabbbb | FINITE | 6 | 6,2 | C6 | TC
+aab aaBaaB | FINITE | 8 | 8,1 | C8 | TC
+aab aaBaBB | FINITE | 9 | 9,1 | C9 | TC
+aab aaBABB | FINITE | 7 | 7,1 | C7 | TC
+aab aaBBBB | FINITE | 10 | 10,2 | C10 | TC
+aab ababab | FINITE | 3 | 3,1 | C3 | TC
+aab ababaB | FINITE | 1 | 1,1 | 1 | TC
+aab ababAb | FINITE | 5 | 5,1 | C5 | TC
+aab ababAB | FINITE | 1 | 1,1 | 1 | TC
+aab ababbb | FINITE | 6 | 6,2 | C6 | TC
+aab abaBaB | FINITE | 5 | 5,1 | C5 | TC
+aab abaBAB | FINITE | 3 | 3,1 | C3 | TC
+aab abaBBB | FINITE | 6 | 6,2 | C6 | TC
+aab abAbaB | FINITE | 1 | 1,1 | 1 | TC
+aab abAbAb | FINITE | 7 | 7,1 | C7 | TC
+aab abAbAB | FINITE | 3 | 3,1 | C3 | TC
+aab abAbbb | FINITE | 8 | 8,1 | C8 | TC
+aab abABBB | FINITE | 4 | 4,1 | C4 | TC
+aab abbabb | FINITE | 6 | 6,2 | C6 | TC
+aab abbaBB | FINITE | 2 | 2,1 | C2 | TC
+aab abbAbb | FINITE | 8 | 8,1 | C8 | TC
+aab abbABB | INFINITE | - | - | - | AB
+aab abbbaB | FINITE | 2 | 2,1 | C2 | TC
+aab abbbbb | FINITE | 9 | 9,1 | C9 | TC
+aab aBaBaB | FINITE | 9 | 9,1 | C9 | TC
+aab aBaBBB | FINITE | 10 | 10,2 | C10 | TC
+aab aBBaBB | FINITE | 10 | 10,2 | C10 | TC
+aab aBBBBB | FINITE | 11 | 11,1 | C11 | TC
+aab bbbbbb | FINITE | 12 | 12,2 | C12 | TC
+aaaa aaabb | FINITE | 8 | 8,1 | C8 | TC
+aaaa aabab | FINITE | 8 | 8,1 | C8 | TC
+aaaa aabaB | INFINITE | - | - | - | AB
+aaaa aabAb | FINITE | 8 | 8,1 | C8 | TC
+aaaa aabAB | INFINITE | - | - | - | AB
+aaaa aabbb | INFINITE | - | - | - | DS 12 [ 0, 0 ]
+aaaa ababb | FINITE | 12 | 12,2 | C12 | TC
+aaaa abaBB | FINITE | 96 | 96,67 | SL(2,3) : C4 | TC
+aaaa abAbb | FINITE | 60 | 60,6 | C3 x (C5 : C4) | TC
+aaaa abABB | FINITE | 60 | 60,7 | C15 : C4 | TC
+aaaa abbbb | FINITE | 16 | 16,1 | C16 | TC
+aaab aaaab | FINITE | 1 | 1,1 | 1 | TC
+aaab aaaaB | FINITE | 7 | 7,1 | C7 | TC
+aaab aaabb | FINITE | 3 | 3,1 | C3 | TC
+aaab aaaBB | FINITE | 9 | 9,1 | C9 | TC
+aaab aabab | FINITE | 3 | 3,1 | C3 | TC
+aaab aabaB | FINITE | 3 | 3,1 | C3 | TC
+aaab aabAb | FINITE | 5 | 5,1 | C5 | TC
+aaab aabAB | FINITE | 1 | 1,1 | 1 | TC
+aaab aabbb | FINITE | 7 | 7,1 | C7 | TC
+aaab aaBaB | FINITE | 9 | 9,1 | C9 | TC
+aaab aaBAB | FINITE | 7 | 7,1 | C7 | TC
+aaab aaBBB | FINITE | 11 | 11,1 | C11 | TC
+aaab ababb | FINITE | 7 | 7,1 | C7 | TC
+aaab abaBB | FINITE | 5 | 5,1 | C5 | TC
+aaab abAbb | FINITE | 9 | 9,1 | C9 | TC
+aaab abABB | FINITE | 3 | 3,1 | C3 | TC
+aaab abbaB | FINITE | 1 | 1,1 | 1 | TC
+aaab abbbb | FINITE | 11 | 11,1 | C11 | TC
+aaab aBaBB | FINITE | 11 | 11,1 | C11 | TC
+aaab aBBBB | FINITE | 13 | 13,1 | C13 | TC
+aaab bbbbb | FINITE | 15 | 15,1 | C15 | TC
+aabb aaaaa | FINITE | 10 | 10,2 | C10 | TC
+aabb aaaab | FINITE | 6 | 6,2 | C6 | TC
+aabb aaaaB | FINITE | 10 | 10,2 | C10 | TC
+aabb aaabb | FINITE | 2 | 2,1 | C2 | TC
+aabb aaaBB | FINITE | 10 | 10,2 | C10 | TC
+aabb aabab | FINITE | 2 | 2,1 | C2 | TC
+aabb aabaB | FINITE | 6 | 6,2 | C6 | TC
+aabb aabAb | FINITE | 2 | 2,1 | C2 | TC
+aabb aabAB | FINITE | 2 | 2,1 | C2 | TC
+aabb aaBaB | FINITE | 10 | 10,2 | C10 | TC
+aabb aaBAB | FINITE | 6 | 6,2 | C6 | TC
+abab aaaaa | INFINITE | - | - | - | DS 10 [ 0, 0, 0, 0 ]
+abab aaaab | FINITE | 6 | 6,2 | C6 | TC
+abab aaaaB | FINITE | 10 | 10,2 | C10 | TC
+abab aaabb | FINITE | 6 | 6,1 | S3 | TC
+abab aaaBB | FINITE | 30 | 30,1 | C5 x S3 | TC
+abab aabab | FINITE | 2 | 2,1 | C2 | TC
+abab aabaB | FINITE | 6 | 6,2 | C6 | TC
+abab aabAb | FINITE | 6 | 6,1 | S3 | TC
+abab aabAB | FINITE | 6 | 6,1 | S3 | TC
+abab aaBaB | FINITE | 10 | 10,2 | C10 | TC
+abab aaBAB | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+abaB aaaaa | INFINITE | - | - | - | AB
+abaB aaaab | FINITE | 2 | 2,1 | C2 | TC
+abaB aaabb | FINITE | 12 | 12,1 | C3 : C4 | TC
+abaB aabab | FINITE | 4 | 4,1 | C4 | TC
+abaB aabaB | INFINITE | - | - | - | AB
+abaB aabAb | FINITE | 12 | 12,1 | C3 : C4 | TC
+abaB aabAB | INFINITE | - | - | - | AB
+abaB aabbb | FINITE | 6 | 6,2 | C6 | TC
+abaB ababb | FINITE | 6 | 6,2 | C6 | TC
+abaB abaBB | FINITE | 2 | 2,1 | C2 | TC
+abaB abAbb | FINITE | 6 | 6,2 | C6 | TC
+abaB abABB | FINITE | 2 | 2,1 | C2 | TC
+abaB abbbb | FINITE | 8 | 8,1 | C8 | TC
+abaB bbbbb | FINITE | 10 | 10,2 | C10 | TC
+abAB aaaaa | INFINITE | - | - | - | AB
+abAB aaaab | INFINITE | - | - | - | AB
+abAB aaabb | INFINITE | - | - | - | AB
+abAB aabab | INFINITE | - | - | - | AB
+abAB aabaB | INFINITE | - | - | - | AB
+abAB aabAb | INFINITE | - | - | - | AB
+abAB aabAB | INFINITE | - | - | - | AB
+aa bb cc abc | FINITE | 4 | 4,2 | C2 x C2 | TC
+aa bb aabcc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb aacbc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb aacbC | INFINITE | - | - | - | AB
+aa bb abacc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb abAcc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb abcac | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb abcaC | INFINITE | - | - | - | AB
+aa bb abcAc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bb abcAC | INFINITE | - | - | - | AB
+aa bb abccc | INFINITE | - | - | - | DS 12 [ 0, 0, 0 ]
+aa bb acbcc | INFINITE | - | - | - | DS 12 [ 0, 0, 0 ]
+aa bb acbCC | INFINITE | - | - | - | DS 4 [ 0 ]
+aa aab abcc | FINITE | 4 | 4,1 | C4 | TC
+aa aab aBcc | FINITE | 4 | 4,1 | C4 | TC
+aa aab acbc | FINITE | 4 | 4,1 | C4 | TC
+aa aab acbC | INFINITE | - | - | - | AB
+aa aab acBc | FINITE | 4 | 4,1 | C4 | TC
+aa aab acBC | INFINITE | - | - | - | AB
+aa aab bbcc | INFINITE | - | - | - | DS 4 [ 0 ]
+aa aab bcbc | INFINITE | - | - | - | DS 4 [ 0 ]
+aa aab bcbC | INFINITE | - | - | - | AB
+aa aab bcBc | INFINITE | - | - | - | DS 4 [ 0 ]
+aa aab bcBC | INFINITE | - | - | - | AB
+aa aab bccc | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa abb aacc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa abb abcc | FINITE | 8 | 8,1 | C8 | TC
+aa abb aBcc | FINITE | 8 | 8,1 | C8 | TC
+aa abb acac | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa abb acaC | INFINITE | - | - | - | AB
+aa abb acAc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa abb acAC | INFINITE | - | - | - | AB
+aa abb acbc | FINITE | 8 | 8,1 | C8 | TC
+aa abb acbC | INFINITE | - | - | - | AB
+aa abb acBc | FINITE | 8 | 8,1 | C8 | TC
+aa abb acBC | INFINITE | - | - | - | AB
+aa abb accc | INFINITE | - | - | - | DS 12 [ 0, 0 ]
+aa abb bbcc | INFINITE | - | - | - | DS 8 [ 0 ]
+aa abb bcbc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa abb bcbC | INFINITE | - | - | - | AB
+aa abb bcBc | INFINITE | - | - | - | DS 8 [ 0 ]
+aa abb bcBC | INFINITE | - | - | - | AB
+aa abb bccc | FINITE | 12 | 12,2 | C12 | TC
+aa abc aabc | INFINITE | - | - | - | AB
+aa abc aabC | FINITE | 4 | 4,1 | C4 | TC
+aa abc aaBC | INFINITE | - | - | - | AB
+aa abc aacb | INFINITE | - | - | - | AB
+aa abc aacB | FINITE | 4 | 4,1 | C4 | TC
+aa abc aaCB | INFINITE | - | - | - | AB
+aa abc abac | INFINITE | - | - | - | AB
+aa abc abaC | FINITE | 4 | 4,1 | C4 | TC
+aa abc abAc | INFINITE | - | - | - | AB
+aa abc abAC | FINITE | 4 | 4,1 | C4 | TC
+aa abc abbc | FINITE | 2 | 2,1 | C2 | TC
+aa abc abbC | FINITE | 6 | 6,2 | C6 | TC
+aa abc abcb | FINITE | 2 | 2,1 | C2 | TC
+aa abc abcB | FINITE | 2 | 2,1 | C2 | TC
+aa abc abCb | FINITE | 6 | 6,2 | C6 | TC
+aa abc abCB | FINITE | 2 | 2,1 | C2 | TC
+aa abc abCC | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa abc aBaC | INFINITE | - | - | - | AB
+aa abc aBBC | FINITE | 6 | 6,1 | S3 | TC
+aa abc aBcb | FINITE | 6 | 6,1 | S3 | TC
+aa abc aBcB | FINITE | 6 | 6,2 | C6 | TC
+aa abc aBCb | FINITE | 6 | 6,1 | S3 | TC
+aa abc aBCB | FINITE | 2 | 2,1 | C2 | TC
+aa abc acAb | INFINITE | - | - | - | AB
+aa abc acAB | FINITE | 4 | 4,1 | C4 | TC
+aa abc acbb | FINITE | 6 | 6,1 | S3 | TC
+aa abc acBB | FINITE | 6 | 6,2 | C6 | TC
+aa abc accB | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa abc aCBB | FINITE | 2 | 2,1 | C2 | TC
+aa abc bbbc | FINITE | 4 | 4,1 | C4 | TC
+aa abc bbbC | FINITE | 8 | 8,1 | C8 | TC
+aa abc bbcc | INFINITE | - | - | - | AB
+aa abc bbCC | FINITE | 16 | 16,6 | C8 : C2 | TC
+aa abc bcbc | INFINITE | - | - | - | AB
+aa abc bcbC | INFINITE | - | - | - | DS 4 [ 0 ]
+aa abc bcBC | INFINITE | - | - | - | AB
+aa abc bCbC | INFINITE | - | - | - | DS 8 [ 0, 0 ]
+aa bbb abcc | INFINITE | - | - | - | DS 12 [ 0, 0, 0, 0 ]
+aa bbb acbc | INFINITE | - | - | - | DS 12 [ 0, 0, 0, 0 ]
+aa bbb acbC | INFINITE | - | - | - | AB
+aa bbc aaac | FINITE | 4 | 4,1 | C4 | TC
+aa bbc aabc | FINITE | 2 | 2,1 | C2 | TC
+aa bbc aabC | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aa bbc aacc | INFINITE | - | - | - | DS 8 [ 0, 0, 0 ]
+aa bbc abac | FINITE | 6 | 6,1 | S3 | TC
+aa bbc abaC | FINITE | 6 | 6,2 | C6 | TC
+aa bbc abAc | FINITE | 6 | 6,1 | S3 | TC
+aa bbc abAC | FINITE | 6 | 6,2 | C6 | TC
+aa bbc abbc | INFINITE | - | - | - | AB
+aa bbc abbC | FINITE | 8 | 8,1 | C8 | TC
+aa bbc abcb | INFINITE | - | - | - | AB
+aa bbc abcB | FINITE | 4 | 4,1 | C4 | TC
+aa bbc abcc | FINITE | 6 | 6,2 | C6 | TC
+aa bbc abCb | FINITE | 8 | 8,1 | C8 | TC
+aa bbc abCC | FINITE | 10 | 10,2 | C10 | TC
+aa bbc acac | INFINITE | - | - | - | DS 8 [ 0, 0 ]
+aa bbc acaC | INFINITE | - | - | - | AB
+aa bbc acAc | INFINITE | - | - | - | DS 8 [ 0, 0 ]
+aa bbc acAC | INFINITE | - | - | - | AB
+aa bbc acbc | FINITE | 6 | 6,2 | C6 | TC
+aa bbc acbC | FINITE | 2 | 2,1 | C2 | TC
+aa bbc acBc | FINITE | 10 | 10,2 | C10 | TC
+aa bbc accc | FINITE | 12 | 12,2 | C12 | TC
+aaa aab bcc | FINITE | 6 | 6,2 | C6 | TC
+aaa abb acc | INFINITE | - | - | - | DS 12 [ 0 ]
+aaa abb bcc | FINITE | 12 | 12,2 | C12 | TC
+aaa abc abC | INFINITE | - | - | - | DS 6 [ 0, 0 ]
+aaa abc aBC | INFINITE | - | - | - | AB
+aaa abc acb | INFINITE | - | - | - | AB
+aaa abc acB | FINITE | 6 | 6,2 | C6 | TC
+aaa abc aCB | INFINITE | - | - | - | AB
+aaa abc bbc | FINITE | 3 | 3,1 | C3 | TC
+aaa abc bbC | FINITE | 9 | 9,1 | C9 | TC
+aab aaB acc | FINITE | 8 | 8,1 | C8 | TC
+aab aaB bcc | INFINITE | - | - | - | DS 8 [ 0 ]
+aab aac abc | FINITE | 3 | 3,1 | C3 | TC
+aab aac abC | FINITE | 1 | 1,1 | 1 | TC
+aab aac aBC | FINITE | 5 | 5,1 | C5 | TC
+aab aac bbc | FINITE | 6 | 6,2 | C6 | TC
+aab aac bbC | FINITE | 2 | 2,1 | C2 | TC
+aab abb acc | FINITE | 6 | 6,2 | C6 | TC
+aab abc abC | FINITE | 2 | 2,1 | C2 | TC
+aab abc aBc | FINITE | 4 | 4,1 | C4 | TC
+aab abc aBC | FINITE | 2 | 2,1 | C2 | TC
+aab abc acb | INFINITE | - | - | - | AB
+aab abc acB | FINITE | 4 | 4,1 | C4 | TC
+aab abc acc | FINITE | 3 | 3,1 | C3 | TC
+aab abc aCb | FINITE | 2 | 2,1 | C2 | TC
+aab abc aCB | FINITE | 2 | 2,1 | C2 | TC
+aab abc aCC | FINITE | 1 | 1,1 | 1 | TC
+aab abc bbC | FINITE | 5 | 5,1 | C5 | TC
+aab abc bcc | INFINITE | - | - | - | AB
+aab abc bCC | FINITE | 4 | 4,1 | C4 | TC
+aab aBB acc | FINITE | 10 | 10,2 | C10 | TC
+aab aBc aBC | FINITE | 6 | 6,2 | C6 | TC
+aab aBc acB | INFINITE | - | - | - | AB
+aab aBc aCB | FINITE | 6 | 6,2 | C6 | TC
+aab aBc aCC | FINITE | 7 | 7,1 | C7 | TC
+aab aBc bcc | FINITE | 8 | 8,1 | C8 | TC
+aab acc bbc | FINITE | 9 | 9,1 | C9 | TC
+aab acc bbC | FINITE | 7 | 7,1 | C7 | TC
+abc abC aBc | INFINITE | - | - | - | DS 4 [ 0 ]
+abc abC acb | INFINITE | - | - | - | AB
+abc aBC acB | FINITE | 8 | 8,4 | Q8 | TC
