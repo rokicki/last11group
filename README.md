@@ -76,3 +76,9 @@ their results are read from `hard/hard.txt`.
     results/            classification and summary
     hard/               the two length-11 presentations that need more
     doc/impetus.txt     the question
+
+## Machine-checked proof for the hardest case
+
+For `aaa, abaBABBB` (order 86184) the key relator is proved in Lean 4: see
+`lean/README.md` and run `lean/verify.sh`.
+

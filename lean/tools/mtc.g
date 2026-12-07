@@ -1,0 +1,12 @@
+f:=FreeGroup("a","b");; a:=f.1;; b:=f.2;;
+G:=f/[a^3, a*b*a^-1*b^3*a*b^-1];;
+A:=G.1;; B:=G.2;;
+z:=B*A*B^-1*A^-1;; g:=A*B^-1*A*B^3;;
+S:=Subgroup(G,[z,g]);;
+aug:=AugmentedCosetTableMtc(G,S,2,"_x");;
+Print(RecNames(aug),"\n");
+for nm in ["n","A","from","one","index","offset","defcount","useAddition","subgens","secount","subgword","isCyclicMtcTable","isAbelianizedMtcTable"] do Print(nm," = ",aug.(nm),"\n"); od;
+Print("rels = ",aug.rels,"\n");
+Print("ct = ",aug.ct,"\n");
+Print("aug = ",aug.aug,"\n");
+Print("secondary = ",aug.secondary,"\n");

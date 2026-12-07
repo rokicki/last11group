@@ -1,3 +1,7 @@
 results/_*
 __pycache__/
 *.pyc
+lean/.lake/
+lean/lake-manifest.json
+data/*.tmp
+data/*.err

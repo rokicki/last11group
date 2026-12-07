@@ -38,6 +38,8 @@
 #include <cstdio>
 #include <cstdlib>
 #include <cstring>
+#include <memory>
+#include <unordered_set>
 #include <string>
 #include <thread>
 #include <unordered_set>
@@ -71,6 +73,72 @@ static bool prov = false;
 static FILE *provF = nullptr;
 static vector<uint64_t> ruleSer;
 static uint64_t nextSer = 0;
+// Second pass ("-cone file -chain out"): the needed serials are known.  Every
+// worker-local rule gets an auxiliary id (>= AUXBASE) and is recorded with its
+// direct dependencies, so that each recorded lemma follows from its
+// dependencies by one elementary completion step.  Only needed lemmas (and the
+// auxiliary lemmas they depend on) are written, as text.
+static const uint64_t AUXBASE = 1ULL << 39;
+static bool provAux = false;
+static FILE *chainF = nullptr;
+static vector<bool> coneSet;
+static std::atomic<uint64_t> auxCtr{0};
+struct AuxRec {
+  uint64_t id;
+  vector<uint8_t> l, r;
+  Dp d;
+};
+typedef std::shared_ptr<vector<AuxRec>> Pack;
+static std::unordered_set<uint64_t> auxWritten;
+static inline bool inCone(uint64_t ser) { return ser < coneSet.size() && coneSet[ser]; }
+static void chainWord(const vector<uint8_t> &w) {
+  if (w.empty()) fputc('-', chainF);
+  for (uint8_t c : w) fputc("aAbB"[c], chainF);
+}
+static void chainDeps(const Dp &d) {
+  for (uint64_t x : d) fprintf(chainF, " %llu", (unsigned long long)x);
+  fputc('\n', chainF);
+}
+// write the auxiliary lemmas that the dependencies d need (dependencies first)
+static void chainAux(const Dp &d, const vector<Pack> &packs) {
+  vector<pair<const AuxRec *, size_t>> st;
+  auto find = [&](uint64_t id) -> const AuxRec * {
+    for (auto &p : packs) {
+      if (p->empty() || id < p->front().id || id > p->back().id) continue;
+      auto it = lower_bound(p->begin(), p->end(), id, [](const AuxRec &a, uint64_t v) { return a.id < v; });
+      if (it != p->end() && it->id == id) return &*it;
+    }
+    fprintf(stderr, "internal error: auxiliary lemma %llu not in any pack\n", (unsigned long long)id);
+    exit(1);
+  };
+  auto push = [&](uint64_t id) {
+    if (id < AUXBASE || auxWritten.count(id)) return;
+    st.push_back(make_pair(find(id), (size_t)0));
+  };
+  for (uint64_t x : d) {
+    push(x);
+    while (!st.empty()) {
+      const AuxRec *a = st.back().first;
+      size_t &i = st.back().second;
+      if (auxWritten.count(a->id)) {
+        st.pop_back();
+        continue;
+      }
+      if (i < a->d.size()) {
+        uint64_t y = a->d[i++];
+        push(y);
+        continue;
+      }
+      auxWritten.insert(a->id);
+      fprintf(chainF, "X %llu ", (unsigned long long)a->id);
+      chainWord(a->l);
+      fputc(' ', chainF);
+      chainWord(a->r);
+      chainDeps(a->d);
+      st.pop_back();
+    }
+  }
+}
 static inline void dnorm(Dp &d) {
   sort(d.begin(), d.end());
   d.erase(unique(d.begin(), d.end()), d.end());
@@ -94,7 +162,22 @@ static void provDeps(const Dp &d) {
   for (uint64_t x : d) fwrite(&x, 5, 1, provF);
 }
 // type 'R': new rule; 'N': new right-hand side for an existing rule
-static void provRule(char type, uint64_t ser, const W &l, const W &r, const Dp &d) {
+static void provRule(char type, uint64_t ser, const W &l, const W &r, const Dp &d,
+                     const vector<Pack> *packs = nullptr) {
+  if (provAux) {
+    if (!inCone(ser)) return;
+    static const vector<Pack> none;
+    chainAux(d, packs ? *packs : none);
+    if (type == 'R') {
+      fprintf(chainF, "R %llu ", (unsigned long long)ser);
+      chainWord(l);
+      fputc(' ', chainF);
+    } else
+      fprintf(chainF, "N %llu ", (unsigned long long)ser);
+    chainWord(r);
+    chainDeps(d);
+    return;
+  }
   fputc(type, provF);
   fwrite(&ser, 8, 1, provF);
   provWords(l, r);
@@ -156,6 +239,7 @@ struct LRule {
   W l, r;
   bool alive;
   Dp d;
+  uint64_t aux = 0;
 };
 struct Ov {
   size_t nloc = 0;
@@ -163,6 +247,8 @@ struct Ov {
   vector<LRule> lr;
   vector<rid> killed;
   bool bailed = false;
+  Pack pack;             // this job's auxiliary lemmas (filled at the end)
+  vector<Pack> inPacks;  // packs the job's source equations depend on
 };
 static thread_local Ov *ov = nullptr;
 static inline uint64_t fgetAt(const uint8_t *b, sid s, int i) {
@@ -605,6 +691,7 @@ static void buildDFA() {
 struct Scratch {
   W in, st, u, v, path, a, b, t1, t2;
   Dp used;
+  Dp vd; // rules used by checkRule to reduce the RHS it leaves in v
   vector<sid> ss;
   vector<int32_t> sl;
   Ov ov;
@@ -677,7 +764,8 @@ static bool reduce(W &w, Scratch &s) {
     } else {
       const LRule &x = o->lr[~tl];
       if (prov) {
-        s.used.insert(s.used.end(), x.d.begin(), x.d.end());
+        if (provAux) s.used.push_back(x.aux);
+        else s.used.insert(s.used.end(), x.d.begin(), x.d.end());
         if (s.used.size() > 100000) dnorm(s.used);
       }
       pop = x.l.size() - 1;
@@ -728,10 +816,12 @@ struct Cand {
   rid k;
   W a, b;
   Dp d;
+  vector<Pack> packs;
 };
 struct TodoE {
   W a, b;
   Dp d;
+  vector<Pack> packs;
 };
 static bool useSkip = true, invClose = true;
 
@@ -749,17 +839,44 @@ static void beginLocal(Scratch &s) {
   o.lr.clear();
   o.killed.clear();
   o.bailed = false;
+  if (provAux) {
+    o.pack = std::make_shared<vector<AuxRec>>();
+    o.inPacks.clear();
+  }
   ov = &o;
   newState();
   for (int c = 0; c < 4; c++) trs(0, c, 0, false);
 }
-static void endLocal(rid k, Scratch &s, vector<Cand> &out) {
+static void endLocal(rid k, Scratch &s, vector<Cand> &out, size_t out0 = 0) {
   for (auto &x : s.ov.lr)
     if (x.alive) out.push_back(Cand{RULE, k, x.l, x.r, x.d});
+  if (provAux) {
+    Ov &o = s.ov;
+    // a rule proposed as it stands is the auxiliary lemma itself
+    {
+      size_t ci = out.size();
+      for (size_t i = o.lr.size(); i-- > 0;)
+        if (o.lr[i].alive) {
+          ci--;
+          out[ci].d.assign(1, o.lr[i].aux);
+        }
+    }
+    for (auto &x : o.lr) o.pack->push_back(AuxRec{x.aux, x.l, x.r, x.d});
+    vector<Pack> all(o.inPacks);
+    if (!o.pack->empty()) all.push_back(o.pack);
+    for (size_t i = out0; i < out.size(); i++)
+      if ((out[i].type == RULE || out[i].type == EQ) && out[i].packs.empty()) out[i].packs = all;
+    o.pack.reset();
+    o.inPacks.clear();
+  }
   ov = nullptr;
 }
-static void propose(W a, W b, rid k, Scratch &s, vector<Cand> &out, const Dp &d0 = Dp()) {
+static void propose(W a, W b, rid k, Scratch &s, vector<Cand> &out, const Dp &d0 = Dp(),
+                    const vector<Pack> *p0 = nullptr) {
   Ov &o = s.ov;
+  if (provAux && p0)
+    for (auto &p : *p0)
+      if (find(o.inPacks.begin(), o.inPacks.end(), p) == o.inPacks.end()) o.inPacks.push_back(p);
   vector<TodoE> todo;
   todo.push_back(TodoE{a, b, d0});
   while (!todo.empty()) {
@@ -793,11 +910,16 @@ static void propose(W a, W b, rid k, Scratch &s, vector<Cand> &out, const Dp &d0
     }
     rid id = (rid)o.lr.size();
     o.lr.push_back(LRule{l, r, true, d});
+    if (provAux) {
+      o.lr.back().aux = AUXBASE + auxCtr.fetch_add(1);
+      d.assign(1, o.lr.back().aux); // what follows from this rule depends on it alone
+    }
     if (!dfaInsert(l, id)) {
       fprintf(stderr, "internal error: local insertion of a reducible lhs\n");
       exit(1);
     }
-    for (rid j : o.killed) todo.push_back(TodoE{o.lr[j].l, o.lr[j].r, o.lr[j].d});
+    for (rid j : o.killed)
+      todo.push_back(TodoE{o.lr[j].l, o.lr[j].r, provAux ? Dp(1, o.lr[j].aux) : o.lr[j].d});
     o.killed.clear();
     if (o.nloc > ovLimit) o.bailed = true;
     if (invClose && l.size() >= 2) {
@@ -820,6 +942,7 @@ static bool checkRule(rid k, Scratch &s, vector<Cand> &out) {
   getRhs(k, s.v);
   size_t n = s.u.size();
   if (prov) s.used.clear();
+  s.vd.clear();
   if (n >= 2) {
     // The equation of a rule found reducible is rebuilt from the reduced
     // part: reducing the whole LHS could apply the rule itself (it is still
@@ -857,6 +980,9 @@ static bool checkRule(rid k, Scratch &s, vector<Cand> &out) {
     if (prov) {
       d = s.used;
       dnorm(d);
+      // the overlaps of k are formed with this reduced RHS, whether or not
+      // the update itself is accepted by the merge
+      s.vd = d;
     }
     out.push_back(Cand{NEWRHS, k, s.v, W(), d});
   }
@@ -881,6 +1007,7 @@ struct Gen {
         d = s.used;
         d.push_back(ruleSer[k]);
         d.push_back(ruleSer[j]);
+        d.insert(d.end(), s.vd.begin(), s.vd.end());
       }
       propose(s.a, s.b, k, s, out, d);
     }
@@ -1152,7 +1279,7 @@ static void failCand(const Cand &c, rid j, bool atEnd) {
     }
   }
   nslow++;
-  retryList.push_back(TodoE{c.a, c.b, c.d});
+  retryList.push_back(TodoE{c.a, c.b, c.d, c.packs});
 }
 static size_t shortLen = 36, shortAfter = 1000000;
 static const char *dumpFile = nullptr;
@@ -1198,7 +1325,7 @@ static void mergeCand(const Cand &c) {
     if (ok) {
       nalive++;
       nfast++;
-      if (prov) provRule('R', nextSer++, c.a, c.b, c.d);
+      if (prov) provRule('R', nextSer++, c.a, c.b, c.d, &c.packs);
       if (c.a.size() + c.b.size() <= shortLen && rules.size() > shortAfter) {
         // a short consequence found late is worth knowing about
         printf("SHORT %zu rule#%zu ", c.a.size() + c.b.size(), rules.size() - 1);
@@ -1223,9 +1350,9 @@ static void mergeCand(const Cand &c) {
       }
     }
     nslow++;
-    retryList.push_back(TodoE{c.a, c.b, c.d});
+    retryList.push_back(TodoE{c.a, c.b, c.d, c.packs});
   } else if (c.type == EQ) {
-    retryList.push_back(TodoE{c.a, c.b, c.d});
+    retryList.push_back(TodoE{c.a, c.b, c.d, c.packs});
   } else if (c.type == KILL) {
     if (rules[c.k].alive) {
       rules[c.k].alive = 0;
@@ -1398,7 +1525,7 @@ static void retryRounds() {
     parallelFor(nch, [&](size_t ci, Scratch &s) {
       beginLocal(s);
       for (size_t i = ci * CH; i < cur.size() && i < (ci + 1) * CH; i++)
-        propose(cur[i].a, cur[i].b, -1, s, outs[ci], cur[i].d);
+        propose(cur[i].a, cur[i].b, -1, s, outs[ci], cur[i].d, &cur[i].packs);
       endLocal(-1, s, outs[ci]);
     });
     double tr1 = now();
@@ -1520,6 +1647,29 @@ int main(int argc, char **argv) {
     else if (!strcmp(argv[i], "-shortafter")) shortAfter = atol(argv[++i]);
     else if (!strcmp(argv[i], "-histo")) histo = true;
     else if (!strcmp(argv[i], "-dump")) dumpFile = argv[++i];
+    else if (!strcmp(argv[i], "-cone")) {
+      // file of needed serials (first column), from provtrim -out
+      FILE *cf = fopen(argv[++i], "r");
+      if (!cf) {
+        fprintf(stderr, "cannot open cone file\n");
+        exit(1);
+      }
+      static char cb[1 << 16];
+      while (fgets(cb, sizeof cb, cf)) {
+        uint64_t x = strtoull(cb, nullptr, 10);
+        if (x >= coneSet.size()) coneSet.resize(x + 1, false);
+        coneSet[x] = true;
+      }
+      fclose(cf);
+    } else if (!strcmp(argv[i], "-chain")) {
+      prov = provAux = true;
+      chainF = fopen(argv[++i], "w");
+      if (!chainF) {
+        fprintf(stderr, "cannot open chain file\n");
+        exit(1);
+      }
+      setvbuf(chainF, nullptr, _IOFBF, 1 << 24);
+    }
     else if (!strcmp(argv[i], "-prov")) {
       prov = true;
       provF = fopen(argv[++i], "wb");
@@ -1575,7 +1725,11 @@ int main(int argc, char **argv) {
         reduce(w, ms);
         if (w.empty()) {
           goalDone[g] = 1;
-          if (prov) {
+          if (provAux) {
+            dnorm(ms.used);
+            fprintf(chainF, "G %s", goals[g].first.c_str());
+            chainDeps(ms.used);
+          } else if (prov) {
             dnorm(ms.used);
             fputc('G', provF);
             uint16_t nl = (uint16_t)goals[g].first.size();
@@ -1947,6 +2101,7 @@ int main(int argc, char **argv) {
   printf("secs=%.1f\n", secs());
   fflush(stdout);
   if (provF) fclose(provF);
+  if (chainF) fclose(chainF);
   if (nthreads > 1) threadPool.shutdown();
   return 0;
 }

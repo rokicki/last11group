@@ -43,7 +43,19 @@ Steps 1-3 are small computations (GAP, ACE, KBMAG).  Step 4 was done with
 (34 GB and about 25 minutes on 18 cores; prints `confluent: 32563 rules, order 86184`).
 
 Status of step 4 (2026-12-06): reproduced by five kbx runs (two versions of the
-code, two generator orderings).  Confirmation by an independent program is in
-progress.
+code, two generator orderings), and confirmed independently of kbx: an explicit
+derivation of the length-22 relator `ABABABBabbABAbaBABaBaB` from the three
+relators of G + z^171 (3,848,693 lemmas, 11,759,350 rewrite steps) is accepted
+by a checker whose soundness is proved in Lean 4.  With that relator added,
+coset enumeration gives order 86184 at once, and z^171 = 1 holds there.
 
 So H(9,4) = C19 x PSL(2,8), of order 9576.
+
+## Machine-checked proof
+
+`../lean/` contains a Lean 4 proof (core library only) that the length-22
+relator `ABABABBabbABAbaBABaBaB` holds in every group with elements a, b
+satisfying `aaa` and `abAbbbaB`, together with the certificates it runs on;
+see `../lean/README.md`.  It does not rely on kbx, GAP, or on steps 2 and 5
+above.  With that relator added, coset enumeration gives order 86184.
+

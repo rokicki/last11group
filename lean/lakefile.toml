@@ -1,0 +1,13 @@
+name = "kbcheck"
+defaultTargets = ["kbcheck", "fullcheck"]
+
+[[lean_lib]]
+name = "KBCheck"
+
+[[lean_exe]]
+name = "kbcheck"
+root = "Main"
+
+[[lean_exe]]
+name = "fullcheck"
+root = "FullMain"

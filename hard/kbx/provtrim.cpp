@@ -44,10 +44,11 @@ static string word(size_t wp, uint32_t from, uint32_t len) {
 }
 int main(int argc, char **argv) {
   vector<string> want;
-  const char *outf = nullptr;
+  const char *outf = nullptr, *fullf = nullptr;
   for (int i = 2; i < argc; i++) {
     if (!strcmp(argv[i], "-goal")) want.push_back(argv[++i]);
     else if (!strcmp(argv[i], "-out")) outf = argv[++i];
+    else if (!strcmp(argv[i], "-full")) fullf = argv[++i];
   }
   int fd = open(argv[1], O_RDONLY);
   struct stat st;
@@ -140,6 +141,43 @@ int main(int argc, char **argv) {
                       word(r.words, r.ll, r.rl).c_str());
     }
   if (of) fclose(of);
+  // -full file: every needed record in log order, with its dependencies:
+  //   R serial lhs rhs deps...      N serial newrhs deps...
+  if (fullf) {
+    FILE *ff = fopen(fullf, "w");
+    size_t q = 0;
+    while (q < msz) {
+      char t = (char)m[q];
+      if (t == 'G') {
+        uint32_t nl = (uint32_t)rd(q + 1, 2);
+        uint32_t nd = (uint32_t)rd(q + 3 + nl, 4);
+        string name((const char *)m + q + 3, nl);
+        bool use = want.empty();
+        for (auto &w : want)
+          if (w == name) use = true;
+        if (use) {
+          fprintf(ff, "G %s", name.c_str());
+          for (uint32_t i = 0; i < nd; i++)
+            fprintf(ff, " %llu", (unsigned long long)rd(q + 3 + nl + 4 + 5 * (size_t)i, 5));
+          fprintf(ff, "\n");
+        }
+        q = q + 3 + nl + 4 + 5 * (size_t)nd;
+        continue;
+      }
+      Rec r = parse(q);
+      if (need[r.ser]) {
+        if (t == 'R')
+          fprintf(ff, "R %llu %s %s", (unsigned long long)r.ser, word(r.words, 0, r.ll).c_str(),
+                  r.rl ? word(r.words, r.ll, r.rl).c_str() : "-");
+        else
+          fprintf(ff, "N %llu %s", (unsigned long long)r.ser, r.rl ? word(r.words, r.ll, r.rl).c_str() : "-");
+        for (uint32_t i = 0; i < r.nd; i++) fprintf(ff, " %llu", (unsigned long long)rd(r.deps + 5 * (size_t)i, 5));
+        fprintf(ff, "\n");
+      }
+      q = r.next;
+    }
+    fclose(ff);
+  }
   printf("cone rules by position in the run (20 equal slices of the serial range):");
   for (int i = 0; i < NB; i++) printf(" %llu", (unsigned long long)hb[i]);
   printf("\nlast cone serial %llu; longest cone relator %llu letters\n", (unsigned long long)maxser,

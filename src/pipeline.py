@@ -14,6 +14,9 @@ root = os.path.dirname(here)
 os.chdir(root)
 N = int(sys.argv[1]) if len(sys.argv) > 1 else 11
 jobs = sys.argv[2] if len(sys.argv) > 2 else "8"
+# the enumeration is pure Python and about three times faster under pypy3
+import shutil
+PY = os.environ.get("PYPY") or shutil.which("pypy3") or sys.executable
 os.makedirs("data", exist_ok=True)
 os.makedirs("results", exist_ok=True)
 hard = {}
@@ -24,7 +27,7 @@ for n in range(1, N + 1):
     pres = f"data/pres{n}.txt"
     if not os.path.exists(pres):
         with open(pres, "w") as f:
-            subprocess.run([sys.executable, f"{here}/enumerate.py", str(n)], stdout=f, check=True)
+            subprocess.run([PY, f"{here}/enumerate.py", str(n)], stdout=f, check=True)
     lines = [l.strip() for l in open(pres) if l.strip()]
     out = f"results/class{n}.txt"
     if not lines:
