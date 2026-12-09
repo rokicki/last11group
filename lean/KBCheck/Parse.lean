@@ -52,4 +52,34 @@ def readCert (file : String) : IO (Except String (List Word × Array Lemma × Na
     | none => return .error s!"bad lemma line: {ln.take 80}"
   return .ok (rels, ms, nsteps)
 
+def parseRef (s : String) : Option (Bool × Nat) :=
+  let (neg, t) := if s.startsWith "-" then (true, (s.drop 1).toString) else (false, s)
+  match t.toNat? with
+  | some (n + 1) => some (neg, n)
+  | _ => none
+
+/-- A line `WORD i j U` of a relator list (lines are numbered from 1). -/
+def parseRLine (line : String) : Option RLine :=
+  match line.splitOn " " with
+  | [w, i, j, u] => do
+    let w ← parseWord w
+    let (sa, ia) ← parseRef i
+    let (sb, ib) ← parseRef j
+    let u ← parseWord u
+    pure { word := w, sa := sa, ia := ia, sb := sb, ib := ib, u := u }
+  | _ => none
+
+/-- Read a relator list: the given relators (lines with one field), then the derived lines. -/
+def readRel (file : String) : IO (Except String (List Word × Array RLine)) := do
+  let text ← IO.FS.readFile file
+  let lines := (text.splitOn "\n").filter (· ≠ "")
+  let given := lines.takeWhile fun ln => !ln.contains ' '
+  let some rels := given.mapM parseWord | return .error "bad given relator"
+  let mut ms : Array RLine := #[]
+  for ln in lines.drop given.length do
+    match parseRLine ln with
+    | some m => ms := ms.push m
+    | none => return .error s!"bad line: {ln.take 80}"
+  return .ok (rels, ms)
+
 end KBCheck

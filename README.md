@@ -80,5 +80,6 @@ their results are read from `hard/hard.txt`.
 ## Machine-checked proof for the hardest case
 
 For `aaa, abaBABBB` (order 86184) the key relator is proved in Lean 4: see
-`lean/README.md` and run `lean/verify.sh`.
+`lean/README.md` and run `lean/verify.sh`.  The same derivation can be checked
+with a 40-line Python script: see `hard/proof/README.md`.
 

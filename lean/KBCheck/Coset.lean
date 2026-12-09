@@ -30,8 +30,8 @@ theorem trace_append (i : Nat) (u v : Word) : D.trace i (u ++ v) = D.trace (D.tr
   | cons c u ih => simp [trace, ih]
 end CosetData
 
-/-- z^171 as a word, z = b a b⁻¹ a⁻¹. -/
-def tW : Word := (List.replicate 171 [2, 0, 3, 1]).flatten
+/-- z^171 as a word, z = b a⁻¹ b⁻¹ a. -/
+def tW : Word := (List.replicate 171 [2, 1, 3, 0]).flatten
 
 def schreier (D : CosetData) (i c : Nat) : Word :=
   D.rep i ++ ([c % 4] ++ invW (D.rep (D.nx i c)))

@@ -1,11 +1,13 @@
 #!/bin/bash
-# Build the checker and run the complete proof (about 2 minutes, 8 GB of memory).
+# Build the checker and run the complete proof (about 2 minutes, 6 GB of memory).
 # Needs Lean 4 (elan); `lake` is looked up on PATH, then in ~/.elan/bin.
 set -e
 cd "$(dirname "$0")"
 LAKE=$(command -v lake || echo "$HOME/.elan/bin/lake")
 "$LAKE" build
+P=../hard/proof
 T=$(mktemp -d)
 trap 'rm -rf "$T"' EXIT
-for f in certG gbar_R22 R22_gives_z171; do bzip2 -dc data/$f.cert.bz2 > "$T/$f.cert"; done
-.lake/build/bin/fullcheck data/table.txt "$T/certG.cert" "$T/gbar_R22.cert" "$T/R22_gives_z171.cert" data/comb.txt
+bzip2 -dc $P/schreier.cert.bz2 > "$T/schreier.cert"
+bzip2 -dc $P/R22_from_z171.txt.bz2 > "$T/R22_from_z171.txt"
+.lake/build/bin/fullcheck $P/table.txt "$T/schreier.cert" "$T/R22_from_z171.txt" $P/R22_gives_z171.txt $P/words.txt

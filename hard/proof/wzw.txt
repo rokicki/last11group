@@ -1,0 +1,7 @@
+aaa
+abaBBBAB
+BBAbABAbababaB -2 2 bab
+BBAbABaabababaB 1 3 AbaBabb
+BBAbABaabbabbbbaB 4 -2 bABBBBAB
+BBAbABaabbabABabaaB 5 2 bABBBAB
+BBAbABaabbabABabAB 6 -1 b
