@@ -24,6 +24,7 @@ empty).
 | `R22_gives_z171.txt` | `aaa`, `abaBBBAB`, R22 | z^171 | 13,624 |
 | `czc.txt` | `aaa`, `abaBBBAB` | c z c^-1 z^8, c = `aBAbbbabA` | 167 |
 | `wzw.txt` | `aaa`, `abaBBBAB` | w z w^-1 z^2, w = `ABBA` | 7 |
+| `G7_relator.txt.bz2` | `aaa`, `ababbbAB` (the group G7) | `BBabABBBaBB`, rotated | 37,503 |
 
 `check.py` verifies every line and prints it as `rela, relb => relc`
 (about 20 seconds for the big list; the output is 400 MB, so keep the end):
@@ -31,6 +32,7 @@ empty).
     bzip2 -dc R22_from_z171.txt.bz2 | python3 check.py /dev/stdin | tail -3
     python3 check.py R22_gives_z171.txt | tail -1
     python3 check.py czc.txt
+    bzip2 -dc G7_relator.txt.bz2 | python3 check.py /dev/stdin | tail -1
 
 The first two lists together say that adding z^171 to G gives the same group
 as adding R22; that group has order 86184 by coset enumeration.
@@ -46,5 +48,19 @@ The Lean proof (`../../lean`) reads the same two relator lists, and also
   are long (as a relator list it would be 724 MB).  Its two relators are
   written `AAA` and `AbabbbAB`, the inverses of ours up to rotation;
 * `words.txt`: the 31 words of the last step of the proof (`-` is the empty word).
+
+## G7 (order 333)
+
+`G7_relator.txt.bz2` derives b^-2 a b a^-1 b^-3 a b^-2 = 1 in
+G7 = < a, b | aaa, ababbbAB > from the two relators alone.  With that relator
+added, coset enumeration gives order 333 at once (`../G7_check.g`).
+`G7_relator.cert.bz2` is the same derivation in the chain format; the Lean
+checker accepts it:
+
+    bzip2 -dc G7_relator.cert.bz2 > /tmp/g7.cert
+    ../../lean/.lake/build/bin/kbcheck /tmp/g7.cert
+
+Both were extracted from a Knuth-Bendix run (kbx) that reaches a confluent
+system of 225 rules after 4.55 million rules created.
 
 `SHA256SUMS` lists checksums of the files as stored here.

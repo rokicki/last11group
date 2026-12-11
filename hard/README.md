@@ -10,6 +10,7 @@ This is H(9,7) : C9.  Knuth-Bendix completion finishes if the tidying interval
 is large:
 
     gap -q hard/G7.g < /dev/null      (about 14 minutes; prints "order: 333")
+    gap -q hard/G7_check.g < /dev/null   (instant; uses the relator derived in proof/G7_relator.txt.bz2)
 
 So H(9,7) is cyclic of order 37.  (First found in 2024,
 https://mathoverflow.net/a/477760.)

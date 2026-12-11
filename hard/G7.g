@@ -21,6 +21,6 @@ Print("confluent: ", ok, "\n");
 if ok then
   Print("order: ", Size(R), "\n");
 fi;
-# Certificate that can be checked without Knuth-Bendix once the extra relator is
-# accepted: coset enumeration with one consequence added finishes at once.
+# For a check that does not need Knuth-Bendix, see G7_check.g and
+# proof/G7_relator.txt.bz2.
 QUIT;
