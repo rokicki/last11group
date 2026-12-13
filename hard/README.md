@@ -40,7 +40,10 @@ proof goes through an auxiliary element.  Write
 5. K is abelian and perfect, so K = 1 and |G| = 86184.
 
 Steps 1-3 are small computations (GAP, ACE, KBMAG).  Step 4 was done with
-`kbx/kbx.cpp`, a parallel Knuth-Bendix program written for this problem.  The
+`kbx/kbx.cpp`, a parallel Knuth-Bendix program written for this problem.  It is
+not a general-purpose or production-quality tool: it handles only two-generator
+group presentations with one fixed shortlex ordering, and has been tested only
+on the groups described here.  For general use see KBMAG or MAF.  The
 computation was done with the letter `a` standing for our a^-1 (kbx orders the
 letters a < A < b < B, so the two choices are different runs):
 
