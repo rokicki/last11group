@@ -72,5 +72,38 @@ The computations were done with the letter `a` standing for a⁻¹ (relator
 * `tools/mkcomb.py`: finds the 31 words from the table and ν (run `fullcheck`
   with a wrong word list to see ν; write it as 28 digits in `nug.txt`).
 
-Not formalised: |G/<<R22>>| = 86184 (ordinary coset enumeration).
+## The order of the group (`KBCheck/Order.lean`)
+
+    theorem order_86184 ... (hfull : fullCheck D ms0 ms1 ms2 comb = true)
+                            (hord : orderCheck O ms = true) :
+        (forall (G : Type) [Grp G] (a b : G), eval a b relA = 1 -> eval a b relB = 1 ->
+           forall w, exists s, inRange s /\ eval a b w = eval a b (nfW O s))  /\
+        (exists (G : Type) (_ : Grp G) (a b : G), eval a b relA = 1 /\ eval a b relB = 1 /\
+           forall s s', inRange s -> inRange s' ->
+             eval a b (nfW O s) = eval a b (nfW O s') -> s = s')
+
+(written here in ASCII).  A state s is a triple (i, j, k) with i < 171, j < 18,
+k < 28, and `nfW O s` is the word z^i g^j r_k, where z = b a^-1 b^-1 a,
+g = a^-1 b^-1 a^-1 b^3 and r_k is row k of the coset table.  So: every element
+is one of 171 * 18 * 28 = 86184 normal forms, and there is a group satisfying
+the two relators in which the normal forms are different.  Same axioms.
+
+`./verify.sh` now runs `ordercheck`, which runs `fullCheck` and `orderCheck`
+(about 2.5 minutes).  `fullcheck` alone is still built.
+
+The argument: <z, g> is <z> : <g> with z^171 = 1, g^18 = 1, g z g^-1 = z^158,
+and r_k c = z^e g^f r_k' for every row k and letter c (e, f in
+`../hard/proof/order_exps.txt`).  These 115 relations are proved from a^3,
+relB and R22 by `../hard/proof/order.cert.bz2` (chain format; R22 = 1 is the
+theorem above).  Then right multiplication by a letter is arithmetic on
+triples, which gives the first half.  For the second half the letters act on
+the 86184 triples by the same arithmetic; `orderCheck` checks that these are
+permutations satisfying the two relators and that the word z^i g^j r_k takes
+(0,0,0) to (i,j,k).
+
+The data were made with `tools/order_exps.g`, `tools/order_goals.py`,
+`tools/order_cert.sh`; none of it is trusted.
+
+Not formalised: that the same holds for G7 (order 333), and the passage from
+the two-generator groups to the groups H(9,4), H(9,7).
 `kbcheck cert` checks a single chain certificate with `check_sound`.

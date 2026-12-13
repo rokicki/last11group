@@ -1,5 +1,6 @@
 #!/bin/bash
-# Build the checker and run the complete proof (about 2 minutes, 6 GB of memory).
+# Build the checker and run the complete proof, including the order of the
+# group (about 2.5 minutes, 6 GB of memory).
 # Needs Lean 4 (elan); `lake` is looked up on PATH, then in ~/.elan/bin.
 set -e
 cd "$(dirname "$0")"
@@ -10,4 +11,5 @@ T=$(mktemp -d)
 trap 'rm -rf "$T"' EXIT
 bzip2 -dc $P/schreier.cert.bz2 > "$T/schreier.cert"
 bzip2 -dc $P/R22_from_z171.txt.bz2 > "$T/R22_from_z171.txt"
-.lake/build/bin/fullcheck $P/table.txt "$T/schreier.cert" "$T/R22_from_z171.txt" $P/R22_gives_z171.txt $P/words.txt
+bzip2 -dc $P/order.cert.bz2 > "$T/order.cert"
+.lake/build/bin/ordercheck $P/table.txt "$T/schreier.cert" "$T/R22_from_z171.txt" $P/R22_gives_z171.txt $P/words.txt $P/order_exps.txt "$T/order.cert"

@@ -48,6 +48,11 @@ The Lean proof (`../../lean`) reads the same two relator lists, and also
   are long (as a relator list it would be 724 MB).  Its two relators are
   written `AAA` and `AbabbbAB`, the inverses of ours up to rotation;
 * `words.txt`: the 31 words of the last step of the proof (`-` is the empty word).
+* `order_exps.txt` and `order.cert.bz2`: for the Lean proof that the order is
+  exactly 86184.  With g = `ABAbbb`, a line `k c k' e f` of the first file says
+  r_k c = z^e g^f r_k' ; the certificate (chain format, relators `aaa`,
+  `abaBBBAB`, R22) proves these relations, z^171 = 1, g^18 = 1 and
+  g z g^-1 = z^158.
 
 ## G7 (order 333)
 

@@ -11,3 +11,7 @@ root = "Main"
 [[lean_exe]]
 name = "fullcheck"
 root = "FullMain"
+
+[[lean_exe]]
+name = "ordercheck"
+root = "OrderMain"
