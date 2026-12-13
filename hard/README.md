@@ -61,6 +61,20 @@ order 86184 at once, and z^171 = 1 holds there.
 
 So H(9,4) = C19 x PSL(2,8), of order 9576.
 
+The small computations of steps 1, 3 and 5 (order of G3, order of z, index of
+S in G and of its image in G3, the kernel K and its abelianisation, computed
+in the presented group G) are rerun by
+
+    gap -q hard/G4_standard.g < /dev/null      (about a minute; output in G4_standard.out)
+
+## The quotients of order 171 and 333
+
+    gap -q hard/abelian_quotients.g < /dev/null   (output in abelian_quotients.out)
+
+checks the section "Why 19 and 37" of the paper: making three conjugates of
+one element commute gives quotients of order exactly 9*19 and 9*37, and both
+are realised by explicit affine maps of Z/19 and Z/37.
+
 ## Machine-checked proof
 
 `../lean/` contains a Lean 4 proof (core library only) that R22 holds in every

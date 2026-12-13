@@ -1,0 +1,8 @@
+exponent -3: order 171, C19 : C9
+exponent 3: order 333, C37 : C9
+p = 19, a: x -> 7x+1, b: x -> 
+9x: relators hold: true, order of the group generated: 171, u moves 0 to 
+8 and is a translation: true
+p = 37, a: x -> 10x+1, b: x -> 
+12x: relators hold: true, order of the group generated: 333, u moves 0 to 
+11 and is a translation: true
