@@ -83,3 +83,8 @@ For `aaa, abaBABBB` (order 86184) the key relator is proved in Lean 4: see
 `lean/README.md` and run `lean/verify.sh`.  The same derivation can be checked
 with a 40-line Python script: see `hard/proof/README.md`.
 
+
+## Licence
+
+Dual-licensed under GPL version 3 or later, or MPL 2.0, at your choice: see
+`LICENSE.md`.
