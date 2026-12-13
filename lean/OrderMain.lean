@@ -3,7 +3,7 @@ import KBCheck.Parse
 open KBCheck
 
 /-! `ordercheck table schreier.cert R22_from_z171.txt R22_gives_z171.txt words.txt exps.txt order.cert`
-runs `KBCheck.fullCheck` and `KBCheck.orderCheck`.  By `order_86184`, success
+runs `KBCheck.fullCheck` and `KBCheck.orderCheck`.  By `order_86184` and `card_PG4`, success
 means: the group  < a, b | a^3, a b a b⁻³ a⁻¹ b⁻¹ >  has exactly 86184 elements
 (every word equals one of 86184 normal forms, and there is a group satisfying
 the relators in which the normal forms are different). -/

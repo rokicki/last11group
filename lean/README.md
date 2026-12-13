@@ -101,6 +101,15 @@ the 86184 triples by the same arithmetic; `orderCheck` checks that these are
 permutations satisfying the two relators and that the word z^i g^j r_k takes
 (0,0,0) to (i,j,k).
 
+`KBCheck/Presented.lean` then defines the group of the presentation as a type
+`PG4` (words modulo "equal in every group satisfying the two relators", with
+its group structure and universal property `PG4.lift`) and proves
+
+    theorem card_PG4 ... (hfull : fullCheck ... = true) (hord : orderCheck ... = true) :
+        exists f : Fin 86184 -> PG4, (forall x y, f x = f y -> x = y) /\ (forall g, exists x, f x = g)
+
+that is, the group has exactly 86184 elements.
+
 The data were made with `tools/order_exps.g`, `tools/order_goals.py`,
 `tools/order_cert.sh`; none of it is trusted.
 
