@@ -1,5 +1,5 @@
 name = "kbcheck"
-defaultTargets = ["kbcheck", "fullcheck"]
+defaultTargets = ["KBCheck", "kbcheck", "fullcheck", "ordercheck"]
 
 [[lean_lib]]
 name = "KBCheck"
