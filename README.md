@@ -12,6 +12,8 @@ group is finite (with its order) or infinite.
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | f(n) | 1 | 2 | 3 | 4 | 5 | 6 | 9 | 27 | 144 | 1080 | 2361960 |
 
+This is sequence [A403614](https://oeis.org/A403614) of the OEIS.
+
 Full tables are in `results/summary.md`; one line per presentation is in
 `results/class<n>.txt`.
 
