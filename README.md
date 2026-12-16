@@ -14,6 +14,10 @@ group is finite (with its order) or infinite.
 
 This is sequence [A403614](https://oeis.org/A403614) of the OEIS.
 
+The two hard cases at n = 11 are the subject of
+[arXiv:2612.24883](https://arxiv.org/abs/2612.24883); the state of this
+repository described there is tagged `arxiv-v1`.
+
 Full tables are in `results/summary.md`; one line per presentation is in
 `results/class<n>.txt`.
 
