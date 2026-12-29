@@ -707,7 +707,9 @@ static bool reduce(W &w, Scratch &s) {
   s.ss.clear();
   s.sl.clear();
   Ov *o = ov;
-  const bool loc = o && o->nloc > 1;
+  // A local rule with a one-letter LHS lives in the root state and adds no
+  // state, so the state count alone does not say whether local rules exist.
+  const bool loc = o && (o->nloc > 1 || !o->lr.empty());
   const uint8_t *lb = loc ? o->loc.data() : nullptr;
   bool any = false;
   int back = 0;
