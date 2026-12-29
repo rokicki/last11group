@@ -70,6 +70,20 @@ in the presented group G) are rerun by
 
     gap -q hard/G4_standard.g < /dev/null      (about a minute; output in G4_standard.out)
 
+The last step of the proof (the sum over 31 words that gives t = 1) is checked
+by a short script with all its data typed in as printed in the paper:
+
+    python3 hard/last_step.py                  (well under a second)
+
+It covers that step only; what it takes from the other steps is listed at the
+top of the file.
+
+The facts in the paper's section on the structure of G (its normal subgroups,
+the largest element order, S as a normaliser, the action on 28 cosets) are
+computed, taking the theorem for granted, by
+
+    gap -q hard/G4_structure.g < /dev/null     (a few seconds; output in G4_structure.out)
+
 ## The quotients of order 171 and 333
 
     gap -q hard/abelian_quotients.g < /dev/null   (output in abelian_quotients.out)
